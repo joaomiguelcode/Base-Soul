@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Special+Elite&family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app">
+
+    <div id="screen-register" class="screen">
+        <div class="doc register-doc">
+
+            <div class="doc-top">
+                <div class="doc-top-seal">✚</div>
+                <div class="doc-top-text">
+                    <div class="doc-top-title">REGISTRO DE VACINAÇÃO</div>
+                    <div class="doc-top-sub">Soul City — Secretaria Municipal de Saúde</div>
+                </div>
+                <div class="doc-top-seal" style="opacity:0.3">✚</div>
+            </div>
+
+            <div class="doc-body">
+
+                <div class="form-section-title">1. IDENTIFICAÇÃO DO PACIENTE</div>
+
+                <div class="form-row">
+                    <div class="form-field field-id">
+                        <div class="field-label">Nº de Registro</div>
+                        <div class="field-line-wrap">
+                            <input id="input-patient-id" class="line-input" type="number"
+                                placeholder="Digite o ID..." min="1" autocomplete="off">
+                            <button id="btn-buscar" class="doc-btn btn-ink">Buscar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="patient-error" class="doc-alert alert-err"></div>
+
+                <div id="patient-found" class="patient-stamp">
+                    <span class="ps-icon">✔</span>
+                    <span class="ps-label">PACIENTE:</span>
+                    <span id="patient-name" class="ps-name"></span>
+                </div>
+
+                <div class="form-section-title mt">2. DADOS DA VACINAÇÃO</div>
+
+                <div id="vaccine-form" class="vaccine-form locked">
+
+                    <div class="form-row">
+                        <div class="form-field">
+                            <div class="field-label">Vacina Aplicada</div>
+                            <select id="input-vacina" class="line-input line-select" disabled>
+                                <option value="">— Selecione —</option>
+                                <option value="Influenza">Influenza (Gripe)</option>
+                                <option value="COVID-19">COVID-19 (SOUL19)</option>
+                                <option value="Tétano">Tétano (dT / dTpa)</option>
+                                <option value="Hepatite B">Hepatite B</option>
+                                <option value="Febre Amarela">Febre Amarela</option>
+                                <option value="HPV">HPV</option>
+                                <option value="Meningite">Meningite</option>
+                                <option value="Varicela">Varicela</option>
+                                <option value="Sarampo">Sarampo</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-row form-row-half">
+                        <div class="form-field">
+                            <div class="field-label">Dose</div>
+                            <select id="select-dose" class="line-input line-select" disabled>
+                                <option value="">— Selecione —</option>
+                                <option value="1ª Dose">1ª Dose</option>
+                                <option value="2ª Dose">2ª Dose</option>
+                                <option value="3ª Dose">3ª Dose</option>
+                                <option value="Reforço">Reforço</option>
+                            </select>
+                        </div>
+                        <div class="form-field">
+                            <div class="field-label">Data de Aplicação</div>
+                            <input id="input-data" class="line-input" type="text" placeholder="DD/MM/AAAA" maxlength="10" disabled>
+                        </div>
+                    </div>
+
+                    <div id="form-error" class="doc-alert alert-err"></div>
+
+                    <div class="form-actions">
+                        <button id="btn-cancelar" class="doc-btn btn-ghost">Cancelar</button>
+                        <button id="btn-registrar" class="doc-btn btn-ink" disabled>Registrar</button>
+                    </div>
+
+                </div>
+            </div>
+
+            <div id="success-overlay" class="success-overlay">
+                <div class="success-content">
+                    <div class="stamp-anim">
+                        <div class="stamp-body">
+                            <div class="stamp-check">✓</div>
+                            <div class="stamp-word">REGISTRADO</div>
+                            <div class="stamp-word2">Soul City — Saúde</div>
+                        </div>
+                    </div>
+                    <div class="sign-wrap">
+                        <div class="sign-label">Aplicado por</div>
+                        <div class="sign-row">
+                            <span id="sign-name" class="sign-name"></span>
+                            <span class="sign-pen">✒</span>
+                        </div>
+                        <div class="sign-line"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="screen-view" class="screen">
+        <div class="doc view-doc" id="view-card-click">
+
+            <div class="doc-top">
+                <div class="doc-top-seal">✚</div>
+                <div class="doc-top-text">
+                    <div class="doc-top-title">CARTÃO DE VACINAÇÃO</div>
+                    <div class="doc-top-sub">Soul City — Secretaria Municipal de Saúde</div>
+                </div>
+                <div class="doc-top-seal" style="opacity:0.3">✚</div>
+            </div>
+
+            <div class="view-titular">
+                <span class="view-titular-label">TITULAR:</span>
+                <span id="owner-name" class="view-titular-name">—</span>
+            </div>
+
+            <div class="view-table-wrap">
+                <table class="record-table">
+                    <thead>
+                        <tr>
+                            <th class="col-data">Data</th>
+                            <th class="col-vacina">Vacina</th>
+                            <th class="col-dose">Dose</th>
+                            <th class="col-aplic">Aplicado por</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tbody-vaccines"></tbody>
+                </table>
+            </div>
+
+        </div>
+    </div>
+
+</div>
+<script src="js/app.js"></script>
+</body>
+</html>

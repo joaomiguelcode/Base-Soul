@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caderninho</title>
+    <link href="https://fonts.googleapis.com/css2?family=Schoolbell&family=Gloria+Hallelujah&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="overlay" id="overlay">
+        <div class="notebook-wrapper">
+
+            <svg class="spiral-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 500" preserveAspectRatio="none">
+                <defs>
+                    <linearGradient id="ringMetal" x1="0%" y1="0%" x2="100%" y2="0%">
+                        <stop offset="0%"   stop-color="#4a4a4a"/>
+                        <stop offset="22%"  stop-color="#c8c8c8"/>
+                        <stop offset="48%"  stop-color="#f5f5f5"/>
+                        <stop offset="72%"  stop-color="#b0b0b0"/>
+                        <stop offset="100%" stop-color="#3e3e3e"/>
+                    </linearGradient>
+                    <linearGradient id="spineMetal" x1="0%" y1="0%" x2="100%" y2="0%">
+                        <stop offset="0%"   stop-color="#6e6e6e"/>
+                        <stop offset="40%"  stop-color="#e8e8e8"/>
+                        <stop offset="65%"  stop-color="#d0d0d0"/>
+                        <stop offset="100%" stop-color="#5a5a5a"/>
+                    </linearGradient>
+                    <clipPath id="frontHalf">
+                        <rect x="0" y="0" width="17" height="500"/>
+                    </clipPath>
+                </defs>
+
+                <rect x="12" y="0" width="6" height="500" rx="3" fill="url(#spineMetal)"/>
+
+                <g id="rings">
+                    <ellipse cx="15" cy="28"  rx="14" ry="8" fill="none" stroke="#888" stroke-width="2.5"/>
+                    <ellipse cx="15" cy="76"  rx="14" ry="8" fill="none" stroke="#888" stroke-width="2.5"/>
+                    <ellipse cx="15" cy="124" rx="14" ry="8" fill="none" stroke="#888" stroke-width="2.5"/>
+                    <ellipse cx="15" cy="172" rx="14" ry="8" fill="none" stroke="#888" stroke-width="2.5"/>
+                    <ellipse cx="15" cy="220" rx="14" ry="8" fill="none" stroke="#888" stroke-width="2.5"/>
+                    <ellipse cx="15" cy="268" rx="14" ry="8" fill="none" stroke="#888" stroke-width="2.5"/>
+                    <ellipse cx="15" cy="316" rx="14" ry="8" fill="none" stroke="#888" stroke-width="2.5"/>
+                    <ellipse cx="15" cy="364" rx="14" ry="8" fill="none" stroke="#888" stroke-width="2.5"/>
+                    <ellipse cx="15" cy="412" rx="14" ry="8" fill="none" stroke="#888" stroke-width="2.5"/>
+                    <ellipse cx="15" cy="460" rx="14" ry="8" fill="none" stroke="#888" stroke-width="2.5"/>
+
+                    <rect x="15" y="0" width="15" height="500" fill="#fffde7"/>
+
+                    <ellipse cx="15" cy="28"  rx="14" ry="8" fill="none" stroke="url(#ringMetal)" stroke-width="3.5" clip-path="url(#frontHalf)"/>
+                    <ellipse cx="15" cy="76"  rx="14" ry="8" fill="none" stroke="url(#ringMetal)" stroke-width="3.5" clip-path="url(#frontHalf)"/>
+                    <ellipse cx="15" cy="124" rx="14" ry="8" fill="none" stroke="url(#ringMetal)" stroke-width="3.5" clip-path="url(#frontHalf)"/>
+                    <ellipse cx="15" cy="172" rx="14" ry="8" fill="none" stroke="url(#ringMetal)" stroke-width="3.5" clip-path="url(#frontHalf)"/>
+                    <ellipse cx="15" cy="220" rx="14" ry="8" fill="none" stroke="url(#ringMetal)" stroke-width="3.5" clip-path="url(#frontHalf)"/>
+                    <ellipse cx="15" cy="268" rx="14" ry="8" fill="none" stroke="url(#ringMetal)" stroke-width="3.5" clip-path="url(#frontHalf)"/>
+                    <ellipse cx="15" cy="316" rx="14" ry="8" fill="none" stroke="url(#ringMetal)" stroke-width="3.5" clip-path="url(#frontHalf)"/>
+                    <ellipse cx="15" cy="364" rx="14" ry="8" fill="none" stroke="url(#ringMetal)" stroke-width="3.5" clip-path="url(#frontHalf)"/>
+                    <ellipse cx="15" cy="412" rx="14" ry="8" fill="none" stroke="url(#ringMetal)" stroke-width="3.5" clip-path="url(#frontHalf)"/>
+                    <ellipse cx="15" cy="460" rx="14" ry="8" fill="none" stroke="url(#ringMetal)" stroke-width="3.5" clip-path="url(#frontHalf)"/>
+                </g>
+            </svg>
+
+            <div class="notebook">
+                <div class="cover">
+                    <div class="cover-stars">&#11088; &#11088; &#11088;</div>
+                    <div class="cover-title">MEU CADERNINHO</div>
+                    <div class="cover-sub">&#9997; Minhas Anotações &#9997;</div>
+                </div>
+
+                <div class="info-section">
+                    <div class="info-row">
+                        <span class="info-icon">&#128100;</span>
+                        <span class="info-label">Nome:</span>
+                        <span class="info-value" id="playerName">Carregando...</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-icon">&#128273;</span>
+                        <span class="info-label">Passaporte:</span>
+                        <span class="info-value" id="playerPassport">#0000</span>
+                    </div>
+                </div>
+
+                <div class="paper-area">
+                    <div class="margin-line"></div>
+                    <textarea
+                        id="notesArea"
+                        class="notes-textarea"
+                        placeholder="Escreva suas anotações aqui..."
+                        maxlength="800"
+                    ></textarea>
+                </div>
+
+                <div class="footer">
+                    <span class="char-count"><span id="charCount">0</span>/800</span>
+                    <div class="buttons">
+                        <button class="btn-save" id="btnSave">Salvar </button>
+                        <button class="btn-close" id="btnClose">Fechar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

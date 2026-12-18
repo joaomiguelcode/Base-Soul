@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel</title>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&amp;display=swap">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body id="root">
+    <div class="container">
+        <div class="header">
+            <div class="textheader">SISTEMA DE BOOSTER</div>
+        </div>
+        <div class="middle">
+            <div class="topcenter">
+                <div class="titulo" id="titulo">TITULO</div>
+                <div class="paragrafo" id="paragrafo">DESC</div>
+                <div class="menu"></div>
+            </div>
+            <div class="bottomcenter">
+                <div class="leftbottom">
+                    <div class="titulo">Status do Boost</div>
+                    <div class="titulo-fino" id="boostSince">Essa opção irá definir o tipo do veículo</div>
+                    <div class="status">
+                        <div class="statusleft">
+                            <?xml version="1.0" encoding="utf-8"?>
+                            <svg width="100px" height="100px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M18.364 5.63604C19.9926 7.26472 21 9.51472 21 12C21 16.9706 16.9706 21 12 21C9.51472 21 7.26472 19.9926 5.63604 18.364M18.364 5.63604C16.7353 4.00736 14.4853 3 12 3C7.02944 3 3 7.02944 3 12C3 14.4853 4.00736 16.7353 5.63604 18.364M18.364 5.63604L5.63604 18.364" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <div class="statusright">
+                            <?xml version="1.0" encoding="utf-8"?>
+                            <svg width="100px" height="100px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="12" cy="12" r="10" stroke="#FFFFFF" stroke-width="1.5"/>
+                                <path d="M8.5 12.5L10.5 14.5L15.5 9.5" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <div class="rightbottom">
+                    <div class="titulo">Selecione o seu ped</div>
+                    <div class="titulo-fino">Essa opção irá definir o tipo do veículo</div>
+                    <div class="vertical-menu">
+                        <a href="#" class="vertical-menu-item" id="adulto">ADULTO</a>
+                        <a href="#" class="vertical-menu-item" id="kid">CRIANÇA</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer">
+            <button class="claim" id="claimbutton">RESGATAR RECOMPENSA</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+
+
+</html>

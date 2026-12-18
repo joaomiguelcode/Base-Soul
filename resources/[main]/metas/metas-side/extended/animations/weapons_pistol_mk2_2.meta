@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CWeaponAnimationsSets>
+  <WeaponAnimationsSets>
+
+    <!-- ==== TERCEIRA PESSOA (Default) ==== -->
+    <Item key="Default">
+      <WeaponAnimations>
+        <Item key="WEAPON_PISTOL_MK2_2">
+          <CoverMovementClipSetHash>cover@move@base@1h</CoverMovementClipSetHash>
+          <CoverMovementExtraClipSetHash>cover@move@extra@1h</CoverMovementExtraClipSetHash>
+          <CoverAlternateMovementClipSetHash>cover@move@ai@base@1h</CoverAlternateMovementClipSetHash>
+          <CoverWeaponClipSetHash>Cover_Wpn_Pistol</CoverWeaponClipSetHash>
+
+          <MotionClipSetHash>weapons@pistol@</MotionClipSetHash>
+          <MotionFilterHash>BothArms_filter</MotionFilterHash>
+
+          <WeaponClipSetHash>weapons@pistol@pistol</WeaponClipSetHash>
+          <WeaponClipSetStreamedHash>weapons@pistol@pistol_str</WeaponClipSetStreamedHash>
+          <WeaponClipSetHashInjured>weapons@pistol@pistol_injured</WeaponClipSetHashInjured>
+          <WeaponClipSetHashStealth>weapons@pistol@pistol@stealth</WeaponClipSetHashStealth>
+
+          <FiringVariationsStandingClipSetHash>combat_fire_variations_pistol</FiringVariationsStandingClipSetHash>
+          <AimTurnStandingClipSetHash>combat_aim_turns_pistol</AimTurnStandingClipSetHash>
+
+          <MeleeClipSetHash>melee@pistol@streamed_core</MeleeClipSetHash>
+          <ShellShockedClipSetHash>reaction@shellshock@unarmed</ShellShockedClipSetHash>
+          <JumpUpperbodyClipSetHash>MOVE_JUMP@WEAPONS@PISTOL</JumpUpperbodyClipSetHash>
+          <FallUpperbodyClipSetHash>MOVE_FALL@WEAPONS@PISTOL</FallUpperbodyClipSetHash>
+          <FromStrafeTransitionUpperBodyClipSetHash>weapons@pistol@</FromStrafeTransitionUpperBodyClipSetHash>
+
+          <SwapWeaponFilterHash>RightArm_NoSpine_filter</SwapWeaponFilterHash>
+          <SwapWeaponInLowCoverFilterHash>RightArm_NoSpine_filter</SwapWeaponInLowCoverFilterHash>
+
+          <AnimFireRateModifier value="1.000000"/>
+          <AnimBlindFireRateModifier value="1.000000"/>
+          <AnimWantingToShootFireRateModifier value="3.000000"/>
+
+          <UseFromStrafeUpperBodyAimNetwork value="true"/>
+          <AimingDownTheBarrel value="true"/>
+          <WeaponSwapData ref="SWAP_DEFAULT"/>
+        </Item>
+      </WeaponAnimations>
+    </Item>
+
+    <!-- ==== PRIMEIRA PESSOA (Idle) ==== -->
+    <Item key="FirstPerson">
+      <Fallback>Default</Fallback>
+      <WeaponAnimations>
+        <Item key="WEAPON_PISTOL_MK2_2">
+          <CoverMovementClipSetHash>cover@first_person@move@base@1h</CoverMovementClipSetHash>
+          <CoverMovementExtraClipSetHash>cover@first_person@move@extra@1h</CoverMovementExtraClipSetHash>
+          <CoverAlternateMovementClipSetHash>cover@move@ai@base@1h</CoverAlternateMovementClipSetHash>
+          <CoverWeaponClipSetHash>Cover_FirstPerson_Wpn_Pistol</CoverWeaponClipSetHash>
+
+          <MotionClipSetHash>weapons@first_person@aim_idle@generic@pistol@shared@core</MotionClipSetHash>
+          <MotionFilterHash>BothArms_filter</MotionFilterHash>
+
+          <WeaponClipSetHash>weapons@first_person@aim_idle@generic@pistol@shared@core</WeaponClipSetHash>
+          <WeaponClipSetStreamedHash>weapons@first_person@aim_rng@generic@pistol@pistol_str</WeaponClipSetStreamedHash>
+          <WeaponClipSetHashInjured>weapons@first_person@aim_injured@generic@pistol@shared@core</WeaponClipSetHashInjured>
+          <WeaponClipSetHashStealth>weapons@first_person@aim_stealth@generic@pistol@shared@core</WeaponClipSetHashStealth>
+
+          <FiringVariationsStandingClipSetHash>combat_fire_variations_pistol</FiringVariationsStandingClipSetHash>
+          <AimTurnStandingClipSetHash>combat_aim_turns_pistol</AimTurnStandingClipSetHash>
+
+          <MeleeClipSetHash>melee@pistol@streamed_core</MeleeClipSetHash>
+          <ShellShockedClipSetHash>reaction@shellshock@unarmed</ShellShockedClipSetHash>
+          <JumpUpperbodyClipSetHash>MOVE_JUMP@WEAPONS@PISTOL</JumpUpperbodyClipSetHash>
+          <FallUpperbodyClipSetHash>MOVE_FALL@WEAPONS@PISTOL</FallUpperbodyClipSetHash>
+
+          <AnimFireRateModifier value="1.000000"/>
+          <AnimBlindFireRateModifier value="1.000000"/>
+        </Item>
+      </WeaponAnimations>
+    </Item>
+
+    <!-- ==== PRIMEIRA PESSOA (Aiming/RNG/Scope reaproveita Idle) ==== -->
+    <Item key="FirstPersonAiming">
+      <Fallback>FirstPerson</Fallback>
+      <WeaponAnimations>
+        <Item key="WEAPON_PISTOL_MK2_2"/>
+      </WeaponAnimations>
+    </Item>
+
+    <Item key="FirstPersonRNG">
+      <Fallback>FirstPerson</Fallback>
+      <WeaponAnimations>
+        <Item key="WEAPON_PISTOL_MK2_2"/>
+      </WeaponAnimations>
+    </Item>
+
+    <Item key="FirstPersonScope">
+      <Fallback>FirstPerson</Fallback>
+      <WeaponAnimations>
+        <Item key="WEAPON_PISTOL_MK2_2"/>
+      </WeaponAnimations>
+    </Item>
+
+  </WeaponAnimationsSets>
+</CWeaponAnimationsSets>

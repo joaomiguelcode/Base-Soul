@@ -1,0 +1,320 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: transparent;
+    overflow: hidden;
+    user-select: none;
+    font-family: 'Schoolbell', cursive;
+}
+
+.overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    align-items: center;
+    justify-content: center;
+}
+
+.overlay.active {
+    display: flex;
+}
+
+.notebook-wrapper {
+    position: relative;
+    width: 638px;
+    filter: drop-shadow(8px 8px 18px rgba(0, 0, 0, 0.6));
+    animation: popIn 0.25s ease-out both;
+}
+
+@keyframes popIn {
+    from { transform: scale(0.86); opacity: 0; }
+    to   { transform: scale(1);    opacity: 1; }
+}
+
+.spiral-svg {
+    position: absolute;
+    left: -1px;
+    top: 0;
+    width: 30px;
+    height: 100%;
+    z-index: 10;
+    overflow: visible;
+}
+
+.notebook {
+    width: 622px;
+    margin-left: 14px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 4px 10px 10px 4px;
+    overflow: hidden;
+    border: 2px solid #d32f2f;
+    background: #fffde7;
+}
+
+.cover {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: linear-gradient(135deg, #f48fb1 0%, #f06292 45%, #e91e63 100%);
+    padding: 10px 16px;
+    border-bottom: 3px solid #c2185b;
+    color: #fff;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.35);
+}
+
+.cover-title {
+    font-family: 'Gloria Hallelujah', cursive;
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.cover-emoji {
+    font-size: 18px;
+}
+
+.info-strip {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #fffde7;
+    padding: 6px 16px;
+    border-bottom: 2px dashed #f48fb1;
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 12px;
+    color: #4e342e;
+}
+
+.info-icon { font-size: 13px; }
+
+.info-label {
+    font-weight: bold;
+    color: #c2185b;
+}
+
+.info-value {
+    font-family: 'Gloria Hallelujah', cursive;
+    font-size: 11px;
+    color: #4e342e;
+}
+
+.info-divider {
+    width: 1px;
+    height: 16px;
+    background: #f48fb1;
+    margin: 0 4px;
+}
+
+.main-area {
+    display: flex;
+    flex: 1;
+    background: #f7f3e9;
+}
+
+.crayon-panel {
+    width: 92px;
+    background: linear-gradient(180deg, #fff8e1 0%, #ffecb3 100%);
+    border-right: 2px dashed #f48fb1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px 6px 10px;
+    gap: 8px;
+}
+
+.panel-label {
+    font-family: 'Gloria Hallelujah', cursive;
+    font-size: 11px;
+    color: #c2185b;
+    text-align: center;
+    opacity: 0.8;
+}
+
+.crayon-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px 8px;
+}
+
+.crayon {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+    transition: transform 0.15s;
+}
+
+.crayon:hover {
+    transform: translateY(-5px);
+}
+
+.crayon.active {
+    transform: translateY(-9px);
+}
+
+.crayon-body {
+    width: 26px;
+    height: 50px;
+    border-radius: 3px 3px 0 0;
+    background-color: var(--c);
+    background-image: linear-gradient(
+        to right,
+        rgba(0, 0, 0, 0.20) 0%,
+        rgba(255, 255, 255, 0.30) 28%,
+        rgba(255, 255, 255, 0.08) 72%,
+        rgba(0, 0, 0, 0.14) 100%
+    );
+    border: 1px solid rgba(0, 0, 0, 0.18);
+    position: relative;
+}
+
+/* Faixa de papel branca no corpo do lápis */
+.crayon-body::after {
+    content: '';
+    position: absolute;
+    left: 3px;
+    right: 3px;
+    top: 10px;
+    bottom: 10px;
+    background: rgba(255, 255, 255, 0.18);
+    border-radius: 1px;
+}
+
+.crayon-tip {
+    width: 0;
+    height: 0;
+    border-left: 13px solid transparent;
+    border-right: 13px solid transparent;
+    border-top: 17px solid #ccc; /* sobrescrito via inline style */
+}
+
+.canvas-wrap {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #ece8dc;
+    padding: 10px 12px;
+}
+
+#drawCanvas {
+    display: block;
+    background: #ffffff;
+    border: 1px solid #ccc;
+    box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.22);
+    cursor: crosshair;
+}
+
+#drawCanvas.eraser-mode {
+    cursor: cell;
+}
+
+.toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 12px;
+    background: #fffde7;
+    border-top: 2px dashed #f48fb1;
+    gap: 6px;
+}
+
+.toolbar-left,
+.toolbar-right {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.tool-btn {
+    background: #fff;
+    border: 2px solid #ddd;
+    padding: 5px 11px;
+    border-radius: 18px;
+    font-family: 'Schoolbell', cursive;
+    font-size: 12px;
+    color: #555;
+    cursor: pointer;
+    transition: all 0.1s;
+}
+
+.tool-btn.active,
+.tool-btn:hover {
+    background: #f06292;
+    border-color: #e91e63;
+    color: #fff;
+}
+
+.tool-btn:active {
+    transform: scale(0.94);
+}
+
+.sep {
+    width: 1px;
+    height: 22px;
+    background: #ddd;
+    margin: 0 2px;
+}
+
+/* Botões de tamanho */
+.sizes {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    background: #fff;
+    border: 2px solid #ddd;
+    border-radius: 18px;
+    padding: 4px 10px;
+}
+
+.size-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #bbb;
+    padding: 0 2px;
+    line-height: 1;
+    transition: color 0.1s;
+}
+
+.size-btn:nth-child(1) { font-size:  7px; }
+.size-btn:nth-child(2) { font-size: 13px; }
+.size-btn:nth-child(3) { font-size: 20px; }
+
+.size-btn.active { color: #e91e63; }
+
+.btn-action {
+    padding: 6px 13px;
+    border-radius: 18px;
+    font-family: 'Schoolbell', cursive;
+    font-size: 12px;
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: filter 0.1s, transform 0.1s;
+    color: #fff;
+}
+
+.btn-action:active {
+    transform: scale(0.94);
+}
+
+.btn-action:hover {
+    filter: brightness(1.1);
+}
+
+.btn-clear { background: #ffa726; border-color: #f57c00; }
+.btn-save  { background: #66bb6a; border-color: #43a047; }
+.btn-close { background: #ef5350; border-color: #e53935; }
+
+::-webkit-scrollbar { display: none; }

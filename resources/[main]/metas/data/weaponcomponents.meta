@@ -1,0 +1,3191 @@
+<?xml version="1.0" encoding="UTF - 8"?>
+
+<CWeaponComponentInfoBlob>
+	<Infos>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>HALLOWEEN001</Name>
+			<Model>w_me_bottle_dds</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>HALLOWEEN002</Name>
+			<Model>w_me_dagger_dds</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>HALLOWEEN003</Name>
+			<Model>w_me_knife_dds</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>HALLOWEEN004</Name>
+			<Model>w_me_knuckle_dds</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>HALLOWEEN005</Name>
+			<Model>w_me_machette_dds</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>HALLOWEEN006</Name>
+			<Model>w_me_poolcue_dds</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>HALLOWEEN007P</Name>
+			<Model>w_pi_revolver_dds_cp</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents>
+			<Item>
+				<ComponentName>COMPONENT_COMBATPISTOL_CLIP_01</ComponentName>
+				<ComponentModel>w_pente_inv</ComponentModel>
+			</Item>
+			<Item>
+				<ComponentName>COMPONENT_COMBATPISTOL_CLIP_01</ComponentName>
+				<ComponentModel>w_pente_inv</ComponentModel>
+			</Item>
+		</ExtraComponents>
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>HALLOWEEN007B</Name>
+			<Model>w_pi_revolver_dds_mk2</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents>
+			<Item>
+				<ComponentName>COMPONENT_PISTOL_MK2_CLIP_01</ComponentName>
+				<ComponentModel>w_pente_inv</ComponentModel>
+			</Item>
+			<Item>
+				<ComponentName>COMPONENT_PISTOL_MK2_CLIP_02</ComponentName>
+				<ComponentModel>w_pente_inv</ComponentModel>
+			</Item>
+		</ExtraComponents>
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>HALLOWEEN008P</Name>
+			<Model>glamcreations_revolver_halloween_cp</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents>
+			<Item>
+				<ComponentName>COMPONENT_COMBATPISTOL_CLIP_01</ComponentName>
+				<ComponentModel>w_pente_inv</ComponentModel>
+			</Item>
+			<Item>
+				<ComponentName>COMPONENT_COMBATPISTOL_CLIP_01</ComponentName>
+				<ComponentModel>w_pente_inv</ComponentModel>
+			</Item>
+		</ExtraComponents>
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>HALLOWEEN008B</Name>
+			<Model>glamcreations_revolver_halloween_mk2</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents>
+			<Item>
+				<ComponentName>COMPONENT_PISTOL_MK2_CLIP_01</ComponentName>
+				<ComponentModel>w_pente_inv</ComponentModel>
+			</Item>
+			<Item>
+				<ComponentName>COMPONENT_PISTOL_MK2_CLIP_02</ComponentName>
+				<ComponentModel>w_pente_inv</ComponentModel>
+			</Item>
+		</ExtraComponents>
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>HALLOWEEN009</Name>
+			<Model>glamcreations_poolcue_halloween</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>HALLOWEEN010</Name>
+			<Model>glamcreations_knuckle_halloween</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>HALLOWEEN011</Name>
+			<Model>glamcreations_knife_halloween</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>HALLOWEEN012</Name>
+			<Model>glamcreations_gclub_halloween</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>HALLOWEEN013</Name>
+			<Model>glamcreations_bottle_halloween</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLWEAPONSKIN01</Name>
+			<Model>w_pi_pistolmk2_anime</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>WEAPON_PL_FACA_LOVE_H</Name>
+			<Model>w_me_pl_faca_love_h</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLWEAPONSKIN02</Name>
+			<Model>w_pi_pistolmk2_quadrinhos</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLWEAPONSKIN03</Name>
+			<Model>w_pi_pistolmk2_sakura</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLWEAPONSKIN23</Name>
+			<Model>w_pi_pistolmk2_deppseaneon</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLWEAPONSKIN24</Name>
+			<Model>w_pi_pistolmk2_dragonneon</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLWEAPONSKIN25</Name>
+			<Model>w_pi_pistolmk2_eyes</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLWEAPONSKIN26</Name>
+			<Model>w_pi_pistolmk2_samuraineon</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLWEAPONSKIN49</Name>
+			<Model>w_pi_pistolmk2_warrior</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLWEAPONSKIN51</Name>
+			<Model>w_pi_pistolmk2_cat</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLWEAPONSKIN66</Name>
+			<Model>w_pi_pistolmk2_crynow</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<!-- WEAPON_CARBINERIFLE_MK2 -->
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLWEAPONSKIN21</Name>
+			<Model>w_ar_carbineriflemk2_eyes</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLWEAPONSKIN22</Name>
+			<Model>w_ar_carbineriflemk2_warrior</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLWEAPONSKIN04</Name>
+			<Model>w_ar_carbineriflemk2_anime</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLWEAPONSKIN05</Name>
+			<Model>w_ar_carbineriflemk2_quadrinhos</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLWEAPONSKIN06</Name>
+			<Model>w_ar_carbineriflemk2_sakura</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLWEAPONSKIN59</Name>
+			<Model>w_ar_carbineriflemk2_ninja</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<!-- WEAPON_SPECIALCARBINE_MK2 --> 
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLWEAPONSKIN07</Name>
+			<Model>w_ar_g3_anime</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLWEAPONSKIN08</Name>
+			<Model>w_ar_g3_quadrinhos</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLWEAPONSKIN09</Name>
+			<Model>w_ar_g3_sakura</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLWEAPONSKIN38</Name>
+			<Model>w_ar_g3_eyes</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLWEAPONSKIN39</Name>
+			<Model>w_ar_g3_warrior</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLWEAPONSKIN46</Name>
+			<Model>w_ar_g3_deepseaneon</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLWEAPONSKIN47</Name>
+			<Model>w_ar_g3_dragonneon</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLWEAPONSKIN48</Name>
+			<Model>w_ar_g3_samuraineon</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLWEAPONSKIN56</Name>
+			<Model>w_ar_specialcarbinemk2_egito</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLWEAPONSKIN64</Name>
+			<Model>w_ar_specialcarbinemk2_agua</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<!-- WEAPON_ASSAULTRIFLE_MK2 -->
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLWEAPONSKIN55</Name>
+			<Model>w_ar_assaultriflemk2_egito</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<!-- WEAPON_ASSAULTSMG  --> 
+	    <Item type="CWeaponComponentVariantModelInfo">
+	      <Name>WEAPON_PL_SMG_CEBOLINHA</Name>
+	      <Model>w_sb_pl_smg_cebolinha</Model>
+	      <LocName>WCT_INVALID</LocName>
+	      <LocDesc>WCD_INVALID</LocDesc>
+	      <AttachBone />
+	      <AccuracyModifier type="NULL" />
+	      <DamageModifier type="NULL" />
+	      <bShownOnWheel value="false" />
+	      <CreateObject value="false" />
+	      <HudDamage value="0" />
+	      <HudSpeed value="0" />
+	      <HudCapacity value="0" />
+	      <HudAccuracy value="0" />
+	      <HudRange value="0" />
+	      <TintIndexOverride value="6"/>
+	      <ExtraComponents>
+	        <Item>
+	          <ComponentName>COMPONENT_ASSAULTSMG_CLIP_01</ComponentName>
+	          <ComponentModel>w_sb_pl_smg_cebolinha_mag1</ComponentModel>
+	        </Item>
+	      </ExtraComponents>
+	    </Item>
+
+		<Item type="CWeaponComponentVariantModelInfo">
+	      <Name>WEAPON_PL_SMG_VERAO_PUDDIN</Name>
+	      <Model>w_sb_pl_smg_verao_puddin</Model>
+	      <LocName>WCT_INVALID</LocName>
+	      <LocDesc>WCD_INVALID</LocDesc>
+	      <AttachBone />
+	      <AccuracyModifier type="NULL" />
+	      <DamageModifier type="NULL" />
+	      <bShownOnWheel value="false" />
+	      <CreateObject value="false" />
+	      <HudDamage value="0" />
+	      <HudSpeed value="0" />
+	      <HudCapacity value="0" />
+	      <HudAccuracy value="0" />
+	      <HudRange value="0" />
+	      <TintIndexOverride value="6"/>
+	      <ExtraComponents>
+	        <Item>
+	          <ComponentName>COMPONENT_ASSAULTSMG_CLIP_01</ComponentName>
+	          <ComponentModel>w_sb_pl_smg_cebolinha_mag1</ComponentModel>
+	        </Item>
+	      </ExtraComponents>
+	    </Item>
+
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLWEAPONSKIN10</Name>
+			<Model>w_sb_assaultsmg_anime</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLWEAPONSKIN67</Name>
+			<Model>w_sb_assaultsmg_yinyang</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLWEAPONSKIN11</Name>
+			<Model>w_sb_assaultsmg_quadrinhos</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLWEAPONSKIN12</Name>
+			<Model>w_sb_assaultsmg_sakura</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLWEAPONSKIN27</Name>
+			<Model>w_sb_assaultsmg_deepseaneon</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLWEAPONSKIN28</Name>
+			<Model>w_sb_assaultsmg_eyes</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLWEAPONSKIN29</Name>
+			<Model>w_sb_assaultsmg_samuraineon</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLWEAPONSKIN30</Name>
+			<Model>w_sb_assaultsmg_warrior</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLWEAPONSKIN54</Name>
+			<Model>w_sb_assaultsmg_blackice</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLWEAPONSKIN61</Name>
+			<Model>w_sb_assaultsmg_cat</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLWEAPONSKIN50</Name>
+			<Model>w_ar_specialcarbinemk2_demon</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLWEAPONSKIN57</Name>
+			<Model>w_ar_specialcarbinemk2_cannabis</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLWEAPONSKIN58</Name>
+			<Model>w_ar_specialcarbinemk2_squid</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<!-- WEAPON_SMG --> 
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLWEAPONSKIN13</Name>
+			<Model>w_sb_smg_anime</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLWEAPONSKIN14</Name>
+			<Model>w_sb_smg_quadrinhos</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLWEAPONSKIN15</Name>
+			<Model>w_sb_smg_sakura</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLWEAPONSKIN31</Name>
+			<Model>w_sb_smg_eyes</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLWEAPONSKIN32</Name>
+			<Model>w_sb_smg_warrior</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLWEAPONSKIN40</Name>
+			<Model>w_sb_smg_deepsea</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLWEAPONSKIN41</Name>
+			<Model>w_sb_smg_dragonneon</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLWEAPONSKIN42</Name>
+			<Model>w_sb_smg_samuraineon</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<!-- WEAPON_SPECIALCARBINE --> 
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLWEAPONSKIN33</Name>
+			<Model>w_ar_specialcarbine_anime</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLWEAPONSKIN34</Name>
+			<Model>w_ar_specialcarbine_eyes</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLWEAPONSKIN35</Name>
+			<Model>w_ar_specialcarbine_quadrinhos</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLWEAPONSKIN36</Name>
+			<Model>w_ar_specialcarbine_sakura</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLWEAPONSKIN37</Name>
+			<Model>w_ar_specialcarbine_warrior</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLWEAPONSKIN43</Name>
+			<Model>w_ar_specialcarbine_deepseaneon</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLWEAPONSKIN44</Name>
+			<Model>w_ar_specialcarbine_dragonneon</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLWEAPONSKIN45</Name>
+			<Model>w_ar_specialcarbine_samuraineon</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLWEAPONSKIN60</Name>
+			<Model>w_ar_specialcarbine_headshot</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLWEAPONSKIN63</Name>
+			<Model>w_ar_specialcarbine_demonpol</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<!-- NATAL -->
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLNATAL01</Name>
+			<Model>w_ar_assaultriflemk2_natal</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLNATAL02</Name>
+			<Model>w_ar_carbinerifle_natal</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLNATAL03</Name>
+			<Model>w_ar_g3_natal</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<!-- WEAPON_TACTICALRIFLE -->
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLNATAL04</Name>
+			<Model>w_ar_tacticalrifle_natal</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLWEAPONSKIN52</Name>
+			<Model>w_ar_carbinerifle_reh_american</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLWEAPONSKIN62</Name>
+			<Model>w_ar_carbinerifle_poseidonpol</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<!-- FINAL DAS SKINS DE NATAL -->
+		<!-- WEAPON_TACTICALRIFLE -->
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLWEAPONSKIN53</Name>
+			<Model>w_pi_glockrajada_cat</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLWEAPONSKIN68</Name>
+			<Model>w_pi_glockrajada_hahaha</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LLWEAPONSKIN65</Name>
+			<Model>w_pi_glockpolice_coelhinho</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="0" />
+			<ExtraComponents />
+		</Item>
+		<!-- armas penhashop specialcarbinemk2 -->
+	
+	 <!-- armas penhashop specialcarbinemk2 -->
+    <Item type="CWeaponComponentVariantModelInfo">
+      <Name>COMPONENT_EO_G36_01</Name>
+      <Model>elieloliveira_specialcarbinemk2_01</Model>
+      <LocName>WCT_INVALID</LocName>
+      <LocDesc>WCD_INVALID</LocDesc>
+      <AttachBone />
+      <AccuracyModifier type="NULL" />
+      <DamageModifier type="NULL" />
+      <bShownOnWheel value="false" />
+      <CreateObject value="false" />
+      <HudDamage value="0" />
+      <HudSpeed value="0" />
+      <HudCapacity value="0" />
+      <HudAccuracy value="0" />
+      <HudRange value="0" />
+      <TintIndexOverride value="6"/>
+      <ExtraComponents>
+        <Item>
+          <ComponentName>COMPONENT_SPECIALCARBINE_MK2_CLIP_01</ComponentName>
+          <ComponentModel>elieloliveira_specialcarbinemk2_mag1</ComponentModel>
+        </Item>
+		<Item>
+          <ComponentName>COMPONENT_SPECIALCARBINE_MK2_CLIP_02</ComponentName>
+          <ComponentModel>elieloliveira_specialcarbinemk2_mag1</ComponentModel>
+        </Item>
+		<Item>
+          <ComponentName>COMPONENT_SPECIALCARBINE_MK2_CLIP_03</ComponentName>
+          <ComponentModel>elieloliveira_specialcarbinemk2_mag1</ComponentModel>
+        </Item>
+        <Item>
+          <ComponentName>COMPONENT_AT_AR_SUPP_02</ComponentName>
+          <ComponentModel>elieloliveira_specialcarbinemk2_supp_01</ComponentModel>
+        </Item>
+        <Item>
+          <ComponentName>COMPONENT_AT_SCOPE_MEDIUM_MK2</ComponentName>
+          <ComponentModel>elieloliveira_specialcarbinemk2_scope_01</ComponentModel>
+        </Item>
+        <Item>
+          <ComponentName>COMPONENT_AT_AR_FLSH</ComponentName>
+          <ComponentModel>elieloliveira_specialcarbinemk2_flsh_01</ComponentModel>
+        </Item>
+      </ExtraComponents>
+    </Item>
+
+	<Item type="CWeaponComponentVariantModelInfo">
+      <Name>WEAPON_PL_G3_DE_AGUA</Name>
+      <Model>w_ar_pl_g3_de_agua</Model>
+      <LocName>WCT_INVALID</LocName>
+      <LocDesc>WCD_INVALID</LocDesc>
+      <AttachBone />
+      <AccuracyModifier type="NULL" />
+      <DamageModifier type="NULL" />
+      <bShownOnWheel value="false" />
+      <CreateObject value="false" />
+      <HudDamage value="0" />
+      <HudSpeed value="0" />
+      <HudCapacity value="0" />
+      <HudAccuracy value="0" />
+      <HudRange value="0" />
+      <TintIndexOverride value="6"/>
+      <ExtraComponents>
+        <Item>
+          <ComponentName>COMPONENT_SPECIALCARBINE_MK2_CLIP_01</ComponentName>
+          <ComponentModel>w_ar_pl_g3_de_agua_mag1</ComponentModel>
+        </Item>
+		<Item>
+          <ComponentName>COMPONENT_SPECIALCARBINE_MK2_CLIP_02</ComponentName>
+          <ComponentModel>w_ar_pl_g3_de_agua_mag1</ComponentModel>
+        </Item>
+		<Item>
+          <ComponentName>COMPONENT_SPECIALCARBINE_MK2_CLIP_03</ComponentName>
+          <ComponentModel>w_ar_pl_g3_de_agua_mag1</ComponentModel>
+        </Item>
+      </ExtraComponents>
+    </Item>
+
+	<Item type="CWeaponComponentVariantModelInfo">
+      <Name>WEAPON_PL_PENHASHOP_G3_ANIME</Name>
+      <Model>w_ar_pl_penhashop_g3_anime</Model>
+      <LocName>WCT_INVALID</LocName>
+      <LocDesc>WCD_INVALID</LocDesc>
+      <AttachBone />
+      <AccuracyModifier type="NULL" />
+      <DamageModifier type="NULL" />
+      <bShownOnWheel value="false" />
+      <CreateObject value="false" />
+      <HudDamage value="0" />
+      <HudSpeed value="0" />
+      <HudCapacity value="0" />
+      <HudAccuracy value="0" />
+      <HudRange value="0" />
+      <TintIndexOverride value="6"/>
+      <ExtraComponents>
+        <Item>
+          <ComponentName>COMPONENT_SPECIALCARBINE_MK2_CLIP_01</ComponentName>
+          <ComponentModel>w_ar_pl_penhashop_g3_anime_mag1</ComponentModel>
+        </Item>
+		<Item>
+          <ComponentName>COMPONENT_SPECIALCARBINE_MK2_CLIP_02</ComponentName>
+          <ComponentModel>w_ar_pl_penhashop_g3_anime_mag1</ComponentModel>
+        </Item>
+		<Item>
+          <ComponentName>COMPONENT_SPECIALCARBINE_MK2_CLIP_03</ComponentName>
+          <ComponentModel>w_ar_pl_penhashop_g3_anime_mag1</ComponentModel>
+        </Item>
+      </ExtraComponents>
+    </Item>
+<!-- PENHA SHOP NOVAS SKINS -->
+	<Item type="CWeaponComponentVariantModelInfo">
+		<Name>WEAPON_PL_G3_LOVE_H</Name>
+		<Model>w_ar_pl_g3_love_h</Model>
+		<LocName>WCT_INVALID</LocName>
+		<LocDesc>WCD_INVALID</LocDesc>
+		<AttachBone />
+		<AccuracyModifier type="NULL" />
+		<DamageModifier type="NULL" />
+		<bShownOnWheel value="false" />
+		<CreateObject value="false" />
+		<HudDamage value="0" />
+		<HudSpeed value="0" />
+		<HudCapacity value="0" />
+		<HudAccuracy value="0" />
+		<HudRange value="0" />
+		<TintIndexOverride value="6"/>
+		<ExtraComponents>
+			<Item>
+			<ComponentName>COMPONENT_SPECIALCARBINE_MK2_CLIP_01</ComponentName>
+			<ComponentModel>w_ar_pl_g3_love_h_mag1</ComponentModel>
+			</Item>
+			<Item>
+			<ComponentName>COMPONENT_SPECIALCARBINE_MK2_CLIP_02</ComponentName>
+			<ComponentModel>w_ar_pl_g3_love_h_mag1</ComponentModel>
+			</Item>
+			<Item>
+			<ComponentName>COMPONENT_SPECIALCARBINE_MK2_CLIP_03</ComponentName>
+			<ComponentModel>w_ar_pl_g3_love_h_mag1</ComponentModel>
+			</Item>
+			<Item>
+			<ComponentName>COMPONENT_AT_AR_SUPP_02</ComponentName>
+			<ComponentModel>w_at_pl_sup_love_h</ComponentModel>
+			</Item>
+			<Item>
+			<ComponentName>COMPONENT_AT_SCOPE_MEDIUM_MK2</ComponentName>
+			<ComponentModel>w_at_pl_scope_love_h</ComponentModel>
+			</Item>
+		</ExtraComponents>
+		</Item>
+
+    <Item type="CWeaponComponentVariantModelInfo">
+      <Name>COMPONENT_PL_G3_MK2_TOXIC</Name>
+      <Model>w_ar_pl_g3_mk2_toxic</Model>
+      <LocName>WCT_INVALID</LocName>
+      <LocDesc>WCD_INVALID</LocDesc>
+      <AttachBone />
+      <AccuracyModifier type="NULL" />
+      <DamageModifier type="NULL" />
+      <bShownOnWheel value="false" />
+      <CreateObject value="false" />
+      <HudDamage value="0" />
+      <HudSpeed value="0" />
+      <HudCapacity value="0" />
+      <HudAccuracy value="0" />
+      <HudRange value="0" />
+      <TintIndexOverride value="6"/>
+      <ExtraComponents>
+        <Item>
+          <ComponentName>COMPONENT_SPECIALCARBINE_CLIP_01</ComponentName>
+          <ComponentModel>w_ar_pl_g3_mk2_toxic_mag1</ComponentModel>
+        </Item>
+		<Item>
+          <ComponentName>COMPONENT_SPECIALCARBINE_CLIP_02</ComponentName>
+          <ComponentModel>w_ar_pl_g3_mk2_toxic_mag1</ComponentModel>
+        </Item>
+		<Item>
+          <ComponentName>COMPONENT_SPECIALCARBINE_CLIP_03</ComponentName>
+          <ComponentModel>w_ar_pl_g3_mk2_toxic_mag1</ComponentModel>
+        </Item>
+      </ExtraComponents>
+    </Item>
+
+    <Item type="CWeaponComponentVariantModelInfo">
+      <Name>COMPONENT_PL_G3_GAME</Name>
+      <Model>w_ar_pl_g3_game</Model>
+      <LocName>WCT_INVALID</LocName>
+      <LocDesc>WCD_INVALID</LocDesc>
+      <AttachBone />
+      <AccuracyModifier type="NULL" />
+      <DamageModifier type="NULL" />
+      <bShownOnWheel value="false" />
+      <CreateObject value="false" />
+      <HudDamage value="0" />
+      <HudSpeed value="0" />
+      <HudCapacity value="0" />
+      <HudAccuracy value="0" />
+      <HudRange value="0" />
+      <TintIndexOverride value="6"/>
+      <ExtraComponents>
+        <Item>
+          <ComponentName>COMPONENT_SPECIALCARBINE_MK2_CLIP_01</ComponentName>
+          <ComponentModel>w_ar_pl_g3_game_mag1</ComponentModel>
+        </Item>
+		<Item>
+          <ComponentName>COMPONENT_SPECIALCARBINE_MK2_CLIP_02</ComponentName>
+          <ComponentModel>w_ar_pl_g3_game_mag1</ComponentModel>
+        </Item>
+		<Item>
+          <ComponentName>COMPONENT_SPECIALCARBINE_MK2_CLIP_03</ComponentName>
+          <ComponentModel>w_ar_pl_g3_game_mag1</ComponentModel>
+        </Item>
+      </ExtraComponents>
+    </Item> 
+
+	<Item type="CWeaponComponentVariantModelInfo">
+      <Name>WEAPON_PL_G3_TOXIC_WHIITE</Name>
+      <Model>w_ar_pl_g3_toxic_white</Model>
+      <LocName>WCT_INVALID</LocName>
+      <LocDesc>WCD_INVALID</LocDesc>
+      <AttachBone />
+      <AccuracyModifier type="NULL" />
+      <DamageModifier type="NULL" />
+      <bShownOnWheel value="false" />
+      <CreateObject value="false" />
+      <HudDamage value="0" />
+      <HudSpeed value="0" />
+      <HudCapacity value="0" />
+      <HudAccuracy value="0" />
+      <HudRange value="0" />
+      <TintIndexOverride value="6"/>
+      <ExtraComponents>
+        <Item>
+          <ComponentName>COMPONENT_SPECIALCARBINE_CLIP_01</ComponentName>
+          <ComponentModel>w_ar_pl_g3_toxic_white_mag1</ComponentModel>
+        </Item>
+		<Item>
+          <ComponentName>COMPONENT_SPECIALCARBINE_CLIP_02</ComponentName>
+          <ComponentModel>w_ar_pl_g3_toxic_white_mag1</ComponentModel>
+        </Item>
+		<Item>
+          <ComponentName>COMPONENT_SPECIALCARBINE_CLIP_03</ComponentName>
+          <ComponentModel>w_ar_pl_g3_toxic_white_mag1</ComponentModel>
+        </Item>
+      </ExtraComponents>
+    </Item> 
+
+	<Item type="CWeaponComponentVariantModelInfo">
+      <Name>REALMADRID</Name>
+      <Model>w_ar_specialcarbinemk2_realmadrid</Model>
+      <LocName>WCT_INVALID</LocName>
+      <LocDesc>WCD_INVALID</LocDesc>
+      <AttachBone />
+      <AccuracyModifier type="NULL" />
+      <DamageModifier type="NULL" />
+      <bShownOnWheel value="false" />
+      <CreateObject value="false" />
+      <HudDamage value="0" />
+      <HudSpeed value="0" />
+      <HudCapacity value="0" />
+      <HudAccuracy value="0" />
+      <HudRange value="0" />
+      <TintIndexOverride value="6"/>
+      <ExtraComponents>
+        <Item>
+          <ComponentName>COMPONENT_SPECIALCARBINE_CLIP_01</ComponentName>
+          <ComponentModel>w_ar_specialcarbinemk2_realmadrid_mag1</ComponentModel>
+        </Item>
+		<Item>
+          <ComponentName>COMPONENT_SPECIALCARBINE_CLIP_02</ComponentName>
+          <ComponentModel>w_ar_specialcarbinemk2_realmadrid_mag1</ComponentModel>
+        </Item>
+		<Item>
+          <ComponentName>COMPONENT_SPECIALCARBINE_CLIP_03</ComponentName>
+          <ComponentModel>w_ar_specialcarbinemk2_realmadrid_mag1</ComponentModel>
+        </Item>
+      </ExtraComponents>
+    </Item> 
+
+	<Item type="CWeaponComponentVariantModelInfo">
+      <Name>WEAPON_PL_G3_FLA</Name>
+      <Model>w_ar_pl_g3_fla</Model>
+      <LocName>WCT_INVALID</LocName>
+      <LocDesc>WCD_INVALID</LocDesc>
+      <AttachBone />
+      <AccuracyModifier type="NULL" />
+      <DamageModifier type="NULL" />
+      <bShownOnWheel value="false" />
+      <CreateObject value="false" />
+      <HudDamage value="0" />
+      <HudSpeed value="0" />
+      <HudCapacity value="0" />
+      <HudAccuracy value="0" />
+      <HudRange value="0" />
+      <TintIndexOverride value="6"/>
+      <ExtraComponents>
+        <Item>
+          <ComponentName>COMPONENT_AT_AR_SUPP_02</ComponentName>
+          <ComponentModel>w_at_pl_sup_fla</ComponentModel>
+        </Item>
+        <Item>
+          <ComponentName>COMPONENT_AT_SCOPE_MEDIUM_MK2</ComponentName>
+          <ComponentModel>w_at_pl_scope_fla</ComponentModel>
+        </Item>
+        <Item>
+          <ComponentName>COMPONENT_SPECIALCARBINE_MK2_CLIP_01</ComponentName>
+          <ComponentModel>w_ar_pl_g3_fla_mag1</ComponentModel>
+        </Item>
+		<Item>
+          <ComponentName>COMPONENT_SPECIALCARBINE_MK2_CLIP_02</ComponentName>
+          <ComponentModel>w_ar_pl_g3_fla_mag1</ComponentModel>
+        </Item>
+		<Item>
+          <ComponentName>COMPONENT_SPECIALCARBINE_MK2_CLIP_03</ComponentName>
+          <ComponentModel>w_ar_pl_g3_fla_mag1</ComponentModel>
+        </Item>
+      </ExtraComponents>
+    </Item> 
+
+    <!-- armas penhashop carbinerifle -->
+
+	<Item type="CWeaponComponentVariantModelInfo">
+      <Name>WEAPON_PL_M4_MK2_TOXIC</Name>
+      <Model>w_ar_pl_m4_mk2_toxic</Model>
+      <LocName>WCT_INVALID</LocName>
+      <LocDesc>WCD_INVALID</LocDesc>
+      <AttachBone />
+      <AccuracyModifier type="NULL" />
+      <DamageModifier type="NULL" />
+      <bShownOnWheel value="false" />
+      <CreateObject value="false" />
+      <HudDamage value="0" />
+      <HudSpeed value="0" />
+      <HudCapacity value="0" />
+      <HudAccuracy value="0" />
+      <HudRange value="0" />
+      <TintIndexOverride value="6"/>
+      <ExtraComponents>
+        <Item>
+          <ComponentName>COMPONENT_CARBINERIFLE_MK2_CLIP_01</ComponentName>
+          <ComponentModel>w_ar_pl_m4_mk2_toxic_mag1</ComponentModel>
+        </Item>
+      </ExtraComponents>
+    </Item>
+
+	<Item type="CWeaponComponentVariantModelInfo">
+      <Name>WEAPON_PL_M4_ANIME</Name>
+      <Model>w_ar_pl_m4_anime</Model>
+      <LocName>WCT_INVALID</LocName>
+      <LocDesc>WCD_INVALID</LocDesc>
+      <AttachBone />
+      <AccuracyModifier type="NULL" />
+      <DamageModifier type="NULL" />
+      <bShownOnWheel value="false" />
+      <CreateObject value="false" />
+      <HudDamage value="0" />
+      <HudSpeed value="0" />
+      <HudCapacity value="0" />
+      <HudAccuracy value="0" />
+      <HudRange value="0" />
+      <TintIndexOverride value="6"/>
+      <ExtraComponents>
+        <Item>
+          <ComponentName>COMPONENT_CARBINERIFLE_MK2_CLIP_01</ComponentName>
+          <ComponentModel>w_ar_pl_m4_anime_mag1</ComponentModel>
+        </Item>
+		<Item>
+          <ComponentName>COMPONENT_CARBINERIFLE_MK2_CLIP_02</ComponentName>
+          <ComponentModel>w_ar_pl_m4_anime_mag1</ComponentModel>
+        </Item>
+		<Item>
+          <ComponentName>COMPONENT_CARBINERIFLE_MK2_CLIP_03</ComponentName>
+          <ComponentModel>w_ar_pl_m4_anime_mag1</ComponentModel>
+        </Item>
+      </ExtraComponents>
+    </Item>
+
+	<Item type="CWeaponComponentVariantModelInfo">
+      <Name>PL_M4_ROSA</Name>
+      <Model>w_ar_pl_m4_rosa</Model>
+      <LocName>WCT_INVALID</LocName>
+      <LocDesc>WCD_INVALID</LocDesc>
+      <AttachBone />
+      <AccuracyModifier type="NULL" />
+      <DamageModifier type="NULL" />
+      <bShownOnWheel value="false" />
+      <CreateObject value="false" />
+      <HudDamage value="0" />
+      <HudSpeed value="0" />
+      <HudCapacity value="0" />
+      <HudAccuracy value="0" />
+      <HudRange value="0" />
+      <TintIndexOverride value="6"/>
+      <ExtraComponents>
+        <Item>
+          <ComponentName>COMPONENT_CARBINERIFLE_MK2_CLIP_01</ComponentName>
+          <ComponentModel>w_ar_pl_m4_rosa_mag1</ComponentModel>
+        </Item>
+		<Item>
+          <ComponentName>COMPONENT_CARBINERIFLE_MK2_CLIP_02</ComponentName>
+          <ComponentModel>w_ar_pl_m4_rosa_mag1</ComponentModel>
+        </Item>
+		<Item>
+          <ComponentName>COMPONENT_CARBINERIFLE_MK2_CLIP_03</ComponentName>
+          <ComponentModel>w_ar_pl_m4_rosa_mag1</ComponentModel>
+        </Item>
+		<Item>
+          <ComponentName>COMPONENT_AT_AR_SUPP</ComponentName>
+          <ComponentModel>COMPONENT_PL_M4_ROSA_CLIP_01</ComponentModel>
+        </Item>
+      </ExtraComponents>
+    </Item>
+
+    <Item type="CWeaponComponentVariantModelInfo">
+      <Name>WEAPON_PL_M4_LOVE</Name>
+      <Model>w_ar_pl_m4_love</Model>
+      <LocName>WCT_INVALID</LocName>
+      <LocDesc>WCD_INVALID</LocDesc>
+      <AttachBone />
+      <AccuracyModifier type="NULL" />
+      <DamageModifier type="NULL" />
+      <bShownOnWheel value="false" />
+      <CreateObject value="false" />
+      <HudDamage value="0" />
+      <HudSpeed value="0" />
+      <HudCapacity value="0" />
+      <HudAccuracy value="0" />
+      <HudRange value="0" />
+      <TintIndexOverride value="6"/>
+      <ExtraComponents>
+        <Item>
+          <ComponentName>COMPONENT_CARBINERIFLE_MK2_CLIP_01</ComponentName>
+          <ComponentModel>w_ar_pl_m4_love_mag1</ComponentModel>
+        </Item>
+      </ExtraComponents>
+    </Item>
+
+    <Item type="CWeaponComponentVariantModelInfo">
+      <Name>COMPONENT_PL_M4_GAME</Name>
+      <Model>w_ar_m4_game</Model>
+      <LocName>WCT_INVALID</LocName>
+      <LocDesc>WCD_INVALID</LocDesc>
+      <AttachBone />
+      <AccuracyModifier type="NULL" />
+      <DamageModifier type="NULL" />
+      <bShownOnWheel value="false" />
+      <CreateObject value="false" />
+      <HudDamage value="0" />
+      <HudSpeed value="0" />
+      <HudCapacity value="0" />
+      <HudAccuracy value="0" />
+      <HudRange value="0" />
+      <TintIndexOverride value="6"/>
+      <ExtraComponents>
+        <Item>
+          <ComponentName>COMPONENT_CARBINERIFLE_MK2_CLIP_01</ComponentName>
+          <ComponentModel>w_ar_m4_game_mag1</ComponentModel>
+        </Item>
+      </ExtraComponents>
+    </Item>
+
+    <Item type="CWeaponComponentVariantModelInfo">
+      <Name>COMPONENT_EO_CARBINE_01</Name>
+      <Model>elieloliveira_carbinerifle_01</Model>
+      <LocName>WCT_INVALID</LocName>
+      <LocDesc>WCD_INVALID</LocDesc>
+      <AttachBone />
+      <AccuracyModifier type="NULL" />
+      <DamageModifier type="NULL" />
+      <bShownOnWheel value="false" />
+      <CreateObject value="false" />
+      <HudDamage value="0" />
+      <HudSpeed value="0" />
+      <HudCapacity value="0" />
+      <HudAccuracy value="0" />
+      <HudRange value="0" />
+      <TintIndexOverride value="6"/>
+      <ExtraComponents>
+        <Item>
+          <ComponentName>COMPONENT_CARBINERIFLE_CLIP_01</ComponentName>
+          <ComponentModel>elieloliveira_carbinerifle_01_mag1</ComponentModel>
+        </Item>
+		<Item>
+          <ComponentName>COMPONENT_CARBINERIFLE_CLIP_02</ComponentName>
+          <ComponentModel>elieloliveira_carbinerifle_01_mag1</ComponentModel>
+        </Item>
+		<Item>
+          <ComponentName>COMPONENT_CARBINERIFLE_CLIP_03</ComponentName>
+          <ComponentModel>elieloliveira_carbinerifle_01_mag1</ComponentModel>
+        </Item>
+        <Item>
+          <ComponentName>COMPONENT_AT_AR_FLSH</ComponentName>
+          <ComponentModel>elieloliveira_carbinerifle_01_flsh</ComponentModel>
+        </Item>
+        <Item>
+          <ComponentName>COMPONENT_AT_SCOPE_MEDIUM</ComponentName>
+          <ComponentModel>elieloliveira_carbinerifle_01_scope</ComponentModel>
+        </Item>
+        <Item>
+          <ComponentName>COMPONENT_AT_AR_SUPP</ComponentName>
+          <ComponentModel>elieloliveira_carbinerifle_01_supp</ComponentModel>
+        </Item>
+      </ExtraComponents>
+    </Item>
+
+	<Item type="CWeaponComponentVariantModelInfo">
+      <Name>PL_M4_FADE</Name>
+      <Model>w_ar_pl_m16_fade</Model>
+      <LocName>WCT_INVALID</LocName>
+      <LocDesc>WCD_INVALID</LocDesc>
+      <AttachBone />
+      <AccuracyModifier type="NULL" />
+      <DamageModifier type="NULL" />
+      <bShownOnWheel value="false" />
+      <CreateObject value="false" />
+      <HudDamage value="0" />
+      <HudSpeed value="0" />
+      <HudCapacity value="0" />
+      <HudAccuracy value="0" />
+      <HudRange value="0" />
+      <TintIndexOverride value="6"/>
+      <ExtraComponents>
+        <Item>
+          <ComponentName>COMPONENT_CARBINERIFLE_CLIP_01</ComponentName>
+          <ComponentModel>w_ar_pl_m16_fade_mag1</ComponentModel>
+        </Item>
+		<Item>
+          <ComponentName>COMPONENT_CARBINERIFLE_CLIP_02</ComponentName>
+          <ComponentModel>w_ar_pl_m16_fade_mag1</ComponentModel>
+        </Item>
+		<Item>
+          <ComponentName>COMPONENT_CARBINERIFLE_CLIP_03</ComponentName>
+          <ComponentModel>w_ar_pl_m16_fade_mag1</ComponentModel>
+        </Item>
+        <Item>
+          <ComponentName>COMPONENT_AT_AR_SUPP</ComponentName>
+          <ComponentModel>w_at_ar_supp_m16_fade</ComponentModel>
+        </Item>
+      </ExtraComponents>
+    </Item>
+
+    <!-- armas penhashop pistolmk2 -->
+    <Item type="CWeaponComponentVariantModelInfo">
+      <Name>COMPONENT_PL_GLOCK_GAME</Name>
+      <Model>w_pi_pl_glock_game</Model>
+      <LocName>WCT_INVALID</LocName>
+      <LocDesc>WCD_INVALID</LocDesc>
+      <AttachBone />
+      <AccuracyModifier type="NULL" />
+      <DamageModifier type="NULL" />
+      <bShownOnWheel value="false" />
+      <CreateObject value="false" />
+      <HudDamage value="0" />
+      <HudSpeed value="0" />
+      <HudCapacity value="0" />
+      <HudAccuracy value="0" />
+      <HudRange value="0" />
+      <TintIndexOverride value="6"/>
+      <ExtraComponents>
+        <Item>
+          <ComponentName>COMPONENT_PISTOL_MK2_CLIP_01</ComponentName>
+          <ComponentModel>w_pi_pl_glock_game_mag1</ComponentModel>
+        </Item>
+      </ExtraComponents>
+    </Item>
+
+	 <Item type="CWeaponComponentVariantModelInfo">
+      <Name>PL_PISTOLA_AGUA</Name>
+      <Model>w_pi_pl_pistola_agua</Model>
+      <LocName>WCT_INVALID</LocName>
+      <LocDesc>WCD_INVALID</LocDesc>
+      <AttachBone />
+      <AccuracyModifier type="NULL" />
+      <DamageModifier type="NULL" />
+      <bShownOnWheel value="false" />
+      <CreateObject value="false" />
+      <HudDamage value="0" />
+      <HudSpeed value="0" />
+      <HudCapacity value="0" />
+      <HudAccuracy value="0" />
+      <HudRange value="0" />
+      <TintIndexOverride value="6"/>
+      <ExtraComponents>
+        <Item>
+          <ComponentName>COMPONENT_PISTOL_MK2_CLIP_01</ComponentName>
+          <ComponentModel>w_pi_pl_pistola_agua_mag1</ComponentModel>
+        </Item>
+      </ExtraComponents>
+    </Item>
+
+	<Item type="CWeaponComponentVariantModelInfo">
+      <Name>WEAPON_PL_PENHASHOP_GLOCK_FADE_MK2</Name>
+      <Model>w_pi_pl_penhashop_glock_fade_mk2</Model>
+      <LocName>WCT_INVALID</LocName>
+      <LocDesc>WCD_INVALID</LocDesc>
+      <AttachBone />
+      <AccuracyModifier type="NULL" />
+      <DamageModifier type="NULL" />
+      <bShownOnWheel value="false" />
+      <CreateObject value="false" />
+      <HudDamage value="0" />
+      <HudSpeed value="0" />
+      <HudCapacity value="0" />
+      <HudAccuracy value="0" />
+      <HudRange value="0" />
+      <TintIndexOverride value="6"/>
+      <ExtraComponents>
+        <Item>
+          <ComponentName>COMPONENT_PISTOL_MK2_CLIP_01</ComponentName>
+          <ComponentModel>w_pi_pl_penhashop_glock_fade_mk2_mag1</ComponentModel>
+        </Item>
+      </ExtraComponents>
+    </Item>
+
+	<Item type="CWeaponComponentVariantModelInfo">
+      <Name>WEAPON_PL_PISTOL_LOVE_H</Name>
+      <Model>w_pi_pl_pistol_love_h</Model>
+      <LocName>WCT_INVALID</LocName>
+      <LocDesc>WCD_INVALID</LocDesc>
+      <AttachBone />
+      <AccuracyModifier type="NULL" />
+      <DamageModifier type="NULL" />
+      <bShownOnWheel value="false" />
+      <CreateObject value="false" />
+      <HudDamage value="0" />
+      <HudSpeed value="0" />
+      <HudCapacity value="0" />
+      <HudAccuracy value="0" />
+      <HudRange value="0" />
+      <TintIndexOverride value="6"/>
+      <ExtraComponents>
+        <Item>
+          <ComponentName>COMPONENT_AT_PI_RAIL</ComponentName>
+          <ComponentModel>w_at_pl_scope_urban</ComponentModel>
+        </Item>
+		<Item>
+          <ComponentName>COMPONENT_PISTOL_MK2_CLIP_01</ComponentName>
+          <ComponentModel>w_pi_pl_pistol_love_h_mag1</ComponentModel>
+        </Item>
+		<Item>
+          <ComponentName>COMPONENT_PISTOL_MK2_CLIP_02</ComponentName>
+          <ComponentModel>w_pi_pl_pistol_love_h_mag2</ComponentModel>
+        </Item>
+      </ExtraComponents>
+    </Item>
+
+	<Item type="CWeaponComponentVariantModelInfo">
+      <Name>WEAPON_PL_PL_1911_AL</Name>
+      <Model>w_pi_pl_1911_al</Model>
+      <LocName>WCT_INVALID</LocName>
+      <LocDesc>WCD_INVALID</LocDesc>
+      <AttachBone />
+      <AccuracyModifier type="NULL" />
+      <DamageModifier type="NULL" />
+      <bShownOnWheel value="false" />
+      <CreateObject value="false" />
+      <HudDamage value="0" />
+      <HudSpeed value="0" />
+      <HudCapacity value="0" />
+      <HudAccuracy value="0" />
+      <HudRange value="0" />
+      <TintIndexOverride value="6"/>
+      <ExtraComponents>
+		<Item>
+          <ComponentName>COMPONENT_PISTOL_MK2_CLIP_01</ComponentName>
+          <ComponentModel>w_pi_pl_1911_al_mag1</ComponentModel>
+        </Item>
+		<Item>
+          <ComponentName>COMPONENT_PISTOL_MK2_CLIP_02</ComponentName>
+          <ComponentModel>w_pi_pl_1911_al_mag1</ComponentModel>
+        </Item>
+      </ExtraComponents>
+    </Item>
+
+    <Item type="CWeaponComponentVariantModelInfo">
+      <Name>COMPONENT_PL_GLOCK_R48</Name>
+      <Model>w_pi_pl_glock_r48</Model>
+      <LocName>WCT_INVALID</LocName>
+      <LocDesc>WCD_INVALID</LocDesc>
+      <AttachBone />
+      <AccuracyModifier type="NULL" />
+      <DamageModifier type="NULL" />
+      <bShownOnWheel value="false" />
+      <CreateObject value="false" />
+      <HudDamage value="0" />
+      <HudSpeed value="0" />
+      <HudCapacity value="0" />
+      <HudAccuracy value="0" />
+      <HudRange value="0" />
+      <TintIndexOverride value="6"/>
+      <ExtraComponents>
+        <Item>
+          <ComponentName>COMPONENT_PISTOL_MK2_CLIP_01</ComponentName>
+          <ComponentModel>w_pi_pl_glock_r48_mag</ComponentModel>
+        </Item>
+      </ExtraComponents>
+    </Item>
+
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>WEAPON_PL_AK_UNI</Name>
+			<Model>w_ar_pl_ak_uni</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="6"/>
+			<ExtraComponents>
+				<Item>
+					<ComponentName>COMPONENT_ASSAULTRIFLE_MK2_CLIP_01</ComponentName>
+					<ComponentModel>w_ar_pl_ak_uni_mag1</ComponentModel>
+				</Item>
+				<Item>
+					<ComponentName>COMPONENT_ASSAULTRIFLE_MK2_CLIP_02</ComponentName>
+					<ComponentModel>w_ar_pl_ak_uni_mag1</ComponentModel>
+				</Item>
+				<Item>
+					<ComponentName>COMPONENT_ASSAULTRIFLE_MK2_CLIP_03</ComponentName>
+					<ComponentModel>w_ar_pl_ak_uni_mag1</ComponentModel>
+				</Item>
+			</ExtraComponents>
+		</Item>
+		
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>WEAPON_PL_AK_MK2_WOLF</Name>
+			<Model>w_ar_pl_ak_mk2_wolf</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="6"/>
+			<ExtraComponents>
+				<Item>
+					<ComponentName>COMPONENT_ASSAULTRIFLE_MK2_CLIP_01</ComponentName>
+					<ComponentModel>w_ar_pl_ak_mk2_wolf_mag1</ComponentModel>
+				</Item>
+				<Item>
+					<ComponentName>COMPONENT_ASSAULTRIFLE_MK2_CLIP_02</ComponentName>
+					<ComponentModel>w_ar_pl_ak_mk2_wolf_mag1</ComponentModel>
+				</Item>
+				<Item>
+					<ComponentName>COMPONENT_ASSAULTRIFLE_MK2_CLIP_03</ComponentName>
+					<ComponentModel>w_ar_pl_ak_mk2_wolf_mag1</ComponentModel>
+				</Item>
+			</ExtraComponents>
+		</Item>
+		
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>WEAPON_PL_AK_TOXIC_V3</Name>
+			<Model>w_ar_pl_ak_toxic_v3</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="6"/>
+			<ExtraComponents>
+				<Item>
+					<ComponentName>COMPONENT_ASSAULTRIFLE_MK2_CLIP_01</ComponentName>
+					<ComponentModel>w_ar_pl_ak_toxic_v3_mag1</ComponentModel>
+				</Item>
+				<Item>
+					<ComponentName>COMPONENT_ASSAULTRIFLE_MK2_CLIP_02</ComponentName>
+					<ComponentModel>w_ar_pl_ak_toxic_v3_mag1</ComponentModel>
+				</Item>
+				<Item>
+					<ComponentName>COMPONENT_ASSAULTRIFLE_MK2_CLIP_03</ComponentName>
+					<ComponentModel>w_ar_pl_ak_toxic_v3_mag1</ComponentModel>
+				</Item>
+				<Item>
+					<ComponentName>COMPONENT_AT_AR_SUPP_02</ComponentName>
+					<ComponentModel>w_at_pl_ak_toxic_v3_supp</ComponentModel>
+				</Item>
+			</ExtraComponents>
+		</Item>
+		
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>WEAPON_PL_ARMA_GEL</Name>
+			<Model>w_sb_pl_arma_gel</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="6"/>
+			<ExtraComponents>
+				<Item>
+					<ComponentName>COMPONENT_MACHINEPISTOL_CLIP_01</ComponentName>
+					<ComponentModel>w_sb_pl_arma_gel_mag1</ComponentModel>
+				</Item>
+			</ExtraComponents>
+		</Item>
+		
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>WEAPON_PL_AK_PUDDIN_PASCOA</Name>
+			<Model>w_ar_pl_ak_mk2_puddin_pascoa</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="6"/>
+			<ExtraComponents>
+				<Item>
+					<ComponentName>COMPONENT_ASSAULTRIFLE_MK2_CLIP_01</ComponentName>
+					<ComponentModel>w_ar_pl_ak_mk2_puddin_pascoa_mag1</ComponentModel>
+				</Item>
+			</ExtraComponents>
+		</Item>
+		
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>WEAPON_PL_PISTOL_PUDDIN_PASCOA</Name>
+			<Model>w_pi_pl_pistol_pascoa_puddin</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="6"/>
+			<ExtraComponents>
+				<Item>
+					<ComponentName>COMPONENT_PISTOL_MK2_CLIP_01</ComponentName>
+					<ComponentModel>w_pi_pl_pistol_pascoa_puddin_mag1</ComponentModel>
+				</Item>
+			</ExtraComponents>
+		</Item>
+		
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>WEAPON_PL_FACA_UIU</Name>
+			<Model>w_me_pl_faca_uiu</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="6"/>
+			<ExtraComponents />
+		</Item>
+		
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>WEAPON_PL_G3_BIOHAZARD</Name>
+			<Model>w_ar_pl_g3_biohazard</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="6"/>
+			<ExtraComponents>
+				<Item>
+					<ComponentName>COMPONENT_SPECIALCARBINE_MK2_CLIP_01</ComponentName>
+					<ComponentModel>w_ar_pl_g3_biohazard_mag1</ComponentModel>
+				</Item>
+			</ExtraComponents>
+		</Item>
+		
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>WEAPON_PL_G3_CYAN_V1</Name>
+			<Model>elieloliveira_specialcarbinemk2_02</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="6"/>
+			<ExtraComponents>
+				<Item>
+					<ComponentName>COMPONENT_SPECIALCARBINE_MK2_CLIP_01</ComponentName>
+					<ComponentModel>elieloliveira_specialcarbinemk2_02_mag1</ComponentModel>
+				</Item>
+				<Item>
+					<ComponentName>COMPONENT_AT_AR_SUPP_02</ComponentName>
+					<ComponentModel>elieloliveira_specialcarbinemk2_supp_02</ComponentModel>
+				</Item>
+				<Item>
+					<ComponentName>COMPONENT_AT_SIGHTS</ComponentName>
+					<ComponentModel>elieloliveira_specialcarbinemk2_scope_02</ComponentModel>
+				</Item>
+				<Item>
+					<ComponentName>COMPONENT_AT_AR_FLSH</ComponentName>
+					<ComponentModel>elieloliveira_specialcarbinemk2_flsh_02</ComponentModel>
+				</Item>
+			</ExtraComponents>
+		</Item>
+		
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>WEAPON_PL_G3_PAPELAO</Name>
+			<Model>w_ar_pl_g3_papelao</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="6"/>
+			<ExtraComponents>
+				<Item>
+					<ComponentName>COMPONENT_SPECIALCARBINE_MK2_CLIP_01</ComponentName>
+					<ComponentModel>w_ar_pl_g3_papelao_mag1</ComponentModel>
+				</Item>
+			</ExtraComponents>
+		</Item>
+		
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>WEAPON_PL_G3_CAVEIRA</Name>
+			<Model>w_ar_pl_penhashop_g3_caveira_arma</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="6"/>
+			<ExtraComponents>
+				<Item>
+					<ComponentName>COMPONENT_SPECIALCARBINE_MK2_CLIP_01</ComponentName>
+					<ComponentModel>w_ar_pl_penhashop_g3_caveira_mag1</ComponentModel>
+				</Item>
+			</ExtraComponents>
+		</Item>
+		
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>WEAPON_PL_G3_FATAL</Name>
+			<Model>w_ar_pl_g3_gih_toxic</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="6"/>
+			<ExtraComponents>
+				<Item>
+					<ComponentName>COMPONENT_SPECIALCARBINE_MK2_CLIP_01</ComponentName>
+					<ComponentModel>w_ar_pl_g3_gih_toxic_mag1</ComponentModel>
+				</Item>
+			</ExtraComponents>
+		</Item>
+		
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>WEAPON_PL_G3_URBAN</Name>
+			<Model>w_ar_pl_g3_urban</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="6"/>
+			<ExtraComponents>
+				<Item>
+					<ComponentName>COMPONENT_SPECIALCARBINE_MK2_CLIP_01</ComponentName>
+					<ComponentModel>w_ar_pl_g3_urban_mag1</ComponentModel>
+				</Item>
+				<Item>
+					<ComponentName>COMPONENT_AT_AR_SUPP_02</ComponentName>
+					<ComponentModel>w_at_pl_sup_urban</ComponentModel>
+				</Item>
+				<Item>
+					<ComponentName>COMPONENT_AT_SIGHTS</ComponentName>
+					<ComponentModel>w_at_pl_scope_urban</ComponentModel>
+				</Item>
+			</ExtraComponents>
+		</Item>
+		
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>WEAPON_PL_M4_LEGO</Name>
+			<Model>w_ar_pl_m4_lego</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="6"/>
+			<ExtraComponents>
+				<Item>
+					<ComponentName>COMPONENT_CARBINERIFLE_MK2_CLIP_01</ComponentName>
+					<ComponentModel>w_ar_pl_m4_lego_mag1</ComponentModel>
+				</Item>
+			</ExtraComponents>
+		</Item>
+		
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>WEAPON_PL_M4_MEDIC</Name>
+			<Model>w_ar_pl_m4_medic</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="6"/>
+			<ExtraComponents>
+				<Item>
+					<ComponentName>COMPONENT_CARBINERIFLE_MK2_CLIP_01</ComponentName>
+					<ComponentModel>w_ar_pl_m4_medic_mag1</ComponentModel>
+				</Item>
+				<Item>
+					<ComponentName>COMPONENT_AT_AR_SUPP_02</ComponentName>
+					<ComponentModel>w_at_ar_supp_m4_medic</ComponentModel>
+				</Item>
+			</ExtraComponents>
+		</Item>
+
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>ONEPIECE</Name>
+			<Model>w_ar_carbineriflemk2_onepiece</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="6"/>
+			<ExtraComponents>
+				<Item>
+					<ComponentName>COMPONENT_CARBINERIFLE_MK2_CLIP_01</ComponentName>
+					<ComponentModel>w_ar_carbineriflemk2_onepiece_mag2</ComponentModel>
+				</Item>
+			</ExtraComponents>
+		</Item>
+		
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>WEAPON_PL_1911_GRA</Name>
+			<Model>w_pi_pl_1911_gra</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="6"/>
+			<ExtraComponents>
+				<Item>
+					<ComponentName>COMPONENT_PISTOL_MK2_CLIP_01</ComponentName>
+					<ComponentModel>w_pi_pl_1911_gra_mag1</ComponentModel>
+				</Item>
+			</ExtraComponents>
+		</Item>
+		
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>WEAPON_PL_PISTOL_MK2_SAKURA</Name>
+			<Model>w_pi_pl_pistol_mk2_sakura</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="6"/>
+			<ExtraComponents>
+				<Item>
+					<ComponentName>COMPONENT_PISTOL_MK2_CLIP_01</ComponentName>
+					<ComponentModel>w_pi_pl_pistol_mk2_sakura_mag1</ComponentModel>
+				</Item>
+				<Item>
+					<ComponentName>COMPONENT_PISTOL_MK2_CLIP_02</ComponentName>
+					<ComponentModel>w_pi_pl_pistol_mk2_sakura_mag2</ComponentModel>
+				</Item>
+				<Item>
+					<ComponentName>COMPONENT_AT_PI_SUPP_02</ComponentName>
+					<ComponentModel>w_at_w_pl_pistol_mk2_sakura_supp</ComponentModel>
+				</Item>
+			</ExtraComponents>
+		</Item>
+		
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>WEAPON_PL_MPX_LEGO</Name>
+			<Model>w_sb_pl_mpx_lego_v2</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="6"/>
+			<ExtraComponents>
+				<Item>
+					<ComponentName>COMPONENT_SMG_MK2_CLIP_01</ComponentName>
+					<ComponentModel>w_sb_pl_mpx_lego_v2_mag1</ComponentModel>
+				</Item>
+			</ExtraComponents>
+		</Item>
+		
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>WEAPON_PL_G3_WOLF</Name>
+			<Model>w_ar_pl_penhashop_g3_wolf</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="6"/>
+			<ExtraComponents>
+				<Item>
+					<ComponentName>COMPONENT_SPECIALCARBINE_MK2_CLIP_01</ComponentName>
+					<ComponentModel>w_ar_pl_penhashop_g3_wolf_mag</ComponentModel>
+				</Item>
+			</ExtraComponents>
+		</Item>
+		
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>WEAPON_PL_GLOCK_TOY</Name>
+			<Model>w_pi_pl_penhashop_glock_toy_mk2</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="6"/>
+			<ExtraComponents>
+				<Item>
+					<ComponentName>COMPONENT_PISTOL_MK2_CLIP_01</ComponentName>
+					<ComponentModel>w_pi_pl_penhashop_glock_toy_mk2_mag1</ComponentModel>
+				</Item>
+			</ExtraComponents>
+		</Item>
+
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>LEGO001</Name>
+			<Model>w_pi_pl_pistola_lego</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="6"/>
+			<ExtraComponents>
+				<Item>
+					<ComponentName>COMPONENT_PISTOL_MK2_CLIP_01</ComponentName>
+					<ComponentModel>w_pi_pl_pistola_lego_mag1</ComponentModel>
+				</Item>
+			</ExtraComponents>
+		</Item>
+		
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>WEAPON_PL_GLOCK_GRAFITE</Name>
+			<Model>w_pi_pl_penhashop_glock_grafite_mk2</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="6"/>
+			<ExtraComponents>
+				<Item>
+					<ComponentName>COMPONENT_PISTOL_MK2_CLIP_01</ComponentName>
+					<ComponentModel>w_pi_pl_penhashop_glock_grafite_mk2_mag1</ComponentModel>
+				</Item>
+			</ExtraComponents>
+		</Item>
+		
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>WEAPON_PL_GLOCK_ANIME</Name>
+			<Model>w_pi_pl_penhashop_glock_anime_mk2</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="6"/>
+			<ExtraComponents>
+				<Item>
+					<ComponentName>COMPONENT_PISTOL_MK2_CLIP_01</ComponentName>
+					<ComponentModel>w_pi_pl_penhashop_glock_anime_mk2_mag1</ComponentModel>
+				</Item>
+			</ExtraComponents>
+		</Item>
+		
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>WEAPON_PL_GLOCK_OURO</Name>
+			<Model>w_pi_pl_penhashop_glock_ouro_mk2</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="6"/>
+			<ExtraComponents>
+				<Item>
+					<ComponentName>COMPONENT_PISTOL_MK2_CLIP_01</ComponentName>
+					<ComponentModel>w_pi_pl_penhashop_glock_ouro_mk2_mag1</ComponentModel>
+				</Item>
+			</ExtraComponents>
+		</Item>
+
+		<!-- Carbinerifle -->
+
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>COMPONENT_M4_HELLOKITTY</Name>
+			<Model>w_ar_carbineriflehellokitty</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="6"/>
+			<ExtraComponents>
+				<Item>
+					<ComponentName>COMPONENT_CARBINERIFLE_CLIP_01</ComponentName>
+					<ComponentModel>w_ar_carbineriflehellokitty_mag1</ComponentModel>
+				</Item>
+				<Item>
+					<ComponentName>COMPONENT_CARBINERIFLE_CLIP_02</ComponentName>
+					<ComponentModel>w_ar_carbineriflehellokitty_mag2</ComponentModel>
+				</Item>
+				<Item>
+					<ComponentName>COMPONENT_AT_SCOPE_MEDIUM</ComponentName>
+					<ComponentModel>w_at_scope_m4hellokitty</ComponentModel>
+				</Item>
+				<Item>
+					<ComponentName>COMPONENT_AT_AR_AFGRIP</ComponentName>
+					<ComponentModel>w_at_afgripm4hellokittyhellokitty</ComponentModel>
+				</Item>
+			</ExtraComponents>
+		</Item>
+
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>COMPONENT_AK_HELLOKITTY</Name>
+				<Model>w_ar_assaultriflehellokitty</Model>
+				<LocName>WCT_INVALID</LocName>
+				<LocDesc>WCD_INVALID</LocDesc>
+				<AttachBone />
+				<AccuracyModifier type="NULL" />
+				<DamageModifier type="NULL" />
+				<bShownOnWheel value="false" />
+				<CreateObject value="false" />
+				<HudDamage value="0" />
+				<HudSpeed value="0" />
+				<HudCapacity value="0" />
+				<HudAccuracy value="0" />
+				<HudRange value="0" />
+				<TintIndexOverride value="6"/>
+				<ExtraComponents>
+					<Item>
+						<ComponentName>COMPONENT_ASSAULTRIFLE_CLIP_01</ComponentName>
+						<ComponentModel>w_ar_assaultriflehellokitty_mag1</ComponentModel>
+					</Item>
+					<Item>
+						<ComponentName>COMPONENT_ASSAULTRIFLE_CLIP_02</ComponentName>
+						<ComponentModel>w_ar_assaultriflehellokitty_mag2</ComponentModel>
+					</Item>
+					<Item>
+						<ComponentName>COMPONENT_AT_SCOPE_MACRO</ComponentName>
+						<ComponentModel>w_at_scope_akhellokitty</ComponentModel>
+					</Item>
+					<Item>
+						<ComponentName>COMPONENT_AT_AR_SUPP_02</ComponentName>
+						<ComponentModel>w_at_ak_supphellokitty</ComponentModel>
+					</Item>
+				</ExtraComponents>
+		</Item>
+	
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>COMPONENT_AK_HELLOKITTY</Name>
+				<Model>w_ar_assaultriflehellokitty</Model>
+				<LocName>WCT_INVALID</LocName>
+				<LocDesc>WCD_INVALID</LocDesc>
+				<AttachBone />
+				<AccuracyModifier type="NULL" />
+				<DamageModifier type="NULL" />
+				<bShownOnWheel value="false" />
+				<CreateObject value="false" />
+				<HudDamage value="0" />
+				<HudSpeed value="0" />
+				<HudCapacity value="0" />
+				<HudAccuracy value="0" />
+				<HudRange value="0" />
+				<TintIndexOverride value="6"/>
+				<ExtraComponents>
+					<Item>
+						<ComponentName>COMPONENT_ASSAULTRIFLE_CLIP_01</ComponentName>
+						<ComponentModel>w_ar_assaultriflehellokitty_mag1</ComponentModel>
+					</Item>
+					<Item>
+						<ComponentName>COMPONENT_ASSAULTRIFLE_CLIP_02</ComponentName>
+						<ComponentModel>w_ar_assaultriflehellokitty_mag2</ComponentModel>
+					</Item>
+					<Item>
+						<ComponentName>COMPONENT_AT_SCOPE_MACRO</ComponentName>
+						<ComponentModel>w_at_scope_macrohellokitty</ComponentModel>
+					</Item>
+					<Item>
+						<ComponentName>COMPONENT_AT_AR_SUPP_02</ComponentName>
+						<ComponentModel>w_at_ar_supphellokitty</ComponentModel>
+					</Item>
+				</ExtraComponents>
+		</Item>
+
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>COMPONENT_G3_HELLOKITTY</Name>
+				<Model>w_ar_specialcarbinemk2hellokitty</Model>
+				<LocName>WCT_INVALID</LocName>
+				<LocDesc>WCD_INVALID</LocDesc>
+				<AttachBone />
+				<AccuracyModifier type="NULL" />
+				<DamageModifier type="NULL" />
+				<bShownOnWheel value="false" />
+				<CreateObject value="false" />
+				<HudDamage value="0" />
+				<HudSpeed value="0" />
+				<HudCapacity value="0" />
+				<HudAccuracy value="0" />
+				<HudRange value="0" />
+				<TintIndexOverride value="6"/>
+				<ExtraComponents>
+					<Item>
+						<ComponentName>COMPONENT_SPECIALCARBINE_MK2_CLIP_01</ComponentName>
+						<ComponentModel>w_ar_specialcarbinemk2hellokitty_mag1</ComponentModel>
+					</Item>
+					<Item>
+						<ComponentName>COMPONENT_SPECIALCARBINE_MK2_CLIP_02</ComponentName>
+						<ComponentModel>w_ar_specialcarbinemk2hellokitty_mag2</ComponentModel>
+					</Item>
+					<Item>
+						<ComponentName>COMPONENT_AT_SCOPE_MEDIUM_MK2</ComponentName>
+						<ComponentModel>w_at_scope_g3hellokitty</ComponentModel>
+					</Item>
+					<Item>
+						<ComponentName>COMPONENT_AT_AR_AFGRIP_02</ComponentName>
+						<ComponentModel>w_at_ar_afgriphellokitty</ComponentModel>
+					</Item>
+				</ExtraComponents>
+		</Item>
+
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>COMPONENT_GLOCK_HELLOKITTY</Name>
+				<Model>w_pi_glockhellokitty</Model>
+				<LocName>WCT_INVALID</LocName>
+				<LocDesc>WCD_INVALID</LocDesc>
+				<AttachBone />
+				<AccuracyModifier type="NULL" />
+				<DamageModifier type="NULL" />
+				<bShownOnWheel value="false" />
+				<CreateObject value="false" />
+				<HudDamage value="0" />
+				<HudSpeed value="0" />
+				<HudCapacity value="0" />
+				<HudAccuracy value="0" />
+				<HudRange value="0" />
+				<TintIndexOverride value="6"/>
+				<ExtraComponents>
+					<Item>
+						<ComponentName>	COMPONENT_APPISTOL_CLIP_01</ComponentName>
+						<ComponentModel>w_pi_glockhellokitty_mag1</ComponentModel>
+					</Item>
+					<Item>
+						<ComponentName>	COMPONENT_APPISTOL_CLIP_02</ComponentName>
+						<ComponentModel>w_pi_glockhellokitty_mag2</ComponentModel>
+					</Item>
+					<Item>
+						<ComponentName>	COMPONENT_AT_PI_SUPP</ComponentName>
+						<ComponentModel>w_at_pi_supp_glockhellokitty</ComponentModel>
+					</Item>
+				</ExtraComponents>
+		</Item>
+
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>COMPONENT_GLOCKDEROUPA_HELLOKITTY</Name>
+				<Model>w_pi_glockhellokitty</Model>
+				<LocName>WCT_INVALID</LocName>
+				<LocDesc>WCD_INVALID</LocDesc>
+				<AttachBone />
+				<AccuracyModifier type="NULL" />
+				<DamageModifier type="NULL" />
+				<bShownOnWheel value="false" />
+				<CreateObject value="false" />
+				<HudDamage value="0" />
+				<HudSpeed value="0" />
+				<HudCapacity value="0" />
+				<HudAccuracy value="0" />
+				<HudRange value="0" />
+				<TintIndexOverride value="6"/>
+				<ExtraComponents>
+					<Item>
+						<ComponentName>	COMPONENT_CARBINERIFLE_CLIP_01</ComponentName>
+						<ComponentModel>w_ar_glockderoupahellokitty_mag1</ComponentModel>
+					</Item>
+					<Item>
+						<ComponentName>	COMPONENT_CARBINERIFLE_CLIP_02</ComponentName>
+						<ComponentModel>w_ar_glockderoupahellokitty_mag2</ComponentModel>
+					</Item>
+					<Item>
+						<ComponentName>	COMPONENT_AT_SCOPE_MEDIUM</ComponentName>
+						<ComponentModel>w_at_scope_glockderoupahellokitty</ComponentModel>
+					</Item>
+				</ExtraComponents>
+		</Item>
+
+		<Item type="CWeaponComponentVariantModelInfo">
+			<Name>COMPONENT_P90_HELLOKITTY</Name>
+			<Model>w_sb_assaultsmghellokitty</Model>
+			<LocName>WCT_INVALID</LocName>
+			<LocDesc>WCD_INVALID</LocDesc>
+			<AttachBone />
+			<AccuracyModifier type="NULL" />
+			<DamageModifier type="NULL" />
+			<bShownOnWheel value="false" />
+			<CreateObject value="false" />
+			<HudDamage value="0" />
+			<HudSpeed value="0" />
+			<HudCapacity value="0" />
+			<HudAccuracy value="0" />
+			<HudRange value="0" />
+			<TintIndexOverride value="6"/>
+			<ExtraComponents>
+				<Item>
+					<ComponentName>COMPONENT_ASSAULTSMG_CLIP_01</ComponentName>
+					<ComponentModel>w_sb_assaultsmghellokitty_mag1</ComponentModel>
+				</Item>
+				<Item>
+					<ComponentName>COMPONENT_ASSAULTSMG_CLIP_02</ComponentName>
+					<ComponentModel>w_sb_assaultsmghellokitty_mag2</ComponentModel>
+				</Item>
+				<Item>
+					<ComponentName>	COMPONENT_AT_SCOPE_MACRO</ComponentName>
+					<ComponentModel>w_at_scope_mtarhellokitty</ComponentModel>
+				</Item>
+			</ExtraComponents>
+	    </Item>
+		
+		</Infos>
+		<InfoBlobName />
+	</CWeaponComponentInfoBlob>

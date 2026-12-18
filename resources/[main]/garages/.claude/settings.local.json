@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls c:/Users/yskyt/OneDrive/Documents/GitHub/Soul5/Soul/resources/\\\\[main\\\\]/garages/client-side/ && ls c:/Users/yskyt/OneDrive/Documents/GitHub/Soul5/Soul/resources/\\\\[main\\\\]/garages/server-side/)",
+      "Bash(find \"c:/Users/yskyt/OneDrive/Documents/GitHub/Soul5/Soul/resources/\" -name \"fxmanifest.lua\" | xargs grep -l \"manager\" 2>/dev/null | head -10)"
+    ]
+  }
+}

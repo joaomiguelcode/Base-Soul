@@ -1,0 +1,580 @@
+@font-face { font-family: 'thin'; src: url('fonts/thin.ttf') format('truetype'); }
+@font-face { font-family: 'regular'; src: url('fonts/regular.ttf') format('truetype'); }
+@font-face { font-family: 'bold'; src: url('fonts/bold.ttf') format('truetype'); }
+
+::-webkit-scrollbar {
+    width: 7px;
+}
+  
+::-webkit-scrollbar-track {
+    box-shadow: inset 0 0 14px 14px transparent;
+    border: solid 4px transparent;
+    border-left: none;
+}
+  
+::-webkit-scrollbar-thumb {
+    box-shadow: inset 0 0 14px 14px rgba(138, 138, 138, 0.719);
+    border: solid 4px transparent;
+    border-left: none;
+    border-radius: 25px;
+}
+  
+::-webkit-scrollbar-button {
+    display: none;
+}
+
+body {
+    font-family: 'regular';
+    color: white;
+    position: absolute;
+    top: 0;
+    left: 0;
+    margin: 0;
+    width: 100vw;
+    height: 100vh;
+    background: none;
+    background-size: cover;
+    background-position: center;
+    overflow: hidden;
+    user-select: none;
+}
+
+.faded {
+    filter: blur(1px);
+    pointer-events: none;
+}
+
+.flex {
+    display: flex;
+}
+
+.flex-wrap {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.center {
+    position: absolute;
+    top: 50%;
+    right: 50%;
+    transform: translate(50%,-50%);
+}
+
+.agency {
+    position: absolute;
+    left: 50%;
+    bottom: 50%;
+    transform: translate(-50%,50%);
+    background-color: black;
+    background-image: radial-gradient(circle, rgba(73, 73, 73, 0.692) 0%, rgba(31, 31, 31, 0.8) 80%);
+    width: 800px;
+    height:500px;
+    border-radius: 2px;
+    box-shadow: 0 0 .3em rgba(0, 0, 0, 0.3);
+    animation: slideFromBottom .5s ease;
+    padding: 20px;
+}
+
+@keyframes slideFromBottom {
+    0% { bottom: -2000px; opacity: 0; }
+    100% { bottom: 50%; opacity: 1; }
+}
+
+@keyframes slideToBottom {
+    0% { bottom: 50%; opacity: 1; }
+    100% { bottom: -2000px; opacity: 0; }
+}
+
+.agency .title {
+    position: absolute;
+    left: 0;
+    top: -55px;
+    line-height: 30px;
+    font-family: 'bold';
+    font-size: 23px;
+    background-image: linear-gradient(to right, rgba(12, 12, 12, 0.9), transparent);
+    padding: 7px 10px;
+    border-radius: 2px;
+    color: rgb(255, 255, 255);
+    border-width: 2px;
+    border-style: solid;
+    border-image: linear-gradient(to right, #56c4f2, transparent) 1;
+    border-right: none;
+    text-shadow: 0 0 .3em rgba(0,0,0,0.3);
+    padding-right: 50px;
+}
+
+.agency .title i {
+    color: #56c4f2;
+    margin: 5px;
+}
+
+.agency .header {
+    height: 30px;
+    line-height: 30px;
+    display: flex;
+}
+
+.agency .navbar {
+    width: 100%;
+    display: flex;
+}
+
+.agency .navbar .item {
+    width: 220px;
+    margin: 0px auto;
+    font-family: 'regular';
+    font-size: 14px;
+    text-shadow: 0 0 .5em rgba(0, 0, 0, 0.404);
+    letter-spacing: 2px;
+    opacity: .8;
+    text-transform: uppercase;
+    background-color: rgba(255, 255, 255, 0.192);
+    padding: 10px 10px;
+    text-align: center;
+    transition: all ease-in-out .3s;
+    cursor: pointer;
+    height: 20px;
+    line-height: 20px;
+    border: solid 2px transparent;
+}
+
+.agency .navbar .item:hover {
+    background-color: rgba(255, 255, 255, 0.3);
+}
+
+.agency .navbar .item.active {
+    border-width: 2px;
+    border-style: solid;
+    border-image: linear-gradient(to top, #56c4f2, transparent) 1;
+    text-shadow: 0 0 .5em rgba(255, 255, 255, 0.185);
+    background-color: rgba(255, 255, 255, 0.3);
+}
+
+.agency #page {
+    margin-top: 15px;
+    width: 100%;
+    height: 440px;
+    background-color: rgba(255, 255, 255, 0.041);
+    overflow: hidden;
+    overflow-y: scroll;
+}
+
+.job-list {
+    margin-top: 5px;
+    margin-left: 4px;
+    display: flex;
+    flex-wrap: wrap;
+    max-height: 450px;
+    overflow: hidden;
+    overflow-y: scroll;
+}
+
+.job-list::-webkit-scrollbar {
+    display: none;
+}
+
+.job {
+    margin: 10px 5px;
+    overflow: hidden;
+    background-color: rgba(255, 255, 255, 0.05);
+    width: 385px;
+    padding: 5px 0px;
+    position: relative;
+    background-image: linear-gradient(to top, rgba(34, 34, 82, 0.067), transparent);
+}
+
+.job img {
+    margin: 10px 10px;
+    width: 364px;
+    height: 150px;
+    border-width: 1px;
+    border-style: solid;
+    border-image: linear-gradient(to top, #56c4f2, transparent) 1;
+    border-top: none;
+    background-image: linear-gradient(to top, #56c4f211, transparent);
+}
+
+.job .infos {
+    margin-left: 15px;
+}
+
+.job .infos .name {
+    margin-top: 5px;
+    font-family: bold;
+    border-bottom: solid 2px #56c4f29a;
+    padding-bottom: 5px;
+    width: max-content;
+    height: max-content;
+    text-transform: uppercase;
+    text-shadow: 0 0 .3em rgba(0,0,0,0.3);
+    letter-spacing: 1px;
+}
+
+.job .infos .name i {
+    color: #56c4f2;
+}
+
+.job .infos .desc {
+    font-size: 14px;
+    width: calc(100% - 10px);
+    height: 60px;
+    overflow: hidden;
+    color: rgb(224, 224, 224);
+    text-shadow: 0 0 .3em rgba(0,0,0,0.3);
+}
+
+.job .level {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    font-size: 14px;
+    text-shadow: 0 0 .3em rgba(0,0,0,0.3);
+    background-color: rgba(255, 255, 255, 0.192);
+    padding: 4px 10px;
+}
+
+.job .level i {
+    margin-right: 5px;
+}
+
+.job .level span {
+    color: #56c4f2;
+    font-family: bold;
+}
+
+.job .start {
+    width: calc(100% - 20px);
+    margin: 10px;
+    background-color: rgba(255, 255, 255, 0.192);
+    border-radius: 1px;
+    height: 30px;
+    text-align: center;
+    line-height: 30px;
+    cursor: pointer;
+    transition: all ease-in-out .25s;
+    box-shadow: 0 0 .3em rgba(0,0,0,0.2);
+    font-size: 14px;
+    text-shadow: 0 0 .5em rgba(0, 0, 0, 0.404);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.job .start:hover {
+    background-color: rgba(255, 255, 255, 0.308);
+    color: #56c4f2;
+}
+
+.bonuses {
+    width: calc(100% - 15px);
+    max-height: 360px;
+    margin: 10px 10px;
+    overflow: hidden;
+    overflow-y: scroll;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.bonus {
+    position: relative;
+    margin: 5px;
+    width: 98px;
+    height: 98px;
+    background-image: radial-gradient(circle, #ffffff36 0%, rgba(255, 255, 255, 0.05) 80%);
+    border-radius: 2px;
+    box-shadow: 0 0 .3em rgba(0,0,0,0.3);
+    cursor: pointer;
+    border-width: 1px;
+    border-style: solid;
+    border-image: linear-gradient(to top, #56c4f2, transparent) 1;
+}
+
+.bonus .value {
+    position: absolute;
+    left: 50%;
+    bottom: 5px;
+    transform: translateX(-50%);
+    font-family: bold;
+    width: 100%;
+    text-align: center;
+    font-size: 14px;
+}
+
+.bonus .hours {
+    position: absolute;
+    left: 50%;
+    top: 5px;
+    transform: translateX(-50%);
+    width: 100%;
+    text-align: center;
+    font-size: 12px;
+    color: rgb(224, 224, 224);
+    text-shadow: 0 0 .3em rgba(0,0,0,0.3);
+}
+
+.bonus i {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    font-size: 30px;
+    color: #56c4f2;
+    text-shadow: 0 0 .3em #56c4f250;
+}
+
+.bonus.locked, .bonus.collected {
+    cursor: not-allowed;
+    border-image: linear-gradient(to top, #a5a5a5, transparent) 1;
+}
+
+.bonus.locked, .bonus.collected, .bonus.locked i, .bonus.locked .hours, .bonus.collected .hours {
+    color: gray;
+    text-shadow: none;
+}
+
+.bonus.collected i {
+    color: rgb(177, 177, 177);
+    text-shadow: none;
+}
+
+.career {
+    position: relative;
+    width: calc(100% - 15px);
+    height: 360px;
+}
+
+.career .card {
+    width: 400px;
+    height: 295px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    box-shadow: 0 10px 6px -6px rgba(0,0,0,0.3);
+    background-color: rgb(31, 31, 31);
+    background-image: linear-gradient(to bottom,  transparent , #ffffff2a);
+    border-width: 1px;
+    border-style: solid;
+    border-image: linear-gradient(to top, #56c4f2, transparent) 1;
+    border-top: none;
+}
+
+.career .card .c-title {
+    font-family: 'bold';
+    margin-top: 10px;
+    text-align: center;
+    letter-spacing: 1px;
+    color: #56c4f2;
+    padding-bottom: 10px;
+    border-bottom: solid 1px #56c4f246;
+    width: calc(100% - 20px);
+    margin: 10px;
+    text-shadow: 0 0 .3em #56c4f23f;
+}
+
+.career .infos {
+    margin: 10px;
+    width: calc(100% - 20px);
+    height: 100px;
+    display: flex;
+}
+
+.career .infos img {
+    width: 100px;
+    height: 100px;
+    border-width: 2px;
+    border-style: solid;
+    border-image: linear-gradient(to top, #56c4f2, transparent) 1;
+}
+
+.career .infos .c-infos {
+    margin-top: 5px;
+    margin-left: 10px;
+    width: 300px;
+}
+
+.career .infos .info {
+    margin-bottom: 10px;
+    display: flex;
+    width: 100%;
+    height: 26px;
+    line-height: 26px;
+}
+
+.career .infos .info .key {
+    width: 100px;
+    color: rgb(219, 219, 219);
+    background-color: rgb(99, 99, 99);
+    padding-left: 10px;
+}
+
+.career .infos .info .key i {
+    color: #56c4f2;
+    width: 20px;
+    text-align: justify;
+}
+.career .infos .info .value {
+    width: 160px;
+    background-image: linear-gradient(to right, rgb(99, 99, 99) , transparent);
+    font-size: 14px;
+    text-shadow: 0 0 .5em rgba(0, 0, 0, 0.404);
+    letter-spacing: 1px;
+    color: rgba(255,255,255,0.8);
+    white-space: nowrap;                  
+    overflow: hidden; 
+    text-overflow: ellipsis;
+    text-transform: uppercase;
+}
+
+.career .card .c-info {
+    margin-top: 15px;
+    width: calc(100% - 20px);
+    margin-left: 10px;
+    height: 30px;
+    line-height: 30px;
+}
+
+.career .card .c-info .key {
+    background-color: #768d1c;
+    padding: 0px 15px;
+    width: calc(100% - 30px);
+    text-shadow: 0 0 .5em rgba(0, 0, 0, 0.404);
+    letter-spacing: 1px;
+    color: rgba(255,255,255,0.8);
+    text-align: center;
+}
+
+.career .card .c-info .exp {
+    position: relative;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.career .card .c-info .exp .level {
+    width: 60px;
+    background-color: #313131;
+    text-align: center;
+    text-shadow: 0 0 .5em rgba(0, 0, 0, 0.404);
+    letter-spacing: 1px;
+    font-family: 'bold';
+}
+
+.career .card .c-info .exp .level.next {
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    font-family: 'regular';
+}
+
+.career .card .c-info .exp .bar {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    width: 230px;
+    height: 4px;
+    background-color: black;
+}
+
+
+.career .card .c-info .exp .bar .fill {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 30%;
+    height: 4px;
+    background-color: #56c4f2;
+    box-shadow: 0 0 .3em #56c4f241;
+}
+
+.career .card .c-info .exp .number {
+    color: rgb(219,219,219);
+    position: absolute;
+    bottom: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+    text-shadow: 0 0 .5em rgba(0, 0, 0, 0.404);
+    letter-spacing: 1px;
+    font-size: 12px;
+}
+
+.worked-hours { 
+    margin-top: 20px;
+    text-align: center;
+    text-shadow: 0 0 .5em rgba(0, 0, 0, 0.3);
+    letter-spacing: 1px;
+    font-size: 12px;
+    background-color: #afafaf57;
+    padding: 2px 5px;
+    height: 26px;
+    line-height: 26px;
+}
+
+.worked-hours span {
+    color: #56c4f2;
+    font-family: 'bold';
+}
+
+#job-tip {
+    left: 330px;
+    bottom: 20px;
+    position: absolute;
+    background-color: black;
+    background-image: linear-gradient(to bottom,  transparent , #ffffff2a);
+    border-width: 1px;
+    border-style: solid;
+    border-image: linear-gradient(to top, #56c4f2, transparent) 1;
+    border-top: none;
+    border-radius: 2px;
+    box-shadow: 0 10px 6px -6px rgba(0,0,0,0.3);
+    padding: 10px;
+    max-width: 350px;
+    opacity: .8;
+    animation: slideTip .4s ease;
+}
+
+@keyframes slideTip {
+    
+    0% { bottom: -500px; opacity: 0; }
+    100% { bottom: 20px; opacity: .8; }
+
+}
+
+#job-tip .end {
+    color: rgb(210,210,210);
+    text-align: center;
+    text-shadow: 0 0 .5em rgba(0, 0, 0, 0.3);
+    letter-spacing: 1px;
+    font-size: 10px;
+    margin-top: 5px;
+}
+
+#job-tip .end span {
+    color: white;
+    font-family: bold;
+}
+
+#job-tip .tip {
+    color: white;
+    text-transform: uppercase;
+    font-size: 13px;
+    background-color: #ffffff2a;
+    padding: 5px 10px;
+    text-align: center;
+}
+
+#job-tip .tip b, #job-tip .tip span {
+    color: #56c4f2;
+    font-family: 'regular';
+    font-weight: 100;
+}
+
+#job-tip .title {
+    position: absolute;
+    left: 0;
+    top: -30px;
+    background-color: #768d1c;
+    padding: 3px 5px;
+    font-family: 'bold';
+    box-shadow: 0 0 .3em rgba(0,0,0,0.3);
+}

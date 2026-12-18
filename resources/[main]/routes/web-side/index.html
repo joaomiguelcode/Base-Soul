@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rotas de Drogas</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div id="app">
+        <div class="backdrop" onclick="closeModal()"></div>
+        <div class="container">
+            <header>
+                <h1>ROTA DE DROGAS</h1>
+                <button class="btn-close" onclick="closeModal()">✕</button>
+            </header>
+
+            <div class="content">
+                <div class="route-options">
+                    <div class="option-card" id="option-individual" onclick="selectOption('individual')">
+                        <h3>Rota Individual</h3>
+                        <p>Inicie a rota sozinho</p>
+                    </div>
+
+                    <div class="option-card" id="option-group" onclick="selectOption('group')">
+                        <h3>Rota em Grupo</h3>
+                        <p>Inicie a rota em grupo</p>
+                    </div>
+                </div>
+
+                <div class="group-section hidden" id="group-section">
+                    <div class="input-group">
+                        <label>Adicionar Participante</label>
+                        <div class="input-with-button">
+                            <input type="text" id="participant-id" placeholder="Digite o Passporte do jogador" maxlength="10">
+                            <button class="btn btn-add" onclick="addParticipant()">ADICIONAR</button>
+                        </div>
+                        <small>Digite o Passporte do jogador e envie uma solicitação</small>
+                    </div>
+                    
+                    <div class="participants-list" id="participants-list">
+                        <div class="participants-header">
+                            <label>Participantes (<span id="participants-count">0</span>)</label>
+                        </div>
+                        <div class="participants-container" id="participants-container">
+                            <p class="empty-message">Nenhum participante adicionado</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="actions">
+                    <button class="btn btn-primary" id="btn-start" onclick="startRoute()">INICIAR</button>
+                    <button class="btn btn-secondary" onclick="closeModal()">CANCELAR</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>
+

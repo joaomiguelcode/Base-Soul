@@ -1,0 +1,196 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@500;600;700;800;900&display=swap");
+
+body {
+    margin: 0;
+    padding: 0;
+    zoom: 140%;
+    overflow: hidden;
+}
+
+.callsystem-body {
+    display: none;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+}
+
+.incoming-calls {
+    top: 52%;
+    transform: translateY(-50%);
+    right: 65px;
+    width: 227px;
+    height: 333px;
+    box-sizing: border-box;
+    background-color: rgba(30,30, 30, 0.9);
+    border: 1.4px solid rgba(86, 196, 242, 0.75);
+    border-radius: 8px;
+    position: absolute;
+}
+
+.incoming-calls .title {
+    left: 12px;
+    top: 13px;
+    font-size: 14px;
+    font-weight: 900;
+    font-family: "Roboto";
+    color: rgb(255, 255, 255);
+    position: absolute;
+}
+
+.incoming-calls .title2 {
+    left: 12px;
+    top: 27px;
+    font-size: 12px;
+    font-weight: 900;
+    font-family: "Roboto";
+    color: rgba(86, 196, 242, 0.75);
+    position: absolute;
+}
+
+.incoming-calls .informations {
+    width: 100%;
+    height: 43px;
+    bottom: 0;
+    background-color: rgba(17, 17, 17,0.8);
+    border-radius: 0 0 12px 12px;
+    position: absolute;
+}
+
+.incoming-calls .informations svg {
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    position: absolute;
+}
+
+.incoming-calls .informations .title {
+    left: 28px;
+    font-size: 9px;
+    font-weight: 900;
+    font-family: "Roboto";
+    color: rgba(86, 196, 242, 0.75);
+    position: absolute;
+}
+
+.incoming-calls .informations .description {
+    top: 24px;
+    left: 28px;
+    font-size: 7px;
+    font-weight: 900;
+    font-family: "Roboto";
+    color: white;
+    position: absolute;
+}
+
+.notify-icon {
+    top: 13px;
+    right: 20px;
+    position: absolute;
+}
+
+.notify-icon a {
+    top: -2px;
+    right: -4px;
+    width: 11px;
+    height: 11px;
+    border-radius: 5.5px;
+    background-color: rgba(255, 255, 255, 0.15);
+    font-size: 8px;
+    font-weight: 700;
+    font-family: "Roboto";
+    text-align: center;
+    color: rgb(255, 255, 255);
+    box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.79);
+    position: absolute;
+}
+
+.incoming-calls .calls {
+    left: 50%;
+    top: 47px;
+    max-height: 235px;
+    transform: translateX(-50%);
+    overflow-y: scroll;
+    position: absolute;
+}
+
+.incoming-calls .calls > div {
+    display: flex;
+    margin-right: 1px;
+    width: 202px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    box-sizing: border-box;
+    background-color: rgba(1, 1, 1, 0.45);
+    border: 1px solid #262627;
+    border-radius: 2px;
+    position: relative;
+}
+
+.incoming-calls .calls > div:not(:last-child) {
+    margin-bottom: 5px;
+}
+
+.incoming-calls .calls > div::before {
+    content: "";
+    left: -1px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 1.6px;
+    height: 70%;
+    background-color: rgba(86, 196, 242, 0.75);
+    border-radius: 1px;
+    position: absolute;
+}
+
+.incoming-calls .calls > div .text {
+    max-width: 160px;
+    word-wrap: break-word;
+    left: 13px;
+    position: relative;
+}
+
+.incoming-calls .calls > div .called {
+    font-size: 8px;
+    font-weight: 600;
+    font-family: "Roboto";
+    color: white;
+}
+
+.incoming-calls .calls > div .description {
+    font-size: 9px;
+    font-weight: 700;
+    font-family: "Roboto";
+    color: white;
+}
+
+.incoming-calls .calls > div .accept-btn {
+    top: 50%;
+    transform: translateY(-50%);
+    right: 8px;
+    width: 18px;
+    height: 18px;
+    background-color: rgba(86, 196, 242, 0.75);
+    border-radius: 4px;
+    cursor: pointer;
+    transition: 0.2s;
+    position: absolute;
+}
+
+.incoming-calls .calls > div .accept-btn:hover {
+    background-color: rgba(59, 59, 59, 0.75);
+}
+
+.incoming-calls .calls > div .accept-btn svg {
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    position: absolute;
+}
+
+.incoming-calls .calls::-webkit-scrollbar {
+    width: 2px;
+}
+
+.incoming-calls .calls::-webkit-scrollbar-thumb {
+    background-color: rgba(86, 196, 242, 0.75);
+}

@@ -1,0 +1,10 @@
+CREATE TABLE IF NOT EXISTS menu_garages (
+  id VARCHAR(20) NOT NULL PRIMARY KEY,
+  coords TEXT NOT NULL,
+  spawns TEXT NOT NULL,
+  name VARCHAR(100) NOT NULL DEFAULT 'Garage',
+  payment TINYINT(1) DEFAULT 0,
+  level INT DEFAULT 1,
+  perm VARCHAR(100) DEFAULT '',
+  vehicles TEXT DEFAULT '[]'
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;

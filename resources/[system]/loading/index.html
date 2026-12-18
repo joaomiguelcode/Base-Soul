@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <title>Loading Screen</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+        <link href="style.css" rel="stylesheet" type="text/css">
+    </head>
+    <body>
+        <audio id="music"></audio>
+        <video id="myVideo" autoplay muted loop playsinline preload="auto">
+            <source src="video.webm" type="video/webm">
+        </video>
+
+        <div class="player">
+            <img class="player-cover" id="cover" src="cover.png" alt="">
+            <div class="player-body">
+                <div class="player-info">
+                    <p id="title">Carregando...</p>
+                    <span id="artist">Soul Network</span>
+                </div>
+                <div class="player-row">
+                    <button class="ctrl" onclick="prevMusic()">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M18,4 L8,12 L18,20 Z M5,4 H7 V20 H5 Z"/>
+                        </svg>
+                    </button>
+                    <button class="ctrl ctrl-main" onclick="togglePlay()">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path id="playIcon" d="M6,4 H10 V20 H6 Z M14,4 H18 V20 H14 Z"/>
+                        </svg>
+                    </button>
+                    <button class="ctrl" onclick="skipMusic()">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M6,4 L16,12 L6,20 Z M17,4 H19 V20 H17 Z"/>
+                        </svg>
+                    </button>
+                    <input type="range" id="volume" min="0" max="100" value="50">
+                </div>
+            </div>
+        </div>
+
+        <script type="text/javascript">
+            var playlist = [
+                { title: "Díario de um Cafajeste", artist: "MC's Lele JP, Ryan SP, Meno k, Negão Original, Tuto", cover: "cover.png", src: "audio.mp3" }
+            ];
+
+            var current = 0;
+            var paused = false;
+            var music = document.getElementById("music");
+            var volInput = document.getElementById("volume");
+
+            var PLAY_PATH  = 'M5,3 L19,12 L5,21 Z';
+            var PAUSE_PATH = 'M6,4 H10 V20 H6 Z M14,4 H18 V20 H14 Z';
+
+            function setIcon(playing) {
+                document.getElementById("playIcon").setAttribute("d", playing ? PAUSE_PATH : PLAY_PATH);
+            }
+
+            function loadTrack(index, autoplay) {
+                var t = playlist[index];
+                music.src = t.src;
+                document.getElementById("cover").src = t.cover;
+                document.getElementById("title").textContent = t.title;
+                document.getElementById("artist").textContent = t.artist;
+                if (autoplay !== false) {
+                    music.load();
+                    music.play().catch(function() {});
+                }
+            }
+
+            function togglePlay() {
+                paused = !paused;
+                if (paused) {
+                    music.pause();
+                    setIcon(false);
+                } else {
+                    music.play().catch(function() {});
+                    setIcon(true);
+                }
+            }
+
+            function skipMusic() {
+                current = (current + 1) % playlist.length;
+                paused = false;
+                loadTrack(current);
+                setIcon(true);
+            }
+
+            function prevMusic() {
+                current = (current - 1 + playlist.length) % playlist.length;
+                paused = false;
+                loadTrack(current);
+                setIcon(true);
+            }
+
+            function updateVolume(val) {
+                volInput.style.background = "linear-gradient(to right, rgba(255,255,255,0.82) 0%, rgba(255,255,255,0.82) " + val + "%, rgba(255,255,255,0.18) " + val + "%, rgba(255,255,255,0.18) 100%)";
+            }
+
+            volInput.addEventListener("input", function() {
+                music.volume = this.value / 100;
+                updateVolume(this.value);
+            });
+
+            document.addEventListener("keypress", function(e) {
+                if (e.key === "p") togglePlay();
+            });
+
+            
+            music.volume = 0.5;
+            loadTrack(0, false);
+            music.play().catch(function() {});
+            updateVolume(50);
+
+            
+            (function () {
+                var v = document.getElementById("myVideo");
+                if (!v) return;
+                function restart() {
+                    v.currentTime = 0;
+                    var p = v.play();
+                    if (p && p.catch) p.catch(function () {});
+                }
+                v.addEventListener("ended", restart);
+                v.addEventListener("stalled", restart);
+                v.addEventListener("pause", function () { if (!v.ended) restart(); });
+                var lastT = -1, frozenTicks = 0;
+                setInterval(function () {
+                    if (v.ended) { restart(); return; }
+                    var t = v.currentTime;
+                    if (lastT >= 0 && t === lastT && !v.paused) {
+                        frozenTicks++;
+                        if (frozenTicks >= 2) { frozenTicks = 0; restart(); }
+                    } else {
+                        frozenTicks = 0;
+                    }
+                    lastT = t;
+                }, 250);
+            })();
+        </script>
+    </body>
+</html>

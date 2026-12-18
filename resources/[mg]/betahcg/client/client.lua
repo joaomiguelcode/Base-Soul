@@ -1,0 +1,10 @@
+RegisterNetEvent("betahcg:open")
+AddEventHandler("betahcg:open", function(data)
+	SetNuiFocus(true, true)
+	SendNUIMessage({ action = "open", name = data.name, age = data.age, document = data.document, result = data.result })
+end)
+
+RegisterNUICallback("close", function(_, cb)
+	SetNuiFocus(false, false)
+	cb("ok")
+end)

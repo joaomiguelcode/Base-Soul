@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Remap System</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div id="app">
+        <div class="container">
+            <header>
+                <h1>REMAP SYSTEM</h1>
+                <button class="btn" onclick="closePanel()">✕</button>
+            </header>
+
+            <div class="tabs">
+                <button class="active" onclick="switchTab(0)">Configuração</button>
+                <button onclick="switchTab(1)">Compartilhar</button>
+            </div>
+
+            <div class="tab-content active" id="tab-config">
+                <div class="slider-group">
+                    <div class="slider-label">
+                        <span>Força do Motor</span>
+                        <span id="val-motorForce">0.25</span>
+                    </div>
+                    <input type="range" id="motorForce" min="0.1" max="0.30" step="0.01" value="0.25" oninput="updateSlider('motorForce', this.value)">
+                </div>
+
+                <div class="slider-group">
+                    <div class="slider-label">
+                        <span>Força nas Curvas</span>
+                        <span id="val-curveForce">22.5</span>
+                    </div>
+                    <input type="range" id="curveForce" min="20.0" max="25.0" step="0.01" value="22.5" oninput="updateSlider('curveForce', this.value)">
+                </div>
+
+                <div class="slider-group">
+                    <div class="slider-label">
+                        <span>Freio</span>
+                        <span id="val-brakeForce">0.3</span>
+                    </div>
+                    <input type="range" id="brakeForce" min="0.1" max="5.0" step="0.01" value="0.3" oninput="updateSlider('brakeForce', this.value)">
+                </div>
+
+                <div class="slider-group">
+                    <div class="slider-label">
+                        <span>Tração em Baixa Velocidade</span>
+                        <span id="val-lowTraction">0.3</span>
+                    </div>
+                    <input type="range" id="lowTraction" min="0.1" max="0.5" step="0.01" value="0.3" oninput="updateSlider('lowTraction', this.value)">
+                </div>
+
+                <div class="slider-group">
+                    <div class="slider-label">
+                        <span>Tração Dianteira</span>
+                        <span id="val-frontTraction">0.48</span>
+                    </div>
+                    <input type="range" id="frontTraction" min="0.28" max="0.68" step="0.01" value="0.48" oninput="updateSlider('frontTraction', this.value)">
+                </div>
+
+                <div class="slider-group">
+                    <div class="slider-label">
+                        <span>Troca de Marchas (↑)</span>
+                        <span id="val-upshiftSpeed">7.0</span>
+                    </div>
+                    <input type="range" id="upshiftSpeed" min="5.0" max="9.0" step="0.01" value="7.0" oninput="updateSlider('upshiftSpeed', this.value)">
+                </div>
+
+                <div class="slider-group">
+                    <div class="slider-label">
+                        <span>Troca de Marchas (↓)</span>
+                        <span id="val-downshiftSpeed">6.0</span>
+                    </div>
+                    <input type="range" id="downshiftSpeed" min="4.0" max="8.0" step="0.01" value="6.0" oninput="updateSlider('downshiftSpeed', this.value)">
+                </div>
+
+                <div class="actions">
+                    <button class="btn btn-primary" onclick="applyConfig()">Aplicar</button>
+                    <button class="btn btn-danger" onclick="resetConfig()">Resetar</button>
+                </div>
+            </div>
+
+            <!-- TAB 2: COMPARTILHAR -->
+            <div class="tab-content" id="tab-share">
+                <h3 style="margin-bottom: 15px; font-size: 14px; text-align: center;">Gerar Código de Compartilhamento</h3>
+                
+                <div class="info-box">
+                    Gere um código único para sua configuração e compartilhe com amigos!
+                </div>
+
+                <button class="btn btn-primary" onclick="generateCode()" style="width: 100%; margin-bottom: 15px;">Gerar Código</button>
+                
+                <div class="code-display" id="codeDisplay" style="display: none;">
+                    <div style="font-size: 11px; color: var(--text-muted); margin-bottom: 8px;">SEU CÓDIGO:</div>
+                    <div class="code-text" id="generatedCode">XXXX-XXXX</div>
+                    <input type="hidden" id="configStr">
+                    <button class="btn" onclick="copyCode()" style="margin-top: 10px; width: 100%;">Copiar Código</button>
+                </div>
+
+                <div style="margin: 30px 0; height: 1px; background: var(--border);"></div>
+
+                <h3 style="margin-bottom: 15px; font-size: 14px; text-align: center;">Importar Configuração</h3>
+                
+                <div class="info-box">
+                    Cole um código para importar uma configuração compartilhada.
+                </div>
+
+                <div class="input-group">
+                    <input type="text" id="importCode" placeholder="Cole o código aqui..." style="text-transform: uppercase;">
+                    <button class="btn btn-primary" onclick="importCode()">Importar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>

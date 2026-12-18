@@ -1,0 +1,382 @@
+@import url("https://fonts.googleapis.com/css2?family=Actor&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Ubuntu:wght@100..900&display=swap");
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Actor", sans-serif;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  -webkit-touch-callout: none;
+}
+
+#app {
+  display: none;
+  animation: fadeIn 0.5s ease;
+}
+
+#app .vote-container {
+  display: flex;
+  width: 88.875rem;
+  height: 41.875rem;
+  padding: 2.125rem 2.25rem 2.125rem 2.875rem;
+  align-items: center;
+  gap: 3.5rem;
+  flex-shrink: 0;
+
+  border-radius: 2.1875rem;
+  background: linear-gradient(145deg, #ddd6ca 0%, #ccc5b8 100%);
+  box-shadow:
+    0 24px 64px rgba(0, 0, 0, 0.45),
+    0 8px 20px rgba(0, 0, 0, 0.25),
+    inset 0 1px 0 rgba(255, 255, 255, 0.35);
+}
+
+#app .vote-container .screen-finish {
+  display: none;
+  width: 49.5625rem;
+  height: 35.75rem;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  flex-shrink: 0;
+
+  border-radius: 0.625rem;
+  border: 3px solid #000;
+  background: linear-gradient(135deg, #f0f0f0 0%, #c8c8c8 100%);
+  box-shadow: inset 0 2px 10px rgba(0, 0, 0, 0.12);
+}
+
+#app .vote-container .screen-finish h1 {
+  color: #111;
+  font-family: "Actor", sans-serif;
+  font-size: 9rem;
+  font-weight: 400;
+  letter-spacing: 0.2em;
+  line-height: 1;
+}
+
+#app .vote-container .screen-finish p {
+  color: #444;
+  font-family: "Actor", sans-serif;
+  font-size: 1.5rem;
+  letter-spacing: 0.05em;
+}
+
+
+#app .vote-container .screen {
+  width: 49.5625rem;
+  height: 35.75rem;
+  flex-shrink: 0;
+
+  padding: 1.31rem 2rem;
+
+  border-radius: 0.625rem;
+  border: 3px solid #000;
+  background: linear-gradient(135deg, #efefef 0%, #d0d0d0 100%);
+  box-shadow:
+    inset 0 2px 8px rgba(0, 0, 0, 0.1),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.4);
+  position: relative;
+}
+
+#app .vote-container .screen h4 {
+  color: #555;
+  font-family: "Actor", sans-serif;
+  font-size: 1.1rem;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  line-height: normal;
+  border-bottom: 1.5px solid rgba(0, 0, 0, 0.2);
+  padding-bottom: 0.3rem;
+  display: inline-block;
+}
+
+#app .vote-container .screen h3 {
+  color: #111;
+  font-family: "Actor", sans-serif;
+  font-size: 2rem;
+  font-weight: 400;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  line-height: normal;
+
+  position: absolute;
+  top: 7rem;
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+}
+
+#app .vote-container .screen .vote-details {
+  position: absolute;
+  bottom: 8rem;
+  left: 2rem;
+}
+
+#app .vote-container .screen .vote-details .keys {
+  display: flex;
+  gap: 0.6rem;
+  margin-bottom: 1rem;
+}
+
+#app .vote-container .screen .vote-details .keys .key {
+  display: inline-flex;
+  padding: 1.25rem 1.3125rem;
+  flex-direction: column;
+  width: 4.75rem;
+  height: 7.25rem;
+  justify-content: center;
+  align-items: center;
+
+  border: 1.5px solid #000;
+
+  color: #000;
+  font-family: "Ubuntu", sans-serif;
+  font-size: 4rem;
+  font-weight: 400;
+  line-height: normal;
+}
+
+#app .vote-container .screen .vote-details p {
+  color: #111;
+  font-family: "Actor", sans-serif;
+  font-size: 1.4rem;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+#app .vote-container .screen .pictures {
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+  gap: 0.5rem;
+
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+}
+
+#app .vote-container .screen .pictures div {
+  border: 2px solid #222;
+  border-radius: 0.25rem;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+
+#app .vote-container .screen .pictures div:first-child img {
+  width: 12.75rem;
+  height: 13.5625rem;
+  flex-shrink: 0;
+  aspect-ratio: 204/217;
+  display: block;
+  object-fit: cover;
+}
+
+#app .vote-container .screen .pictures div:last-child img {
+  width: 9rem;
+  height: 9.1875rem;
+  aspect-ratio: 48/49;
+  display: block;
+  object-fit: cover;
+}
+
+#app .vote-container .screen .pictures div p {
+  color: #000;
+  font-family: "Actor", sans-serif;
+  font-size: 1.1rem;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  line-height: normal;
+  width: 100%;
+  background-color: rgba(255, 255, 255, 0.9);
+  text-align: center;
+  padding: 0.2rem 0;
+}
+
+#app .vote-container .screen .separator {
+  width: 100%;
+  height: 0.25rem;
+  flex-shrink: 0;
+  background: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent);
+  position: absolute;
+  bottom: 6rem;
+  left: 0;
+}
+
+#app .vote-container .tips {
+  display: flex;
+  width: 100%;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  align-items: flex-end;
+  justify-content: space-between;
+
+  padding: 0.4rem 0.75rem 0.5rem;
+  border-top: 1.5px solid rgba(0, 0, 0, 0.18);
+  background: rgba(0, 0, 0, 0.04);
+  border-radius: 0 0 0.5rem 0.5rem;
+}
+
+#app .vote-container .tips .tips-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+}
+
+#app .vote-container .tips .tips-wrapper p {
+  color: #333;
+  font-family: "Actor", sans-serif;
+  font-size: 1.2rem;
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+#app .vote-container .tips .tips-wrapper p:first-child {
+  font-size: 1rem;
+  letter-spacing: 0.05em;
+  color: #555;
+  text-transform: uppercase;
+}
+
+#app .vote-container .tips img {
+  max-height: 2.25rem;
+}
+
+#app .vote-container .keyboard {
+  display: flex;
+  width: 29.625rem;
+  height: 35.875rem;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1.4rem;
+  flex-shrink: 0;
+
+  border-radius: 0.75rem;
+  background: linear-gradient(160deg, #2e2e2e 0%, #1a1a1a 100%);
+  border: 1px solid #3a3a3a;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.06),
+    0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+#app .vote-container .keyboard .keyboard-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  place-items: center;
+
+  gap: 2.12rem;
+}
+
+#app .vote-container .keyboard .keyboard-grid .keyboard-key {
+  display: flex;
+  width: 6.875rem;
+  height: 4.375rem;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.4rem 0.625rem 0.4rem 0.75rem;
+  border: none;
+  flex-shrink: 0;
+  border-radius: 0.625rem;
+  background: linear-gradient(160deg, #2a2a2a 0%, #111111 100%);
+  box-shadow:
+    0 4px 8px rgba(0, 0, 0, 0.6),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  cursor: pointer;
+  transition: transform 0.07s ease, box-shadow 0.07s ease;
+}
+
+#app .vote-container .keyboard .keyboard-grid .keyboard-key p {
+  color: #ffffff;
+  font-family: "Ubuntu", sans-serif;
+  font-size: 2.75rem;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+
+#app .vote-container .keyboard .keyboard-grid .keyboard-key:hover {
+  background: linear-gradient(160deg, #2e2e2e 0%, #181818 100%);
+}
+
+#app .vote-container .keyboard .keyboard-grid .keyboard-key:active {
+  transform: scale(0.92) translateY(2px);
+  box-shadow:
+    0 1px 2px rgba(0, 0, 0, 0.8),
+    inset 0 2px 4px rgba(0, 0, 0, 0.35);
+}
+
+#app .vote-container .keyboard .keyboard-grid .keyboard-key.key-pressed {
+  animation: keyPress 0.2s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+#app .vote-container .keyboard .keyboard-grid button.keyboard-key img {
+  height: 1.1rem;
+  flex-shrink: 0;
+  opacity: 0.6;
+  align-self: flex-end;
+  margin-bottom: 0.2rem;
+}
+
+#app .vote-container .keyboard .actions {
+  display: flex;
+  align-items: center;
+  gap: 2.12rem;
+}
+
+#app .vote-container .keyboard .actions img {
+  width: 6.875rem;
+  height: 3.75rem;
+  flex-shrink: 0;
+  cursor: pointer;
+  transition: transform 0.07s ease, opacity 0.07s ease;
+}
+
+#app .vote-container .keyboard .actions img:active {
+  transform: scale(0.9) translateY(2px);
+  opacity: 0.85;
+}
+
+#app .vote-container .keyboard .actions img.key-pressed {
+  animation: imgPress 0.2s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+#app .vote-container .keyboard .actions img:last-child {
+  display: flex;
+  width: 8.3125rem;
+  height: 5rem;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 0.75rem;
+  flex-shrink: 0;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes keyPress {
+  0%   { transform: scale(1); }
+  35%  { transform: scale(0.91) translateY(2px); box-shadow: 0 1px 2px rgba(0,0,0,0.8), inset 0 2px 4px rgba(0,0,0,0.35); }
+  100% { transform: scale(1); }
+}
+
+@keyframes imgPress {
+  0%   { transform: scale(1); }
+  35%  { transform: scale(0.88) translateY(2px); opacity: 0.8; }
+  100% { transform: scale(1); opacity: 1; }
+}

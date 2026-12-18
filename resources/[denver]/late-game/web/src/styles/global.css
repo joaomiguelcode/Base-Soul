@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  @apply box-border select-none;
+}
+
+:root {
+  font-size: 0.95vw;
+}
+
+@media (min-width: 2540px) {
+  :root {
+    font-size: 0.65vw;
+  }
+}
+
+.foreground {
+  border-radius: 1.25rem;
+  border: 1px solid rgba(255, 255, 255, 0.26);
+  background: linear-gradient(
+      320deg,
+      rgba(0, 188, 125, 0) 14.38%,
+      rgba(0, 188, 125, 0.1) 121.83%
+    ),
+    linear-gradient(
+      170deg,
+      rgba(255, 255, 255, 0) 75.5%,
+      rgba(255, 255, 255, 0.1) 102.68%
+    ),
+    rgba(12, 13, 13, 0.98);
+}
+
+body {
+  @apply text-pretty flex items-center justify-center h-screen overflow-hidden;
+}
+
+#root {
+  @apply flex flex-col items-center justify-center h-full overflow-hidden;
+}
+
+::-webkit-scrollbar {
+  @apply w-[3px] rounded-[0.1875rem] bg-white/[0.08];
+}
+
+::-webkit-scrollbar-thumb {
+  @apply rounded-[0.125rem] bg-primary;
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  @apply appearance-none m-0;
+}

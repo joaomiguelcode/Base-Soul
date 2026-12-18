@@ -1,0 +1,102 @@
+@import url("https://fonts.googleapis.com/css2?family=Sora:wght@100;200;300;400;500;600;700;800;900&display=swap");
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+* {
+  font-family: "Sora", sans-serif;
+  overflow: hidden;
+  user-select: none;
+  padding: 0;
+  margin: 0;
+
+  color: #FFF;
+  font-family: Sora;
+  font-size: 0.8125rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  /* box-sizing: border-box; */
+}
+
+.target-eye {
+  zoom: 1.15;
+}
+
+.Target {
+  width: 100vw;
+  height: 100vh;
+  display: none;
+  align-items: center;
+  justify-content: center;
+
+
+}
+
+.Wrapper {
+  position: absolute;
+  top: calc(50% - 15px);
+  left: calc(50% + 22px);
+}
+
+.Label {
+  float: left;
+  letter-spacing: 0.5px;
+}
+
+.Text {
+  font-size: 13.6px;
+  /* text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5); */
+  list-style: none;
+  user-select: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  white-space: nowrap;
+  cursor: poSora;
+  transition: all 0.1s linear;
+  font-family: "Roboto", Arial, Helvetica, sans-serif;
+}
+
+.Text > div:hover {
+  background: linear-gradient(92deg, rgba(86, 196, 242, 0.85) 0%, rgba(86, 196, 242, 0.85) 100%) !important;
+}
+
+.Text > div {
+  cursor: pointer;
+  display: flex;
+  border-radius: 0.375rem;
+  /* padding-left: 8px; */
+  padding: .6rem;
+  align-items: center;
+  gap: 0.7rem;
+  /* margin: 0 0 6px; */
+  /* background: rgba(0,0,0,.5); */
+  transition: all 0.3s ease;
+  will-change: transform;
+
+  border-radius: 0.1875rem;
+  background: linear-gradient(180deg, rgba(23, 23, 23, 0.70) 0%, rgba(0, 0, 0, 0.70) 100%);
+}
+
+.message {
+  display: flex;
+  gap: 0.2rem;
+  flex-direction: column;
+}
+
+.message h6 {
+  color: #fff;
+  font-size: 0.75rem;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  text-transform: capitalize;
+}
+
+/* .Text div:hover {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.2);
+} */

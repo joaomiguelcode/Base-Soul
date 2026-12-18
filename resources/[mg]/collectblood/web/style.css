@@ -1,0 +1,231 @@
+html, body {
+  background: transparent !important;
+  margin: 0; padding: 0;
+  width: 100vw; height: 100vh;
+  overflow: hidden;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  user-select: none;
+  cursor: crosshair;
+}
+*, *::before, *::after { box-sizing: border-box; }
+.hidden { display: none !important; }
+
+#root {
+  position: relative;
+  width: 100%; height: 100%;
+  background: radial-gradient(ellipse at center,
+    transparent 30%, rgba(0,0,0,0.28) 100%);
+}
+
+
+#progress-bar {
+  position: absolute;
+  bottom: 242px; left: 50%;
+  transform: translateX(-50%);
+  display: flex; flex-direction: column;
+  align-items: center; gap: 8px;
+}
+.progress-label {
+  color: rgba(255,255,255,0.50);
+  font-size: 10px; letter-spacing: 3px; text-transform: uppercase;
+}
+.progress-dots { display: flex; gap: 12px; }
+.dot {
+  width: 12px; height: 12px; border-radius: 50%;
+  border: 2px solid rgba(255,255,255,0.28);
+  transition: background .4s, border-color .4s, box-shadow .4s;
+}
+.dot.filled {
+  background: #44cc66; border-color: #44cc66;
+  box-shadow: 0 0 10px rgba(68,204,102,.7);
+}
+
+
+#instructions {
+  position: absolute;
+  bottom: 36px; left: 50%;
+  transform: translateX(-50%);
+  color: rgba(255,255,255,.62);
+  font-size: 13px; letter-spacing: 1.5px;
+  text-shadow: 0 1px 5px rgba(0,0,0,.8);
+  pointer-events: none;
+}
+
+
+#vein-wrap {
+  position: absolute;
+  left: 50%; top: 50%;
+  transform: translate(-50%, -50%);
+  width: 0; height: 0;
+  pointer-events: none;
+}
+#vein-ring {
+  position: absolute;
+  width: 46px; height: 46px; border-radius: 50%;
+  border: 3px solid rgba(210,40,40,.85);
+  box-shadow: 0 0 14px rgba(210,40,40,.5), inset 0 0 8px rgba(210,40,40,.2);
+  transform: translate(-50%,-50%);
+  animation: veinPulse 1.4s ease-in-out infinite;
+  transition: border-color .25s, box-shadow .25s;
+}
+#vein-ring.near {
+  border-color: rgba(255,255,255,.95);
+  box-shadow: 0 0 20px rgba(255,255,255,.55), inset 0 0 10px rgba(255,255,255,.15);
+  animation: none;
+}
+#vein-ring.inserted {
+  border-color: rgba(180,30,30,.6);
+  animation: none;
+  box-shadow: 0 0 8px rgba(180,30,30,.3);
+}
+#vein-pulse {
+  position: absolute;
+  width: 68px; height: 68px; border-radius: 50%;
+  border: 1.5px solid rgba(210,40,40,.35);
+  transform: translate(-50%,-50%);
+  animation: veinPulseOuter 1.4s ease-in-out infinite;
+}
+@keyframes veinPulse {
+  0%,100% { opacity:.9; box-shadow: 0 0 12px rgba(210,40,40,.5); }
+  50%      { opacity:.6; box-shadow: 0 0 22px rgba(210,40,40,.3); }
+}
+@keyframes veinPulseOuter {
+  0%,100% { opacity:.5; transform: translate(-50%,-50%) scale(1); }
+  50%      { opacity:.1; transform: translate(-50%,-50%) scale(1.28); }
+}
+
+
+#scalp-wrapper {
+  position: absolute;
+  cursor: grab;
+  /* JS sets left/top on init and during drag */
+}
+#scalp-wrapper.dragging { cursor: grabbing; }
+#scalp-wrapper.near-vein #scalp-svg {
+  filter: drop-shadow(0 0 10px rgba(255,220,60,.7));
+}
+#scalp-wrapper.connected {
+  cursor: default;
+  pointer-events: none;   /* tubes take over after connection */
+}
+
+#scalp-svg {
+  width: 42vw;
+  height: auto;
+  display: block;
+  filter: drop-shadow(0 3px 10px rgba(0,0,0,.65));
+  overflow: visible;
+}
+
+/* Blood flow — draw-path fill, controlled via JS */
+#blood-flow {
+  transition: stroke-dashoffset 1.5s ease-in-out;
+}
+
+#conn-pulse {
+  animation: connPulse 1.5s ease-in-out infinite;
+  transform-box: fill-box; transform-origin: center;
+  stroke: rgba(180,220,255,.9);
+}
+@keyframes connPulse {
+  0%,100% { opacity:.75; }
+  50%      { opacity:.10; transform: scale(1.18); }
+}
+
+#connector-inner {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+#connector-inner.snap {
+  animation: connSnap .38s cubic-bezier(.36,.07,.19,.97) forwards;
+}
+@keyframes connSnap {
+  0%   { transform: scale(1); }
+  30%  { transform: scale(1.28); }
+  65%  { transform: scale(0.92); }
+  85%  { transform: scale(1.06); }
+  100% { transform: scale(1); }
+}
+
+#scalp-wrapper.snap-bounce {
+  animation: snapBounce .3s ease;
+}
+@keyframes snapBounce {
+  0%   { transform: scale(1); }
+  40%  { transform: scale(1.04); }
+  70%  { transform: scale(0.97); }
+  100% { transform: scale(1); }
+}
+
+
+#tubes-panel {
+  position: absolute;
+  bottom: 62px; left: 50%;
+  transform: translateX(-50%);
+  display: flex; flex-direction: row; gap: 28px;
+  padding: 12px 20px;
+}
+
+.tube-slot {
+  display: flex; flex-direction: column;
+  align-items: center; gap: 5px;
+  cursor: grab;
+  transition: transform .2s, opacity .35s, filter .35s;
+}
+.tube-slot:hover:not(.inactive):not(.completed) {
+  transform: translateY(-3px) scale(1.05);
+}
+.tube-slot.inactive   { opacity:.22; cursor:default; pointer-events:none; }
+.tube-slot.completed  { opacity:.68; cursor:default; pointer-events:none; filter:saturate(.55); }
+
+.tube { width:36px; height:110px; display:flex; flex-direction:column;
+        filter:drop-shadow(0 3px 8px rgba(0,0,0,.6)); }
+
+.tube-cap { height:22px; border-radius:5px 5px 0 0; flex-shrink:0; position:relative; }
+.tube-cap::after {
+  content:''; position:absolute;
+  top:4px; left:5px; width:8px; height:4px;
+  background:rgba(255,255,255,.30); border-radius:2px;
+}
+.tube-cap.purple { background:linear-gradient(135deg,#9b59b6,#6c3483); }
+.tube-cap.red    { background:linear-gradient(135deg,#e74c3c,#a93226); }
+.tube-cap.blue   { background:linear-gradient(135deg,#2980b9,#1a5276); }
+
+.tube-body {
+  flex:1;
+  background:rgba(195,225,245,.10);
+  border:1.5px solid rgba(195,225,245,.35);
+  border-top:none; position:relative; overflow:hidden;
+}
+.tube-fill {
+  position:absolute; bottom:0; left:0; right:0; height:0%;
+  background:linear-gradient(180deg,#c03030 0%,#8b0000 100%);
+}
+.tube-fill.filling { transition:height 4.2s cubic-bezier(.25,.46,.45,.94); }
+.tube-fill::after {
+  content:''; position:absolute;
+  top:-3px; left:-2px; right:-2px; height:6px;
+  background:#c84040; border-radius:50%;
+}
+.tube-shine {
+  position:absolute; top:0; left:4px; width:5px; bottom:0;
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.13),transparent);
+  pointer-events:none;
+}
+.tube-bottom {
+  height:11px;
+  background:rgba(195,225,245,.12);
+  border:1.5px solid rgba(195,225,245,.35);
+  border-top:none; border-radius:0 0 11px 11px; flex-shrink:0;
+}
+.tube-label { color:rgba(255,255,255,.40); font-size:9px; letter-spacing:2px; text-transform:uppercase; }
+
+
+#drag-ghost {
+  position:fixed; pointer-events:none; z-index:999;
+  transform:translate(-50%,-50%);
+  display:flex; flex-direction:column; align-items:center; gap:5px;
+  opacity:.88; scale:1.08;
+}
+#drag-ghost.near { filter:drop-shadow(0 0 12px rgba(180,220,255,.75)); }
+

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Beta HCG Qualitativo</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<div id="root" class="hidden">
+		<div class="overlay"></div>
+		<div class="doc">
+			<div class="doc-inner">
+				<div class="doc-header">
+					<p class="doc-type">RELATÓRIO DE EXAME LABORATORIAL</p>
+					<h1 class="title">BETA HCG QUANTITATIVO</h1>
+					<div class="line"></div>
+				</div>
+				<section class="block">
+					<p class="subtitle">Informações do(a) Paciente</p>
+					<div class="field"><span class="label">Nome:</span> <span id="nome"></span></div>
+					<div class="field"><span class="label">Idade:</span> <span id="idade"></span></div>
+					<div class="field"><span class="label">Documento:</span> <span id="documento"></span></div>
+				</section>
+				<section class="block tech">
+					<p>Material: Soro</p>
+					<p>Método: Quimioluminescência</p>
+				</section>
+				<section class="block ref">
+					<p class="ref-title">Valores de referência</p>
+					<p>Negativo: inferior a 5 mIU/ml</p>
+					<p>Indeterminado: 5 a 3000 mIU/ml</p>
+					<p>Positivo: superior a 3000 mIU/ml</p>
+				</section>
+				<div class="result-wrap">
+					<p id="resultado" class="resultado"></p>
+				</div>
+				<div class="signature-block">
+					<div class="signature-line"></div>
+					<p class="signature-name">Centro Médico Soul</p>
+					<p class="signature-crm">Laboratório de Análises Clínicas</p>
+				</div>
+				<p class="doc-footer">Documento emitido eletronicamente · Validade mediante conferência</p>
+			</div>
+			<button type="button" class="btn-close" id="fechar">Fechar</button>
+		</div>
+	</div>
+	<script src="script.js"></script>
+</body>
+</html>

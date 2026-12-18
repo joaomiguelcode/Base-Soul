@@ -1,0 +1,121 @@
+###################################################################################################
+###################################################################################################
+####  _____  ______  _____ ______ _____  _____ ____ _____ _               _____   ____  _____  ####
+#### |  __ \|  ____|/ ____|  ____|  __ \|_   _|  _ \_   _| |        /\   |  __ \ / __ \|  __ \ ####
+#### | |  | | |__  | (___ | |__  | |__) | | | | |_) || | | |       /  \  | |  | | |  | | |__) |####
+#### | |  | |  __|  \___ \|  __| |  _  /  | | |  _ < | | | |      / /\ \ | |  | | |  | |  _  / ####
+#### | |__| | |____ ____) | |    | | \ \ _| |_| |_) || |_| |____ / ____ \| |__| | |__| | | \ \ ####
+#### |_____/|______|_____/|_|    |_|  \_\_____|____/_____|______/_/    \_\_____/ \____/|_|  \_\####
+###################################################################################################
+###################################################################################################
+
+PACIENTE:
+DICT: gndpacientdesfribilador@animations
+ANIM: gndpacientdesfribilador_clip
+
+MEDICO:
+DICT: gndmedicdesfribilador@animations"
+ANIM: gndmedicdesfribilador_clip"
+
+PROP DESFRIBILADOR MÃO
+
+Prop = "gnd_desfribilador_prop", Bone = "60309", X = 0.07, Y = 0.08, Z = 0.02, RX = -102.78, RY = -70.6, RZ = 13.84
+-------------------------------------------------------------------------------------------------------------------
+Prop = "gnd_desfribilador_prop", Bone = "28422", X = 0.07, Y = 0.07, Z = -0.03, RX = -85.36, RY = -304.17, RZ = 13.83
+
+PROP DESFRIBILADOR MALETA
+
+Prop = "gnd_desfribilador_maleta", Bone = "0", X = 0.63, Y = 0.79, Z = -0.41, RX = 0.0, RY = 0.0, RZ = 124.77
+
+#########################################################################
+#########################################################################
+####  ________  _________ ___________ _____ ___   _   _ _____ _____  ####
+#### |_   _|  \/  || ___ \  _  | ___ \_   _/ _ \ | \ | |_   _|  ___| ####
+####   | | | .  . || |_/ / | | | |_/ / | |/ /_\ \|  \| | | | | |__   ####
+####   | | | |\/| ||  __/| | | |    /  | ||  _  || . ` | | | |  __|  ####
+####  _| |_| |  | || |   \ \_/ / |\ \  | || | | || |\  | | | | |___  ####
+####  \___/\_|  |_/\_|    \___/\_| \_| \_/\_| |_/\_| \_/ \_/ \____/  ####
+#########################################################################
+#########################################################################
+
+Cole isso no fxmanifest.lua ou __resource.lua
+
+---
+data_file 'DLC_ITYP_REQUEST' 'stream/Desfribilador/gnd_desfribilador_maleta.ytyp'
+data_file 'DLC_ITYP_REQUEST' 'stream/Desfribilador/gnd_desfribilador_prop.ytyp'
+---
+      
+############################################################################################################################################                                                         
+############################################################################################################################################
+####  _______   __ ________  _________ _     _____  ______ _____   _____ ___________ _____ _____ _____   _____ _____ _____ _____ _____  ####
+#### |  ___\ \ / /|  ___|  \/  || ___ \ |   |  _  | |  _  \  ___| /  __ \  _  |  _  \_   _|  __ \  _  | |_   _|  ___/  ___|_   _|  ___| ####
+#### | |__  \ V / | |__ | .  . || |_/ / |   | | | | | | | | |__   | /  \/ | | | | | | | | | |  \/ | | |   | | | |__ \ `--.  | | | |__   ####
+#### |  __| /   \ |  __|| |\/| ||  __/| |   | | | | | | | |  __|  | |   | | | | | | | | | | | __| | | |   | | |  __| `--. \ | | |  __|  ####
+#### | |___/ /^\ \| |___| |  | || |   | |___\ \_/ / | |/ /| |___  | \__/\ \_/ / |/ / _| |_| |_\ \ \_/ /   | | | |___/\__/ / | | | |___  ####
+#### \____/\/   \/\____/\_|  |_/\_|   \_____/\___/  |___/ \____/   \____/\___/|___/  \___/ \____/\___/    \_/ \____/\____/  \_/ \____/  ####
+############################################################################################################################################
+############################################################################################################################################
+
+RegisterCommand('comandoteste', function(args,rawCommand,source)
+ 	local ped = PlayerPedId()
+ 	local coordsp = GetEntityCoords(ped)
+ 	local headingp = GetEntityHeading(ped)
+ 	local pedspawn = "mp_f_freemode_01"
+
+
+
+ 	local dict02 = "gndpacientdesfribilador@animations"
+ 	local anim02 = "gndpacientdesfribilador_clip"
+
+	 local dict01 = "gndmedicdesfribilador@animations"
+ 	local anim01 = "gndmedicdesfribilador_clip"
+	 RequestModel(GetHashKey("mp_f_freemode_01"))
+ 	while not HasModelLoaded(GetHashKey("mp_f_freemode_01")) do
+ 		Citizen.Wait(10)
+ 	end
+	
+	 RequestModel(GetHashKey("gnd_desfribilador_prop"))
+	 while not HasModelLoaded(GetHashKey("gnd_desfribilador_prop")) do
+		 Citizen.Wait(10)
+	 end
+
+	 RequestModel(GetHashKey("gnd_desfribilador_maleta"))
+	 while not HasModelLoaded(GetHashKey("gnd_desfribilador_maleta")) do
+		 Citizen.Wait(10)
+	 end
+
+ 	local pedss = CreatePed(4,"mp_f_freemode_01",coordsp.x, coordsp.y, coordsp.z-1.1,headingp,false,true)
+
+	 RequestAnimDict(dict01)
+ 	while not HasAnimDictLoaded(dict01) do
+ 		Wait(0)
+ 	end
+ 	TaskPlayAnim(ped, dict01, anim01,4.0,4.0,-1,1,0,0)
+
+	 local ped = PlayerPedId()
+	 local coords = GetOffsetFromEntityInWorldCoords(ped,0.0,0.0,-5.0)
+	 local object = CreateObject(GetHashKey("gnd_desfribilador_prop"),coords.x,coords.y,coords.z,true,true,true)
+	 SetEntityCollision(object,false,false)
+	 AttachEntityToEntity(object,ped,GetPedBoneIndex(ped,60309),0.07,0.08,0.02,-102.78,-70.6,13.84,true,true,false,true,1,true)
+
+	 local objectt = CreateObject(GetHashKey("gnd_desfribilador_prop"),coords.x,coords.y,coords.z,true,true,true)
+	 SetEntityCollision(objectt,false,false)
+	 AttachEntityToEntity(objectt,ped,GetPedBoneIndex(ped,28422),0.07,0.07,-0.03,-85.36,-304.17,13.83,true,true,false,true,1,true)
+	 
+	 local objecttt = CreateObject(GetHashKey("gnd_desfribilador_maleta"),coords.x,coords.y,coords.z,true,true,true)
+	 SetEntityCollision(objecttt,false,false)
+	 AttachEntityToEntity(objecttt,ped,GetPedBoneIndex(ped,0),0.63,0.79,-0.41,0.0,0.0,124.77,true,true,false,true,1,true)
+
+ 	RequestAnimDict(dict02)
+ 	while not HasAnimDictLoaded(dict02) do
+ 		Wait(0)
+ 	end
+ 	TaskPlayAnim(pedss, dict02, anim02,4.0,4.0,-1,1,0,0)
+	FreezeEntityPosition(pedss,true)
+
+	SetTimeout(10000, function()
+		DeleteObject(object)
+		DeleteObject(objectt)
+		DeleteObject(objecttt)
+	end)
+ end)

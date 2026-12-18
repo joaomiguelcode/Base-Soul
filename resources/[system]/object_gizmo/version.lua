@@ -1,0 +1,2 @@
+-- desativado: versao customizada (hall_builder/vRP)
+-- lib.versionCheck('Demigod916/object_gizmo')

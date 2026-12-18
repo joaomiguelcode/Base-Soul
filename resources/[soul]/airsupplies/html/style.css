@@ -1,0 +1,331 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Geist', sans-serif;
+    overflow: hidden;
+    background: transparent;
+    user-select: none;
+}
+
+.hidden {
+    display: none !important;
+}
+
+#app {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    width: 340px;
+    border: 1px solid #1481a5;
+    border-radius: 20px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    background:
+        radial-gradient(ellipse at 85% 100%, rgba(20, 129, 165, 0.25) 0%, transparent 60%),
+        linear-gradient(90deg, rgba(0, 0, 0, 0.92) 0%, rgba(0, 0, 0, 0.92) 100%);
+    animation: fadeIn 0.25s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.96); }
+    to   { opacity: 1; transform: scale(1); }
+}
+
+
+.header {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+}
+
+.header-icon {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #1481a5;
+    background: rgba(20, 129, 165, 0.1);
+    border-radius: 10px;
+    flex-shrink: 0;
+}
+
+.header-icon svg {
+    width: 20px;
+    height: 20px;
+}
+
+.header-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.2;
+}
+
+.header-label {
+    font-size: 12px;
+    font-weight: 300;
+    color: rgba(255, 255, 255, 0.45);
+    letter-spacing: -0.5px;
+}
+
+.header-title {
+    font-size: 16px;
+    font-weight: 400;
+    color: white;
+    letter-spacing: -0.8px;
+}
+
+
+.divider {
+    height: 1px;
+    background: rgba(255, 255, 255, 0.08);
+}
+
+
+.section {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.section-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.section-label {
+    font-size: 11px;
+    font-weight: 300;
+    color: rgba(255, 255, 255, 0.45);
+    letter-spacing: -0.5px;
+}
+
+
+.field {
+    flex: 1;
+}
+
+.field select,
+.field input {
+    width: 100%;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 8px;
+    padding: 9px 12px;
+    font-family: 'Geist', sans-serif;
+    font-size: 12px;
+    font-weight: 300;
+    color: white;
+    outline: none;
+    transition: border-color 0.2s;
+    letter-spacing: -0.5px;
+    appearance: none;
+    -webkit-appearance: none;
+}
+
+.field select {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='rgba(255,255,255,0.3)'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M19.5 8.25l-7.5 7.5-7.5-7.5'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+    background-size: 14px;
+    padding-right: 32px;
+    cursor: pointer;
+}
+
+.field select option {
+    background: #0d1a22;
+    color: white;
+}
+
+.field input::placeholder {
+    color: rgba(255, 255, 255, 0.25);
+}
+
+.field select:focus,
+.field input:focus {
+    border-color: #1481a5;
+}
+
+
+#items-list {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    max-height: 160px;
+    overflow-y: auto;
+    padding-right: 2px;
+}
+
+#items-list::-webkit-scrollbar {
+    width: 4px;
+}
+
+#items-list::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 2px;
+}
+
+#items-list::-webkit-scrollbar-thumb {
+    background: #1481a5;
+    border-radius: 2px;
+}
+
+.item-row {
+    display: flex;
+    gap: 6px;
+    align-items: center;
+}
+
+.item-row .item-name {
+    flex: 2;
+}
+
+.item-row .item-amount {
+    flex: 1;
+}
+
+.item-row input {
+    width: 100%;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 8px;
+    padding: 8px 10px;
+    font-family: 'Geist', sans-serif;
+    font-size: 12px;
+    font-weight: 300;
+    color: white;
+    outline: none;
+    transition: border-color 0.2s;
+    letter-spacing: -0.5px;
+}
+
+.item-row input::placeholder {
+    color: rgba(255, 255, 255, 0.25);
+}
+
+.item-row input:focus {
+    border-color: #1481a5;
+}
+
+.remove-btn {
+    width: 30px;
+    height: 30px;
+    flex-shrink: 0;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 6px;
+    color: rgba(255, 255, 255, 0.35);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.remove-btn svg {
+    width: 12px;
+    height: 12px;
+}
+
+.remove-btn:hover {
+    background: rgba(220, 38, 38, 0.15);
+    border-color: rgba(220, 38, 38, 0.35);
+    color: #f87171;
+}
+
+/* BUTTONS */
+
+.btn-add {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    background: rgba(20, 129, 165, 0.1);
+    border: 1px solid rgba(20, 129, 165, 0.35);
+    border-radius: 6px;
+    color: #1481a5;
+    font-family: 'Geist', sans-serif;
+    font-size: 11px;
+    font-weight: 400;
+    padding: 5px 10px;
+    cursor: pointer;
+    transition: all 0.2s;
+    letter-spacing: -0.5px;
+}
+
+.btn-add svg {
+    width: 11px;
+    height: 11px;
+}
+
+.btn-add:hover {
+    background: rgba(20, 129, 165, 0.2);
+    border-color: #1481a5;
+}
+
+/* FOOTER */
+
+.footer {
+    display: flex;
+    gap: 8px;
+    padding-top: 4px;
+}
+
+.btn-cancel {
+    flex: 1;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 8px;
+    padding: 9px 16px;
+    font-family: 'Geist', sans-serif;
+    font-size: 12px;
+    font-weight: 300;
+    color: rgba(255, 255, 255, 0.5);
+    cursor: pointer;
+    transition: all 0.2s;
+    letter-spacing: -0.5px;
+}
+
+.btn-cancel:hover {
+    background: rgba(255, 255, 255, 0.09);
+    color: white;
+}
+
+.btn-confirm {
+    flex: 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    background: rgba(20, 129, 165, 0.2);
+    border: 1px solid #1481a5;
+    border-radius: 8px;
+    padding: 9px 16px;
+    font-family: 'Geist', sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    color: white;
+    cursor: pointer;
+    transition: all 0.2s;
+    letter-spacing: -0.5px;
+}
+
+.btn-confirm svg {
+    width: 13px;
+    height: 13px;
+}
+
+.btn-confirm:hover {
+    background: rgba(20, 129, 165, 0.35);
+}

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Urna</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div id="app">
+    <div class="vote-container">
+      <div class="screen">
+        <h4>Seu voto</h4>
+        <h3 id="current-vote">PREFEITO</h3>
+        <div class="vote-details">
+          <div class="keys">
+            <div class="key">
+              
+            </div>
+            <div class="key">
+              
+            </div>
+          </div>
+          <p>Prefeito: Michael</p>
+          <p>Vice-Prefeito: João</p>
+          <!-- <p>Partido: BCT</p> -->
+        </div>
+        <div class="pictures">
+          <div class="mayor">
+            <img src="https://github.com/ruanjkz.png" alt="Prefeito">
+            <p>Prefeito</p>
+          </div>
+          <div class="vice-mayor">
+            <img src="https://github.com/ruanjkz.png" alt="Vice-Prefeito">
+            <p>Vice-Prefeito</p>
+          </div>
+        </div>
+        <div class="separator"></div>
+        <div class="tips">
+          <div class="tips-wrapper">
+            <p>Aperte a tecla:</p>
+            <p>CONFIRMA para CONFIRMAR o voto na chapa.</p>
+            <p>CORRIGE para CORRIGIR o número.</p>
+          </div>
+        </div>
+      </div>
+      <div class="screen-finish">
+        <h1>FIM</h1>
+        <p>Voto registrado com sucesso</p>
+      </div>
+      <div class="keyboard">
+        <div class="keyboard-grid">
+          <button id="1" class="keyboard-key">
+            <p>1</p>
+            <img src="./assets/braile.svg" alt="">
+          </button>
+          <button id="2" class="keyboard-key">
+            <p>2</p>
+            <img src="./assets/braile.svg" alt="">
+          </button>
+          <button id="3" class="keyboard-key">
+            <p>3</p>
+            <img src="./assets/braile.svg" alt="">
+          </button>
+          <button id="4" class="keyboard-key">
+            <p>4</p>
+            <img src="./assets/braile.svg" alt="">
+          </button>
+          <button id="5" class="keyboard-key">
+            <p>5</p>
+            <img src="./assets/braile.svg" alt="">
+          </button>
+          <button id="6" class="keyboard-key">
+            <p>6</p>
+            <img src="./assets/braile.svg" alt="">
+          </button>
+          <button id="7" class="keyboard-key">
+            <p>7</p>
+            <img src="./assets/braile.svg" alt="">
+          </button>
+          <button id="8" class="keyboard-key">
+            <p>8</p>
+            <img src="./assets/braile.svg" alt="">
+          </button>
+          <button id="9" class="keyboard-key">
+            <p>9</p>
+            <img src="./assets/braile.svg" alt="">
+          </button>
+          <button id="0" class="keyboard-key">
+            <p>0</p>
+            <img src="./assets/braile.svg" alt="">
+          </button>
+        </div>
+        <div class="actions">
+          <img id="null" src="./assets/null.png" alt="">
+          <img id="del" src="./assets/del.png" alt="">
+          <img id="confirm" src="./assets/confirm.png" alt="">  
+        </div>
+      </div>
+    </div>
+    <audio id="audio-click" src="./assets/click.mp3" preload="auto"></audio>
+    <audio id="audio-vote-confirm" src="./assets/confirm.mp3" preload="auto"></audio>
+  </div>
+  <script src="./script.js"></script>
+</body>
+</html>

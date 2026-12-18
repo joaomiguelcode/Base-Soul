@@ -1,0 +1,88 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary-color: #349AC1;
+  --primary-color-neutral: rgba(52, 153, 193, 0);
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Montserrat", sans-serif;
+  transition: all .25s ease;
+  user-select: none;
+}
+
+body, #root {
+  height: 100vh;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  justify-content: center;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+
+#progressAnimate {
+  animation: progress 10s;
+}
+
+
+
+@keyframes progress {
+  0% { width: 100% }
+  100% { width: 0% }
+}
+
+@keyframes announceProgress {
+  0% { width: 0%; }
+  100% { width: 85%; }
+}
+
+@keyframes progressNotify {
+  0% { stroke-dashoffset: 100 }
+  100% { stroke-dashoffset: 0 }
+}
+
+ .tt {
+  animation: progressNotify 10s ease;
+}
+
+
+
+@media (max-width: 1920px) {
+  #responsive {
+    zoom: 1;
+  }
+}
+
+@media (max-width: 800px) {
+  #responsive {
+    zoom: 0.50;
+  }
+}
+
+@media (max-width: 1100px) {
+  #responsive {
+    zoom: 0.80;
+  }
+}
+
+@media (max-width: 1366px) {
+  #responsive {
+    zoom: 0.80;
+  }
+}

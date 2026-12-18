@@ -1,0 +1,18 @@
+ChannelColors = {
+	["Local"] = "#FFFFFF",
+	["Admin"] = "#E53E3E",
+	["Police"] = "#2E43E6",
+	["ROCAM"] = "#1DBAE5",
+	["COE"] = "#F6AD55",
+	["GOT"] = "#48BB78",
+	["GRR"] = "#ED64A6",
+	["GRA"] = "#9F7AEA",
+	["DIP"] = "#4A5568",
+	["UICR"] = "#D69E2E",
+	["Altocomando"] = "#E5AE1E",
+	["Taticas"] = "#FC8181",
+	["APH"] = "#F56565",
+	["Paramedic01"] = "#E53E3E",
+	["Paramedic02"] = "#C53030",
+	["Bombeiro"] = "#E53E3E",
+}

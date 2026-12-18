@@ -1,0 +1,472 @@
+html { font-size: 106%; }
+@media (max-width: 1900px) { html { font-size: 100%; } }
+@media (max-width: 1570px) { html { font-size: 96%; } }
+@media (max-width: 1260px) { html { font-size: 92%; } }
+@media (max-width: 1070px) { html { font-size: 88%; } }
+@media (max-width: 900px)  { html { font-size: 86%; } }
+@media (max-height: 900px) { html { font-size: 98%; } }
+@media (max-height: 800px) { html { font-size: 94%; } }
+@media (max-height: 720px) { html { font-size: 90%; } }
+@media (min-aspect-ratio: 21/9) { html { font-size: 112%; } }
+
+*, *::before, *::after {
+    margin: 0; padding: 0; box-sizing: border-box;
+    border: none; outline: none; overflow: hidden;
+    user-select: none; -webkit-font-smoothing: antialiased;
+    font-family: 'Courier Prime', 'Courier New', Courier, monospace;
+}
+
+body { width: 100vw; height: 100vh; background: transparent; }
+
+:root {
+    --paper:      #f8f5ea;
+    --paper-dark: #f0ead5;
+    --ink:        #c2607a;
+    --ink-light:  rgba(194, 96, 122, 0.35);
+    --ink-line:   rgba(194, 96, 122, 0.18);
+    --data:       #0d0d18;
+    --red-stamp:  #b91c1c;
+    --green-stamp:#14532d;
+    --border:     #c8bfa0;
+}
+
+#app {
+    width: 100%; height: 100%;
+    display: none; align-items: center; justify-content: center;
+}
+
+.screen {
+    display: none; width: 100%; height: 100%;
+    align-items: center; justify-content: center;
+    background: rgba(0, 0, 0, 0.55);
+    animation: fadeIn 0.22s ease forwards;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+}
+
+.doc {
+    position: relative;
+    background-color: var(--paper);
+    border: 0.12rem solid var(--border);
+    box-shadow:
+        0.15rem 0.15rem 0 var(--border),
+        0 0.6rem 2.5rem rgba(0,0,0,0.45),
+        0 0.1rem 0.4rem rgba(0,0,0,0.25);
+}
+
+.doc-top {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    padding: 0.75rem 1.2rem;
+    background: var(--ink);
+    border-bottom: 0.25rem solid rgba(255,255,255,0.08);
+}
+
+.doc-top-seal {
+    font-size: 1.4rem;
+    color: rgba(255,255,255,0.55);
+    flex-shrink: 0;
+    line-height: 1;
+}
+
+.doc-top-text { flex: 1; text-align: center; }
+
+.doc-top-title {
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.22em;
+    color: #f0ebdc;
+    text-transform: uppercase;
+}
+
+.doc-top-sub {
+    font-size: 0.52rem;
+    color: rgba(230, 220, 200, 0.6);
+    letter-spacing: 0.1em;
+    margin-top: 0.15rem;
+    font-style: italic;
+}
+
+.register-doc { width: 40rem; }
+
+.doc-body {
+    padding: 1.1rem 1.3rem 1.3rem;
+    background-image:
+        repeating-linear-gradient(
+            180deg,
+            transparent 0,
+            transparent 1.75rem,
+            var(--ink-line) 1.75rem,
+            var(--ink-line) 1.82rem
+        );
+}
+
+.form-section-title {
+    font-size: 0.52rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: #f0ebdc;
+    background: var(--ink);
+    padding: 0.22rem 0.5rem;
+    margin-bottom: 0.75rem;
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+.form-section-title.mt { margin-top: 1.2rem; }
+
+.form-row {
+    margin-bottom: 0.6rem;
+}
+
+.form-row-half {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.form-field { display: flex; flex-direction: column; gap: 0.18rem; }
+
+.field-label {
+    font-size: 0.5rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--ink);
+    opacity: 0.7;
+}
+
+.field-line-wrap {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.line-input {
+    flex: 1;
+    width: 100%;
+    background: transparent;
+    border-bottom: 0.1rem solid var(--ink-light) !important;
+    padding: 0.22rem 0.25rem;
+    font-size: 0.78rem;
+    font-family: 'Special Elite', 'Courier New', monospace;
+    color: var(--data);
+    border-radius: 0;
+    cursor: text;
+    transition: border-color 0.15s;
+}
+
+.line-input:focus {
+    border-bottom-color: var(--ink) !important;
+    background: rgba(194, 96, 122, 0.03);
+}
+
+.line-input:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.line-select { cursor: pointer; }
+
+.doc-alert {
+    font-size: 0.62rem;
+    padding: 0.3rem 0.5rem;
+    margin-top: 0.4rem;
+    display: none;
+    border-left: 0.2rem solid !important;
+    font-style: italic;
+}
+
+.alert-err {
+    color: #7f1d1d;
+    background: rgba(185, 28, 28, 0.07);
+    border-left-color: var(--red-stamp) !important;
+}
+
+.patient-stamp {
+    display: none;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.35rem 0.7rem;
+    margin-top: 0.45rem;
+    border-left: 0.25rem solid var(--green-stamp) !important;
+    background: rgba(20, 83, 45, 0.07);
+    border-top: 0.06rem solid rgba(20,83,45,0.15) !important;
+    border-bottom: 0.06rem solid rgba(20,83,45,0.15) !important;
+    border-right: 0.06rem solid rgba(20,83,45,0.15) !important;
+}
+
+.ps-icon  { color: var(--green-stamp); font-weight: 700; font-size: 0.65rem; }
+.ps-label { font-size: 0.48rem; font-weight: 700; letter-spacing: 0.12em; color: var(--ink); opacity: 0.7; }
+.ps-name  { font-size: 0.78rem; color: var(--data); font-family: 'Special Elite', monospace; }
+
+.vaccine-form {
+    transition: opacity 0.2s;
+    margin-top: 0.1rem;
+}
+.vaccine-form.locked { opacity: 0.38; pointer-events: none; }
+
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.6rem;
+    margin-top: 1rem;
+    padding-top: 0.8rem;
+    border-top: 0.1rem dashed var(--ink-light) !important;
+}
+
+.doc-btn {
+    padding: 0.38rem 0.9rem;
+    font-size: 0.6rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    cursor: pointer;
+    border-radius: 0.1rem;
+    transition: opacity 0.15s, transform 0.1s;
+    flex-shrink: 0;
+}
+
+.doc-btn:active:not(:disabled) { transform: scale(0.96); }
+.doc-btn:disabled { opacity: 0.35; cursor: not-allowed; }
+
+.btn-ink {
+    background: var(--ink);
+    color: #f0ebdc;
+}
+.btn-ink:hover:not(:disabled) { opacity: 0.85; }
+
+.btn-ghost {
+    background: transparent;
+    color: var(--ink);
+    border: 0.08rem solid var(--ink-light) !important;
+}
+.btn-ghost:hover:not(:disabled) { background: rgba(62,31,110,0.06); }
+
+.success-overlay {
+    position: absolute; inset: 0;
+    background: rgba(248, 245, 234, 0.9);
+    display: none; align-items: center; justify-content: center;
+    z-index: 50;
+}
+
+.stamp-anim {
+    animation: stampIn 0.38s cubic-bezier(0.22, 0.61, 0.36, 1) forwards;
+    transform-origin: center;
+}
+
+.stamp-body {
+    width: 10rem; height: 10rem;
+    border-radius: 50%;
+    border: 0.4rem solid var(--red-stamp) !important;
+    display: flex; flex-direction: column;
+    align-items: center; justify-content: center;
+    color: var(--red-stamp);
+    position: relative;
+    box-shadow: 0 0 0 0.08rem var(--red-stamp);
+}
+
+.stamp-body::before {
+    content: '';
+    position: absolute; inset: -0.6rem;
+    border-radius: 50%;
+    border: 0.07rem dashed var(--red-stamp) !important;
+    opacity: 0.55;
+}
+
+.stamp-check { font-size: 2rem; font-weight: 700; line-height: 1; }
+.stamp-word  { font-size: 0.6rem; font-weight: 700; letter-spacing: 0.2em; margin-top: 0.1rem; }
+.stamp-word2 { font-size: 0.42rem; letter-spacing: 0.1em; opacity: 0.7; margin-top: 0.05rem; }
+
+@keyframes stampIn {
+    0%   { transform: scale(4.5) rotate(-22deg); opacity: 0; }
+    55%  { transform: scale(0.93) rotate(-4deg);  opacity: 1; }
+    75%  { transform: scale(1.05) rotate(-4deg); }
+    100% { transform: scale(1)    rotate(-6deg);  opacity: 1; }
+}
+
+.success-content {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    overflow: visible !important;
+}
+
+.sign-wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    overflow: visible !important;
+    animation: fadeIn 0.25s ease 0.38s both;
+}
+
+.sign-label {
+    font-size: 0.45rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--ink);
+    opacity: 0.55;
+}
+
+.sign-row {
+    position: relative;
+    display: inline-block;
+    overflow: visible !important;
+}
+
+.sign-name {
+    font-family: 'Dancing Script', cursive;
+    font-size: 2.4rem;
+    font-weight: 600;
+    color: #5a1030;
+    line-height: 1.1;
+    white-space: nowrap;
+    display: block;
+    animation: signReveal 1.15s ease-out 0.52s both;
+}
+
+.sign-pen {
+    position: absolute;
+    top: 28%;
+    left: 0;
+    font-size: 1rem;
+    line-height: 1;
+    overflow: visible !important;
+    animation: penSlide 1.2s ease-out 0.44s both;
+    pointer-events: none;
+}
+
+.sign-line {
+    height: 0.1rem;
+    background: var(--ink);
+    opacity: 0.3;
+    width: 0;
+    animation: signLineGrow 1.15s ease-out 0.52s both;
+}
+
+@keyframes signReveal {
+    0%   { clip-path: inset(0 100% 0 0); }
+    100% { clip-path: inset(0 0%   0 0); }
+}
+
+@keyframes penSlide {
+    0%   { left: 0;    opacity: 1; }
+    88%  { left: 100%; opacity: 1; }
+    100% { left: 108%; opacity: 0; }
+}
+
+@keyframes signLineGrow {
+    0%   { width: 0; }
+    100% { width: 100%; }
+}
+
+.view-doc { width: 50rem; }
+
+.view-titular {
+    display: flex;
+    align-items: baseline;
+    gap: 0.6rem;
+    padding: 0.5rem 1.2rem;
+    border-bottom: 0.12rem solid var(--ink-light);
+    background: rgba(194, 96, 122, 0.05);
+}
+
+.view-titular-label {
+    font-size: 0.5rem;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--ink);
+    opacity: 0.65;
+    flex-shrink: 0;
+}
+
+.view-titular-name {
+    font-size: 0.85rem;
+    color: var(--data);
+    font-family: 'Special Elite', monospace;
+    font-weight: 400;
+}
+
+.view-table-wrap {
+    padding: 0;
+    max-height: 24rem;
+    overflow-y: auto !important;
+    overflow-x: hidden !important;
+}
+
+.view-table-wrap::-webkit-scrollbar { display: none; }
+.view-table-wrap { -ms-overflow-style: none; scrollbar-width: none; }
+
+.record-table {
+    width: 100%;
+    border-collapse: collapse;
+    border-top: 0.1rem solid var(--border);
+}
+
+.record-table thead tr {
+    background: var(--ink);
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+
+.record-table th {
+    padding: 0.45rem 0.75rem;
+    font-size: 0.5rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: #fce4ec;
+    text-align: left;
+    border-right: 0.06rem solid rgba(255,255,255,0.1) !important;
+}
+
+.record-table th:last-child { border-right: none !important; }
+
+.record-table td {
+    padding: 0.55rem 0.75rem;
+    height: 2.8rem;
+    font-size: 0.7rem;
+    color: var(--data);
+    font-family: 'Special Elite', 'Courier New', monospace;
+    border-bottom: 0.08rem solid rgba(62,31,110,0.1) !important;
+    border-right: 0.06rem solid rgba(62,31,110,0.08) !important;
+    vertical-align: middle;
+}
+
+.record-table td:last-child { border-right: none !important; }
+
+.record-table tbody tr:nth-child(even) td {
+    background: var(--paper-dark);
+}
+
+.record-table tbody tr:hover td {
+    background: rgba(194, 96, 122, 0.06);
+}
+
+.record-table .blank-row td {
+    color: transparent;
+}
+
+.col-data   { width: 12%; }
+.col-vacina { width: 28%; }
+.col-dose   { width: 15%; }
+.col-aplic  { width: 45%; }
+
+.record-table tbody td:last-child {
+    font-family: 'Dancing Script', cursive;
+    font-size: 1.55rem;
+    font-weight: 600;
+    color: #000;
+    line-height: 1;
+    padding-top: 0.3rem;
+    padding-bottom: 0.3rem;
+}

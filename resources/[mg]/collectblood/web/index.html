@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Coleta de Sangue</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="root" class="hidden">
+
+    <div id="progress-bar">
+      <span class="progress-label">TUBOS COLETADOS</span>
+      <div class="progress-dots">
+        <div class="dot" id="dot-0"></div>
+        <div class="dot" id="dot-1"></div>
+        <div class="dot" id="dot-2"></div>
+      </div>
+    </div>
+
+    <div id="vein-wrap">
+      <div id="vein-ring"></div>
+      <div id="vein-pulse"></div>
+    </div>
+
+    <div id="scalp-wrapper">
+      <svg id="scalp-svg" viewBox="0 0 560 130" xmlns="http://www.w3.org/2000/svg">
+
+        <path d="M 68,63 L 68,67 L 10,66 L 5,65 L 10,64 Z" fill="#c8c8c8"/>
+        <path d="M 68,63 L 10,64 L 5,65 L 68,63.5 Z"        fill="rgba(255,255,255,0.45)"/>
+        <path d="M 10,63.5 L 10,66.5 L 4,65 Z" fill="#b0b0b0"/>
+        <circle cx="4" cy="65" r="1.2" fill="#aaa"/>
+        <path id="needle-blood" d="M 67,65 L 7,65"
+              stroke="#b01818" stroke-width="2.2" fill="none"
+              stroke-linecap="round" opacity="0"/>
+
+        <rect x="66" y="59" width="24" height="12" rx="4"
+              fill="url(#hubGrad)" stroke="#999" stroke-width="1"/>
+        <rect x="68" y="60" width="20" height="4.5" rx="2"
+              fill="rgba(255,255,255,0.32)"/>
+
+        <path d="M 69,62 C 65,44 61,14 78,9 C 95,14 91,44 87,62 Z"
+              fill="url(#wingUpGrad)" stroke="#1e5ba8" stroke-width="1.2"/>
+        <path d="M 71,62 C 68,48 65,24 78,19 C 82,22 85,42 83,62"
+              fill="rgba(255,255,255,0.18)" stroke="none"/>
+
+        <path d="M 69,68 C 65,86 61,116 78,121 C 95,116 91,86 87,68 Z"
+              fill="url(#wingDownGrad)" stroke="#1e5ba8" stroke-width="1.2"/>
+        <path d="M 71,68 C 68,82 65,106 78,111 C 82,108 85,88 83,68"
+              fill="rgba(255,255,255,0.18)" stroke="none"/>
+
+        <path id="tube-outer"
+              d="M 90,65 C 145,47 205,83 265,65 C 325,47 375,59 425,65 C 455,69 485,63 510,65"
+              stroke="#e0ccc4" stroke-width="5.5" fill="none" stroke-linecap="round"/>
+        <path id="blood-flow"
+              d="M 90,65 C 145,47 205,83 265,65 C 325,47 375,59 425,65 C 455,69 485,63 510,65"
+              stroke="#b81818" stroke-width="3.2" fill="none"
+              opacity="0" stroke-linecap="round"/>
+        <path d="M 90,63 C 145,45 205,81 265,63 C 325,45 375,57 425,63"
+              stroke="rgba(255,255,255,0.17)" stroke-width="2"
+              fill="none" stroke-linecap="round"/>
+
+        <g id="connector-group" transform="translate(510,65)">
+          <g id="connector-inner">
+            <rect x="-18" y="-11" width="36" height="22" rx="5"
+                  fill="url(#connGrad)" stroke="#888" stroke-width="1.2"/>
+            <ellipse cx="0" cy="-11" rx="18" ry="7" fill="#ddd" stroke="#aaa" stroke-width="1"/>
+            <ellipse cx="0" cy="-11" rx="8"  ry="3.2" fill="#555"/>
+            <rect x="-20" y="-5" width="40" height="5" rx="2.5"
+                  fill="#ccc" stroke="#bbb" stroke-width="0.8"/>
+          </g>
+          <ellipse id="conn-pulse" cx="0" cy="-2" rx="26" ry="16"
+                   fill="none" stroke="rgba(180,220,255,.9)" stroke-width="2" opacity="0"/>
+        </g>
+
+        <defs>
+          <linearGradient id="wingUpGrad" x1="0%" y1="100%" x2="0%" y2="0%">
+            <stop offset="0%"   stop-color="#6ba8f5"/>
+            <stop offset="50%"  stop-color="#2e6dbf"/>
+            <stop offset="100%" stop-color="#1a4c96"/>
+          </linearGradient>
+          <linearGradient id="wingDownGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%"   stop-color="#6ba8f5"/>
+            <stop offset="50%"  stop-color="#2e6dbf"/>
+            <stop offset="100%" stop-color="#1a4c96"/>
+          </linearGradient>
+          <linearGradient id="hubGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%"   stop-color="#e0e0e0"/>
+            <stop offset="100%" stop-color="#b0b0b0"/>
+          </linearGradient>
+          <linearGradient id="connGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%"   stop-color="#d8d8d8"/>
+            <stop offset="100%" stop-color="#a8a8a8"/>
+          </linearGradient>
+        </defs>
+      </svg>
+    </div>
+
+    <div id="tubes-panel">
+      <div class="tube-slot inactive" id="tube-0" data-index="0">
+        <div class="tube">
+          <div class="tube-cap purple"></div>
+          <div class="tube-body">
+            <div class="tube-fill" id="fill-0"></div>
+            <div class="tube-shine"></div>
+          </div>
+          <div class="tube-bottom"></div>
+        </div>
+        <span class="tube-label">EDTA</span>
+      </div>
+
+      <div class="tube-slot inactive" id="tube-1" data-index="1">
+        <div class="tube">
+          <div class="tube-cap red"></div>
+          <div class="tube-body">
+            <div class="tube-fill" id="fill-1"></div>
+            <div class="tube-shine"></div>
+          </div>
+          <div class="tube-bottom"></div>
+        </div>
+        <span class="tube-label">SST</span>
+      </div>
+
+      <div class="tube-slot inactive" id="tube-2" data-index="2">
+        <div class="tube">
+          <div class="tube-cap blue"></div>
+          <div class="tube-body">
+            <div class="tube-fill" id="fill-2"></div>
+            <div class="tube-shine"></div>
+          </div>
+          <div class="tube-bottom"></div>
+        </div>
+        <span class="tube-label">Citrato</span>
+      </div>
+    </div>
+
+    <div id="instructions">Conecte a agulha na veia</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

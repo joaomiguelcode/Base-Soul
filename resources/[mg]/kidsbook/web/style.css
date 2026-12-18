@@ -1,0 +1,255 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: transparent;
+    overflow: hidden;
+    user-select: none;
+    font-family: 'Schoolbell', cursive;
+}
+
+.overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    align-items: center;
+    justify-content: center;
+}
+
+.overlay.active {
+    display: flex;
+}
+
+.notebook-wrapper {
+    position: relative;
+    width: 374px;
+    filter: drop-shadow(6px 6px 14px rgba(0, 0, 0, 0.55));
+    animation: popIn 0.25s ease-out both;
+}
+
+@keyframes popIn {
+    from { transform: scale(0.88); opacity: 0; }
+    to   { transform: scale(1);    opacity: 1; }
+}
+
+.spiral-svg {
+    position: absolute;
+    left: -1px;
+    top: 0;
+    width: 30px;
+    height: 100%;
+    z-index: 10;
+    overflow: visible;
+}
+
+
+.notebook {
+    width: 360px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 4px 10px 10px 4px;
+    overflow: hidden;
+    border: 2px solid #d32f2f;
+    background: #fffde7;
+    margin-left: 14px;
+}
+
+
+.cover {
+    background: linear-gradient(135deg, #f48fb1 0%, #f06292 45%, #e91e63 100%);
+    padding: 10px 14px;
+    text-align: center;
+    color: #fff;
+    border-bottom: 3px solid #c2185b;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.35);
+}
+
+.cover-stars {
+    font-size: 13px;
+    letter-spacing: 4px;
+    margin-bottom: 3px;
+}
+
+.cover-title {
+    font-family: 'Gloria Hallelujah', cursive;
+    font-size: 17px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.cover-sub {
+    font-size: 12px;
+    margin-top: 3px;
+    opacity: 0.9;
+}
+
+.info-section {
+    background: #fffde7;
+    padding: 8px 14px 8px 20px;
+    border-bottom: 2px dashed #f48fb1;
+}
+
+.info-row {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin: 3px 0;
+    font-size: 13px;
+    color: #4e342e;
+}
+
+.info-icon {
+    font-size: 14px;
+}
+
+.info-label {
+    font-weight: bold;
+    color: #c2185b;
+    min-width: 48px;
+}
+
+.info-value {
+    color: #4e342e;
+    font-family: 'Gloria Hallelujah', cursive;
+    font-size: 12px;
+}
+
+
+.paper-area {
+    position: relative;
+    flex: 1;
+    background: repeating-linear-gradient(
+        transparent           0px,
+        transparent           28px,
+        #90caf9               28px,
+        #90caf9               29px
+    );
+    background-color: #fffde7;
+    min-height: 320px;
+}
+
+.margin-line {
+    position: absolute;
+    left: 42px;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: rgba(239, 83, 80, 0.5);
+    pointer-events: none;
+    z-index: 1;
+}
+
+.notes-textarea {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    padding: 8px 14px 8px 52px;
+    background: transparent;
+    border: none;
+    outline: none;
+    resize: none;
+    font-family: 'Gloria Hallelujah', cursive;
+    font-size: 13px;
+    line-height: 29px;
+    color: #212121;
+    overflow-y: auto;
+    z-index: 2;
+}
+
+.notes-textarea::placeholder {
+    color: #bdbdbd;
+    font-style: italic;
+}
+
+::-webkit-scrollbar {
+    width: 4px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgba(194, 24, 91, 0.4);
+    border-radius: 4px;
+}
+
+.footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 12px;
+    background: #fffde7;
+    border-top: 2px dashed #f48fb1;
+}
+
+.char-count {
+    font-size: 11px;
+    color: #9e9e9e;
+}
+
+.buttons {
+    display: flex;
+    gap: 8px;
+}
+
+.btn-save,
+.btn-close {
+    border: none;
+    padding: 7px 16px;
+    border-radius: 20px;
+    font-family: 'Schoolbell', cursive;
+    font-size: 13px;
+    cursor: pointer;
+    transition: transform 0.1s, filter 0.1s;
+}
+
+.btn-save:active,
+.btn-close:active {
+    transform: scale(0.95);
+}
+
+.btn-save {
+    background: #66bb6a;
+    color: #fff;
+    border: 2px solid #43a047;
+}
+
+.btn-save:hover {
+    filter: brightness(1.08);
+}
+
+.btn-close {
+    background: #ef5350;
+    color: #fff;
+    border: 2px solid #e53935;
+}
+
+.btn-close:hover {
+    filter: brightness(1.08);
+}
+
+.save-toast {
+    position: absolute;
+    bottom: 55px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #43a047;
+    color: #fff;
+    padding: 5px 16px;
+    border-radius: 20px;
+    font-size: 12px;
+    white-space: nowrap;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s;
+    z-index: 20;
+}
+
+.save-toast.show {
+    opacity: 1;
+}

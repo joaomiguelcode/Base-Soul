@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&amp;display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="placementHints" class="placement-hints hidden" aria-hidden="true">
+        <div class="placement-hints-inner">
+            <div class="hint-row">
+                <div class="hint-key">F</div>
+                <span class="hint-label">Cancelar</span>
+            </div>
+            <div class="hint-row">
+                <div class="hint-key">E</div>
+                <span class="hint-label">Colocar objeto</span>
+            </div>
+            <div class="hint-row">
+                <div class="hint-key hint-key-icon" aria-hidden="true">
+                    <svg class="hint-mouse-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M9 5l3-3 3 3" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M12 5v2" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
+                        <rect x="7" y="9" width="10" height="13" rx="3" stroke="currentColor" stroke-width="1.5"/>
+                        <line x1="12" y1="12" x2="12" y2="15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <div class="hint-text-col">
+                    <span class="hint-label">Girar esquerda</span>
+                    <span class="hint-sub">Scroll do mouse — roda para cima</span>
+                </div>
+            </div>
+            <div class="hint-row">
+                <div class="hint-key hint-key-icon" aria-hidden="true">
+                    <svg class="hint-mouse-svg" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="7" y="4" width="10" height="13" rx="3" stroke="currentColor" stroke-width="1.5"/>
+                        <line x1="12" y1="7" x2="12" y2="10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        <path d="M9 20l3 3 3-3" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M12 18v2" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <div class="hint-text-col">
+                    <span class="hint-label">Girar direita</span>
+                    <span class="hint-sub">Scroll do mouse — roda para baixo</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="app" class="hidden">
+        <div class="container">
+            <div class="header">
+                <div class="header-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <circle cx="12" cy="8" r="4"/>
+                        <path d="M4 20c0-4 4-6 8-6s8 2 8 6"/>
+                    </svg>
+                </div>
+                <div class="header-text">
+                    <span class="header-label">Painel</span>
+                    <span class="header-title">Luzes</span>
+                </div>
+            </div>
+
+            <div class="list-header">
+                <span class="list-title">Escolha uma luz</span>
+            </div>
+
+            <div class="lights-list" id="lightsList"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

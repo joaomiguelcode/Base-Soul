@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&amp;display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app" class="hidden">
+        <div class="container">
+            <div class="header">
+                <div class="header-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                        <path d="M2 17l10 5 10-5"/>
+                        <path d="M2 12l10 5 10-5"/>
+                    </svg>
+                </div>
+                <div class="header-text">
+                    <span class="header-label">Painel</span>
+                    <span class="header-title">Guarda-Roupas</span>
+                </div>
+            </div>
+
+            <div class="list-header">
+                <div class="list-header-left">
+                    <span class="list-title">Seus Presets</span>
+                    <span class="slot-counter" id="slotCounter">0/5</span>
+                </div>
+                <div class="list-header-right">
+                    <button class="btn-upgrade" id="btnUpgrade">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 19V5"/>
+                            <path d="M5 12l7-7 7 7"/>
+                        </svg>
+                    </button>
+                    <button class="btn-save" id="btnSave">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="12" y1="5" x2="12" y2="19"/>
+                            <line x1="5" y1="12" x2="19" y2="12"/>
+                        </svg>
+                        Salvar Atual
+                    </button>
+                </div>
+            </div>
+
+            <div class="presets-list" id="presetsList"></div>
+        </div>
+
+        <div class="modal hidden" id="saveModal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <span>Salvar Roupa</span>
+                    <button class="modal-close" id="saveModalClose">&times;</button>
+                </div>
+                <div class="modal-body">
+                    <input type="text" id="presetNameInput" placeholder="Nome do preset..." maxlength="30" autocomplete="off">
+                </div>
+                <div class="modal-actions">
+                    <button class="btn-cancel" id="saveCancel">Cancelar</button>
+                    <button class="btn-confirm" id="saveConfirm">Salvar</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal hidden" id="renameModal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <span>Renomear Preset</span>
+                    <button class="modal-close" id="renameModalClose">&times;</button>
+                </div>
+                <div class="modal-body">
+                    <input type="text" id="renameInput" placeholder="Novo nome..." maxlength="30" autocomplete="off">
+                </div>
+                <div class="modal-actions">
+                    <button class="btn-cancel" id="renameCancel">Cancelar</button>
+                    <button class="btn-confirm" id="renameConfirm">Renomear</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal hidden" id="upgradeModal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <span>Comprar Slot</span>
+                    <button class="modal-close" id="upgradeModalClose">&times;</button>
+                </div>
+                <div class="modal-body">
+                    <p class="upgrade-text">Deseja comprar <strong>+1 slot</strong> por <strong class="upgrade-price" id="upgradePriceText">R$150.000</strong>?</p>
+                </div>
+                <div class="modal-actions">
+                    <button class="btn-cancel" id="upgradeCancel">Cancelar</button>
+                    <button class="btn-confirm" id="upgradeConfirm">Comprar</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal hidden" id="deleteModal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <span>Deletar Preset</span>
+                    <button class="modal-close" id="deleteModalClose">&times;</button>
+                </div>
+                <div class="modal-body">
+                    <p class="delete-text">Deseja realmente deletar <strong id="deletePresetName"></strong>?</p>
+                </div>
+                <div class="modal-actions">
+                    <button class="btn-cancel" id="deleteCancel">Cancelar</button>
+                    <button class="btn-danger" id="deleteConfirm">Deletar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

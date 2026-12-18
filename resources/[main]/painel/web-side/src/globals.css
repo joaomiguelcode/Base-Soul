@@ -1,0 +1,183 @@
+@import '@fontsource/geist';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    font-family: 'Geist', sans-serif;
+  }
+  html,
+  body {
+    font-family: 'Geist', sans-serif;
+  }
+  button,
+  input,
+  textarea,
+  select {
+    font-family: 'Geist', sans-serif;
+  }
+  *:focus,
+  *:focus-visible {
+    outline: none !important;
+  }
+  body {
+    background: transparent !important;
+    -webkit-user-select: none;
+    user-select: none;
+  }
+  input,
+  textarea {
+    -webkit-user-select: text;
+    user-select: text;
+  }
+}
+
+@layer utilities {
+  .font-geist {
+    font-family: 'Geist', sans-serif;
+  }
+  .custom-scrollbar {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(20, 129, 165, 0.6) rgba(20, 25, 35, 0.3);
+  }
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 6px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: rgba(20, 25, 35, 0.3);
+    border-radius: 4px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background: rgba(20, 129, 165, 0.6);
+    border-radius: 4px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: rgba(20, 129, 165, 0.8);
+  }
+  .panel-glass {
+    background: linear-gradient(165deg, rgba(18, 22, 30, 0.97) 0%, rgba(12, 15, 22, 0.98) 100%);
+    box-shadow: 0 0 0 1px rgba(20, 129, 165, 0.2), 0 25px 50px -12px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.03);
+  }
+  .panel-tab-active {
+    color: #7dd3fc;
+    box-shadow: inset 0 -2px 0 0 rgba(20, 129, 165, 0.6);
+  }
+  .panel-input {
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  }
+  .panel-input:focus {
+    border-color: rgba(20, 129, 165, 0.6);
+    box-shadow: 0 0 0 2px rgba(20, 129, 165, 0.15);
+  }
+  .panel-select {
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%2394a3b8' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 0.5rem center;
+    padding-right: 1.5rem;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  }
+  .panel-select:focus {
+    border-color: rgba(20, 129, 165, 0.6);
+    box-shadow: 0 0 0 2px rgba(20, 129, 165, 0.15);
+  }
+  .panel-btn-primary {
+    transition: transform 0.1s ease, box-shadow 0.15s ease;
+  }
+  .panel-btn-primary:hover {
+    box-shadow: 0 4px 12px rgba(20, 129, 165, 0.35);
+  }
+  .panel-btn-primary:active {
+    transform: scale(0.98);
+  }
+  .panel-row-zebra:nth-child(even) {
+    background: rgba(20, 129, 165, 0.04);
+  }
+  .dropdown-enter-active,
+  .dropdown-leave-active {
+    transition: opacity 0.12s ease, transform 0.12s ease;
+  }
+  .dropdown-enter-from,
+  .dropdown-leave-to {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+
+  .view-enter-active,
+  .view-leave-active {
+    transition: opacity 0.2s ease, transform 0.2s ease;
+  }
+  .view-enter-from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  .view-leave-to {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+
+  .panel-enter-active,
+  .panel-leave-active {
+    transition: opacity 0.22s ease;
+  }
+  .panel-enter-from,
+  .panel-leave-to {
+    opacity: 0;
+  }
+
+  /* Transição leve em modais */
+  .modal-enter-active,
+  .modal-leave-active {
+    transition: opacity 0.18s ease;
+  }
+  .modal-enter-from,
+  .modal-leave-to {
+    opacity: 0;
+  }
+
+  .panel-fade-in {
+    animation: panel-fade-in 0.25s ease forwards;
+  }
+  @keyframes panel-fade-in {
+    from {
+      opacity: 0;
+      transform: translateY(4px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  /* Conteúdo da página aparecendo em sequência (stagger leve) */
+  .panel-stagger > * {
+    opacity: 0;
+    animation: panel-fade-in 0.28s ease forwards;
+  }
+  .panel-stagger > *:nth-child(1) { animation-delay: 0.02s; }
+  .panel-stagger > *:nth-child(2) { animation-delay: 0.06s; }
+  .panel-stagger > *:nth-child(3) { animation-delay: 0.1s; }
+  .panel-stagger > *:nth-child(4) { animation-delay: 0.14s; }
+  .panel-stagger > *:nth-child(5) { animation-delay: 0.18s; }
+  .panel-stagger > *:nth-child(6) { animation-delay: 0.22s; }
+  .panel-stagger > *:nth-child(7) { animation-delay: 0.26s; }
+  .panel-stagger > *:nth-child(8) { animation-delay: 0.3s; }
+  .panel-stagger > *:nth-child(n+9) { animation-delay: 0.32s; }
+
+  /* Lista (itens) aparecendo em sequência */
+  .panel-list-stagger > * {
+    opacity: 0;
+    animation: panel-fade-in 0.22s ease forwards;
+  }
+  .panel-list-stagger > *:nth-child(1) { animation-delay: 0.03s; }
+  .panel-list-stagger > *:nth-child(2) { animation-delay: 0.06s; }
+  .panel-list-stagger > *:nth-child(3) { animation-delay: 0.09s; }
+  .panel-list-stagger > *:nth-child(4) { animation-delay: 0.12s; }
+  .panel-list-stagger > *:nth-child(5) { animation-delay: 0.15s; }
+  .panel-list-stagger > *:nth-child(6) { animation-delay: 0.18s; }
+  .panel-list-stagger > *:nth-child(7) { animation-delay: 0.21s; }
+  .panel-list-stagger > *:nth-child(8) { animation-delay: 0.24s; }
+  .panel-list-stagger > *:nth-child(n+9) { animation-delay: 0.26s; }
+}

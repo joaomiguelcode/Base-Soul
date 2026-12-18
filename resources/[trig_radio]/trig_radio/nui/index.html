@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&amp;display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Radio</title>
+</head>
+<body>
+    <div id="radio-container" style="display: none;">
+        <div class="radio-device">
+            <div class="radio-antenna"></div>
+            <div class="radio-knob-left"></div>
+            <div class="radio-knob-right"></div>
+            <div class="radio-body">
+                <div class="radio-screen-hole"></div>
+                <div class="radio-panel">
+                    <div class="panel-header">
+                        <div class="panel-header-left">
+                            <div class="panel-title">COMUNICADOR</div>
+                            <div class="panel-server" id="server-name">Rádio Tático</div>
+                        </div>
+                        <div class="close-btn" id="btn-close">
+                            <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                                <path d="M1 1L11 11M11 1L1 11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="section-label">Frequências</div>
+                    <div class="freq-list" id="freq-list"></div>
+                    <div class="add-freq">
+                        <input type="number" id="freq-input" placeholder="Frequência...">
+                    </div>
+                    <div class="connect-btn" id="btn-add-freq">Conectar</div>
+                    <div class="divider"></div>
+                    <div class="section-label">Animação do Rádio</div>
+                    <div class="anim-list" id="anim-list"></div>
+                    <div class="divider"></div>
+                    <div class="section-label">Volume</div>
+                    <div class="volume-section">
+                        <div class="volume-icon" id="btn-mute">
+                            <svg id="volume-icon-on" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                                <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+                            </svg>
+                            <svg id="volume-icon-off" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none;">
+                                <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                                <line x1="23" y1="9" x2="17" y2="15"></line>
+                                <line x1="17" y1="9" x2="23" y2="15"></line>
+                            </svg>
+                        </div>
+                        <input type="range" id="volume-slider" min="0" max="100" value="100">
+                        <div class="volume-value" id="volume-value">100%</div>
+                    </div>
+                </div>
+            </div>
+            <div class="radio-side-btn top"></div>
+            <div class="radio-side-btn bottom"></div>
+        </div>
+    </div>
+    <div id="talking-list" class="talking-list"></div>
+    <script src="index.js"></script>
+</body>
+</html>

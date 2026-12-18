@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bjorn Dj</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://code.jquery.com/jquery-3.6.0.js" integrity="sha256-H+K7U5CnXl1h5ywQfKtSj8PCmoN9aaq30gDh27Xc0jk=" crossorigin="anonymous"></script>
+  </head>
+  <body onselectstart="return false">
+    <div class="dj-panel" id="nui" hidden>
+      <div class="panel-shell">
+        <div class="panel-main">
+          <header class="panel-header">
+            <div class="panel-header__text">
+              <h1>Cabine do DJ</h1>
+              <p>Controle seu set com praticidade e estilo.</p>
+            </div>
+            <img class="logo" src="images/logo.png" alt="logo" />
+          </header>
+
+          <section class="input-area">
+            <label class="section-title" for="linkMsc">Adicionar nova faixa</label>
+            <div class="input-wrapper">
+              <input class="linkform" id="linkMsc" placeholder="https://www.youtube.com/watch?v=xjeafrlFKF0" onselectstart="return true" />
+              <button class="searchBtn" type="button" aria-label="Adicionar música">
+                <span class="fa fa-plus"></span>
+              </button>
+            </div>
+            <small>Pressione Enter para adicionar rapidamente.</small>
+          </section>
+
+          <section class="controls">
+            <div class="control-buttons">
+              <button class="voltar" type="button">
+                <span class="control-icon fa fa-step-backward"></span>
+                <span>Anterior</span>
+              </button>
+              <button class="play" type="button">
+                <span class="control-icon fa fa-play"></span>
+                <span>Play</span>
+              </button>
+              <button class="pular" type="button">
+                <span class="control-icon fa fa-step-forward"></span>
+                <span>Pular</span>
+              </button>
+              <button class="retroceder" type="button">
+                <span class="control-icon fa fa-backward"></span>
+                <span>Retroceder</span>
+              </button>
+              <button class="pause" type="button">
+                <span class="control-icon fa fa-pause"></span>
+                <span>Pausar</span>
+              </button>
+              <button class="avancar" type="button">
+                <span class="control-icon fa fa-forward"></span>
+                <span>Avançar</span>
+              </button>
+            </div>
+          </section>
+
+          <section class="secondary-actions">
+            <div class="slider-wrapper">
+              <div class="section-title">Volume</div>
+              <input type="range" min="0" max="100" value="20" class="volume" id="myRange" />
+            </div>
+            <button class="danca" type="button">
+              <span class="fa fa-music"></span>
+              <span>Dançar</span>
+            </button>
+          </section>
+
+          <section class="effects">
+            <h2 class="section-title">Efeitos do palco</h2>
+            <div class="Chks">
+              <label class="toggle">
+                <input id="luz" class="toggle-checkbox" type="checkbox" />
+                <div class="toggle-switch"></div>
+                <span class="toggle-label">Luzes</span>
+              </label>
+              <label class="toggle">
+                <input id="fumaca" class="toggle-checkbox" type="checkbox" />
+                <div class="toggle-switch"></div>
+                <span class="toggle-label">Fumaça</span>
+              </label>
+              <label class="toggle">
+                <input id="fogos" class="toggle-checkbox" type="checkbox" />
+                <div class="toggle-switch"></div>
+                <span class="toggle-label">Fogos</span>
+              </label>
+            </div>
+          </section>
+        </div>
+
+        <aside class="playlist">
+          <div class="playlist__header">
+            <h2>Lista de Reprodução</h2>
+          </div>
+          <ul class="grid" id="playlist"></ul>
+        </aside>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

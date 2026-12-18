@@ -1,0 +1,100 @@
+@import '@fontsource/geist';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    font-family: 'Geist', sans-serif;
+  }
+  html,
+  body {
+    font-family: 'Geist', sans-serif;
+  }
+  button,
+  input,
+  textarea,
+  select {
+    font-family: 'Geist', sans-serif;
+  }
+  *:focus,
+  *:focus-visible {
+    outline: none !important;
+  }
+  body {
+    background: transparent !important;
+    -webkit-user-select: none;
+    user-select: none;
+  }
+  input,
+  textarea {
+    -webkit-user-select: text;
+    user-select: text;
+  }
+}
+
+@layer utilities {
+  .font-geist {
+    font-family: 'Geist', sans-serif;
+  }
+  .custom-scrollbar {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(20, 129, 165, 0.6) rgba(20, 25, 35, 0.3);
+  }
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 6px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: rgba(20, 25, 35, 0.3);
+    border-radius: 4px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background: rgba(20, 129, 165, 0.6);
+    border-radius: 4px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: rgba(20, 129, 165, 0.8);
+  }
+  .scrollbar-invisible {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+  .scrollbar-invisible::-webkit-scrollbar {
+    display: none;
+  }
+  .slide-panel {
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  .slide-panel-enter-from {
+    transform: translateX(-100%);
+  }
+  .slide-panel-enter-to {
+    transform: translateX(0);
+  }
+  .slide-panel-leave-to {
+    transform: translateX(-100%);
+  }
+  .view-fade-enter-active,
+  .view-fade-leave-active {
+    transition: opacity 0.2s ease;
+  }
+  .view-fade-enter-from,
+  .view-fade-leave-to {
+    opacity: 0;
+  }
+  .modal-enter-active,
+  .modal-leave-active {
+    transition: opacity 0.2s ease, transform 0.2s ease;
+  }
+  .modal-enter-from,
+  .modal-leave-to {
+    opacity: 0;
+    transform: scale(0.98);
+  }
+  .modal-enter-to,
+  .modal-leave-from {
+    opacity: 1;
+    transform: scale(1);
+  }
+}

@@ -1,0 +1,410 @@
+@font-face {
+  font-family: 'Geist';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(https://cdn.jsdelivr.net/fontsource/fonts/geist@latest/latin-400-normal.woff2) format('woff2'),
+       url(https://cdn.jsdelivr.net/fontsource/fonts/geist@latest/latin-400-normal.woff) format('woff');
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .font-geist {
+    font-family: 'Geist', sans-serif;
+  }
+}
+
+@layer base {
+  *,
+  html,
+  body,
+  button,
+  input,
+  textarea,
+  select,
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Geist', sans-serif;
+  }
+}
+
+@layer base {
+  * {
+    outline: none !important;
+    box-shadow: none !important;
+  }
+  
+  *:focus,
+  *:focus-visible,
+  *:hover {
+    outline: none !important;
+    box-shadow: none !important;
+  }
+  
+  body {
+    background: transparent !important;
+  }
+}
+
+@layer utilities {
+  .custom-scrollbar {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(20, 129, 165, 0.6) rgba(20, 25, 35, 0.3);
+  }
+  
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 6px;
+  }
+  
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: rgba(20, 25, 35, 0.5);
+    border-radius: 4px;
+  }
+  
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background: rgba(20, 129, 165, 0.6);
+    border-radius: 4px;
+  }
+  
+  .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: rgba(20, 129, 165, 0.8);
+  }
+  
+  .animate-fadeIn {
+    animation: fadeIn 0.3s ease-in-out;
+  }
+  
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .animate-shimmer {
+    animation: shimmer 2s infinite;
+  }
+
+  @keyframes shimmer {
+    0% {
+      transform: translateX(-100%);
+    }
+    100% {
+      transform: translateX(100%);
+    }
+  }
+
+  .animate-css-fade {
+    animation: cssFadeIn 0.3s ease-out backwards;
+  }
+
+  .animate-css-scale {
+    animation: cssScaleIn 0.3s cubic-bezier(0.4, 0, 0.2, 1) backwards;
+  }
+
+  .animate-css-rise {
+    animation: cssRiseIn 0.3s cubic-bezier(0.4, 0, 0.2, 1) backwards;
+  }
+
+  .animate-css-slide-left {
+    animation: cssSlideLeftIn 0.4s cubic-bezier(0.4, 0, 0.2, 1) backwards;
+  }
+
+  .animate-css-slide-right {
+    animation: cssSlideRightIn 0.4s cubic-bezier(0.4, 0, 0.2, 1) backwards;
+  }
+
+  .animate-css-panel-left {
+    animation: cssPanelLeftIn 0.5s cubic-bezier(0.4, 0, 0.2, 1) backwards;
+  }
+
+  .animate-css-panel-right {
+    animation: cssPanelRightIn 0.5s cubic-bezier(0.4, 0, 0.2, 1) backwards;
+  }
+
+  .animate-css-width {
+    animation: cssWidthIn 0.8s ease-out backwards;
+  }
+
+  .animate-css-pulse-scale {
+    animation: cssPulseScale 1.5s ease-in-out infinite;
+  }
+
+  .animate-css-countdown {
+    animation: cssCountdownPop 0.3s ease-out backwards, cssPulseScale 0.5s ease-in-out 0.3s infinite;
+  }
+
+  .animate-css-go {
+    animation: cssGoPop 0.4s ease-out backwards, cssPulseScale 0.3s ease-in-out 0.4s;
+  }
+
+  .animate-css-trophy {
+    animation: cssTrophyWiggle 3s ease-in-out infinite;
+  }
+
+  .animate-css-float {
+    animation: cssFloatWiggle 2s ease-in-out infinite;
+  }
+
+  .animate-css-bar-top {
+    animation: cssBarTopIn 0.5s ease-in-out backwards;
+  }
+
+  .animate-css-bar-bottom {
+    animation: cssBarBottomIn 0.5s ease-in-out backwards;
+  }
+
+  .css-hover-lift {
+    transition: transform 0.18s ease, opacity 0.18s ease;
+  }
+
+  .css-hover-lift:hover {
+    transform: translateY(-0.1875rem) scale(1.01);
+  }
+
+  .css-hover-lift:active,
+  .css-active-press:active {
+    transform: scale(0.98);
+  }
+
+  .css-hover-grow {
+    transition: transform 0.18s ease;
+  }
+
+  .css-hover-grow:hover {
+    transform: scale(1.05);
+  }
+
+  .css-hover-grow:active {
+    transform: scale(0.95);
+  }
+
+  @keyframes cssFadeIn {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+
+  @keyframes cssScaleIn {
+    from {
+      opacity: 0;
+      transform: scale(0.9);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+
+  @keyframes cssRiseIn {
+    from {
+      opacity: 0;
+      transform: translateY(1.25rem);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes cssSlideLeftIn {
+    from {
+      opacity: 0;
+      transform: translateX(-1.25rem);
+    }
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+
+  @keyframes cssSlideRightIn {
+    from {
+      opacity: 0;
+      transform: translateX(1.875rem);
+    }
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+
+  @keyframes cssPanelLeftIn {
+    from {
+      opacity: 0;
+      transform: translate(-3.125rem, -1.25rem);
+    }
+    to {
+      opacity: 1;
+      transform: translate(0, 0);
+    }
+  }
+
+  @keyframes cssPanelRightIn {
+    from {
+      opacity: 0;
+      transform: translate(3.125rem, -1.25rem);
+    }
+    to {
+      opacity: 1;
+      transform: translate(0, 0);
+    }
+  }
+
+  @keyframes cssWidthIn {
+    from {
+      width: 0;
+    }
+  }
+
+  @keyframes cssPulseScale {
+    0%, 100% {
+      transform: scale(1);
+    }
+    50% {
+      transform: scale(1.12);
+    }
+  }
+
+  @keyframes cssCountdownPop {
+    from {
+      opacity: 0;
+      transform: scale(0);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+
+  @keyframes cssGoPop {
+    from {
+      opacity: 0;
+      transform: scale(0) rotate(-180deg);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1) rotate(0deg);
+    }
+  }
+
+  @keyframes cssTrophyWiggle {
+    0%, 100% {
+      transform: rotate(0deg) scale(1);
+    }
+    25% {
+      transform: rotate(10deg) scale(1.08);
+    }
+    50% {
+      transform: rotate(-10deg) scale(1.08);
+    }
+  }
+
+  @keyframes cssFloatWiggle {
+    0%, 100% {
+      transform: translateY(0) rotate(0deg);
+    }
+    50% {
+      transform: translateY(-0.625rem) rotate(5deg);
+    }
+    75% {
+      transform: translateY(-0.3125rem) rotate(-5deg);
+    }
+  }
+
+  @keyframes cssBarTopIn {
+    from {
+      transform: translateY(-100%);
+    }
+    to {
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes cssBarBottomIn {
+    from {
+      transform: translateY(100%);
+    }
+    to {
+      transform: translateY(0);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .animate-css-fade,
+    .animate-css-scale,
+    .animate-css-rise,
+    .animate-css-slide-left,
+    .animate-css-slide-right,
+    .animate-css-panel-left,
+    .animate-css-panel-right,
+    .animate-css-width,
+    .animate-css-pulse-scale,
+    .animate-css-countdown,
+    .animate-css-go,
+    .animate-css-trophy,
+    .animate-css-float,
+    .animate-css-bar-top,
+    .animate-css-bar-bottom {
+      animation: none !important;
+    }
+
+    .css-hover-lift,
+    .css-hover-grow {
+      transition: none !important;
+    }
+  }
+
+  .slide-panel {
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  .slide-panel-enter-from {
+    transform: translateX(-130%);
+  }
+  .slide-panel-enter-to {
+    transform: translateX(0);
+  }
+  .slide-panel-leave {
+    transform: translateX(-160%);
+  }
+
+  .view-transition-enter {
+    animation: viewTransitionIn 0.25s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+  }
+  @keyframes viewTransitionIn {
+    from {
+      opacity: 0;
+      transform: scale(0.98);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+
+  .overlay-enter {
+    animation: overlayFadeIn 0.2s ease forwards;
+  }
+  @keyframes overlayFadeIn {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+}
+

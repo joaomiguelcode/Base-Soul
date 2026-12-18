@@ -1,0 +1,45 @@
+=== Log de queries perigosas (DELETE sem WHERE / DROP / TRUNCATE) - oxmysql ===
+[2026-03-13T19:50:51.263Z] Recurso: heyy_houses
+Query: DELETE FROM heyy_houses_propertys
+Params: []
+---
+[2026-03-25T18:59:50.047Z] Recurso: ds-homes
+Query: DELETE FROM ds_homes
+Params: []
+---
+[2026-03-25T18:59:50.048Z] Recurso: ds-homes
+Query: DELETE FROM ds_homes_outfits
+Params: []
+---
+[2026-03-25T18:59:50.049Z] Recurso: ds-homes
+Query: DELETE FROM ds_homes_favorites
+Params: []
+---
+[2026-03-25T18:59:50.050Z] Recurso: ds-homes
+Query: DELETE FROM ds_homes_furniture
+Params: []
+---
+[2026-03-25T18:59:50.052Z] Recurso: ds-homes
+Query: DELETE FROM ds_homes_rentals
+Params: []
+---
+[2026-03-25T18:59:50.053Z] Recurso: ds-homes
+Query: DELETE FROM ds_homes_financing
+Params: []
+---
+[2026-03-25T18:59:50.054Z] Recurso: ds-homes
+Query: DELETE FROM ds_homes_sales_balance
+Params: []
+---
+[2026-03-25T18:59:50.055Z] Recurso: ds-homes
+Query: DELETE FROM ds_homes_marketplace
+Params: []
+---
+[2026-04-02T21:05:17.022Z] Recurso: races
+Query: DELETE FROM races_history
+Params: []
+---
+[2026-04-02T22:17:13.394Z] Recurso: races
+Query: DELETE FROM races_history
+Params: []
+---

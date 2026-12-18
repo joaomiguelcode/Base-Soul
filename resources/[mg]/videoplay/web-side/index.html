@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<title>#Street Sound</title>
+		<style>
+			body {
+				margin: 0;
+				padding: 0;
+				overflow: hidden;
+				background-color: transparent;
+			}
+			
+			#videoContainer {
+				position: fixed;
+				top: 0;
+				left: 0;
+				width: 100%;
+				height: 100%;
+				background-color: black;
+				z-index: 999;
+				display: none;
+				pointer-events: none;
+			}
+			
+			#videoPlayer {
+				width: 100%;
+				height: 100%;
+				object-fit: cover;
+			}
+
+			#preRollOverlay {
+				position: fixed;
+				top: 0;
+				left: 0;
+				width: 100%;
+				height: 100%;
+				display: none;
+				align-items: center;
+				justify-content: center;
+				/* background: rgba(0, 0, 0, 0.65); */
+				z-index: 1000;
+				pointer-events: none;
+			}
+
+			#preRollContent {
+				font-family: Arial, Helvetica, sans-serif;
+				color: #ffffff;
+				text-align: center;
+				/* text-shadow: 0 2px 8px rgba(0, 0, 0, 0.6); */
+			}
+
+			#preRollTitle {
+				font-size: 28px;
+				letter-spacing: 0.5px;
+				margin-bottom: 12px;
+				text-transform: uppercase;
+				opacity: 0.9;
+				animation: pulseGlow 1.8s ease-in-out infinite;
+			}
+
+			#preRollCountdown {
+				font-size: 56px;
+				font-weight: 700;
+				animation: floatUp 1.8s ease-in-out infinite;
+				text-shadow: 0 0 12px rgba(255, 255, 255, 0.35), 0 0 24px rgba(120, 190, 255, 0.35);
+			}
+
+			#preRollCountdown span {
+				display: inline-block;
+				background: linear-gradient(90deg, #ffffff 0%, #9fd8ff 45%, #ffffff 100%);
+				-webkit-background-clip: text;
+				background-clip: text;
+				color: transparent;
+				animation: shimmer 2.2s linear infinite;
+			}
+
+			@keyframes pulseGlow {
+				0%, 100% {
+					text-shadow: 0 0 6px rgba(255, 255, 255, 0.25), 0 0 18px rgba(120, 190, 255, 0.2);
+					letter-spacing: 0.5px;
+				}
+				50% {
+					text-shadow: 0 0 10px rgba(255, 255, 255, 0.45), 0 0 26px rgba(120, 190, 255, 0.35);
+					letter-spacing: 1.2px;
+				}
+			}
+
+			@keyframes floatUp {
+				0%, 100% {
+					transform: translateY(0);
+				}
+				50% {
+					transform: translateY(-6px);
+				}
+			}
+
+			@keyframes shimmer {
+				0% {
+					background-position: 0% 50%;
+				}
+				100% {
+					background-position: 200% 50%;
+				}
+			}
+		</style>
+		<script>
+            let audioPlayer = [];
+            let videoPlayer = null;
+			let preRollTimer = null;
+			let preRollInterval = null;
+
+			const preRollSeconds = 5;
+			const preRollMessage = "Uma transmissão vai começar em";
+			const preRollBeepUrl = "http://45.40.99.227//sounds/beep.ogg";
+
+			function clearPreRoll() {
+				if (preRollTimer) {
+					clearTimeout(preRollTimer);
+					preRollTimer = null;
+				}
+				if (preRollInterval) {
+					clearInterval(preRollInterval);
+					preRollInterval = null;
+				}
+				const preRollOverlay = document.getElementById("preRollOverlay");
+				preRollOverlay.style.display = "none";
+			}
+
+			function startVideoPlayback(url, volume) {
+				const videoContainer = document.getElementById("videoContainer");
+				videoContainer.style.display = "block";
+				videoContainer.style.pointerEvents = "auto";
+
+				const player = document.getElementById("videoPlayer");
+				player.src = url;
+				player.volume = volume || 1.0;
+				player.play().catch((e) => {});
+
+				player.onended = function() {
+					videoContainer.style.display = "none";
+					videoContainer.style.pointerEvents = "none";
+				};
+			}
+
+			function startPreRoll(url, volume) {
+				clearPreRoll();
+
+				const preRollOverlay = document.getElementById("preRollOverlay");
+				const preRollTitle = document.getElementById("preRollTitle");
+				const preRollCountdown = document.getElementById("preRollCountdown");
+
+				preRollTitle.textContent = preRollMessage;
+				let remaining = preRollSeconds;
+				preRollCountdown.innerHTML = `<span>${remaining}s</span>`;
+				preRollOverlay.style.display = "flex";
+
+				const beepAudio = new Audio(preRollBeepUrl);
+				beepAudio.volume = 0.6;
+				beepAudio.play().catch((e) => {});
+
+				preRollInterval = setInterval(() => {
+					remaining -= 1;
+					if (remaining > 0) {
+						preRollCountdown.innerHTML = `<span>${remaining}s</span>`;
+					}
+				}, 1000);
+
+				preRollTimer = setTimeout(() => {
+					clearPreRoll();
+					startVideoPlayback(url, volume);
+				}, preRollSeconds * 1000);
+			}
+
+            window.addEventListener('message',function(e){
+                switch (e.data.action) {
+                    case "playSound":
+                        if (audioPlayer[e.data.arquivo]) audioPlayer[e.data.arquivo].pause()
+                        audioPlayer[e.data.arquivo] = new Audio(`http://45.40.99.227//sounds/${e.data.arquivo}.ogg`)
+                    
+                        audioPlayer[e.data.arquivo].volume = e.data.volume
+
+                        audioPlayer[e.data.arquivo].play().catch((e) => {})
+
+                        break;
+                    case "playSoundUrl":
+                        if (audioPlayer[e.data.url]) audioPlayer[e.data.url].pause()
+                        audioPlayer[e.data.url] = new Audio(e.data.url)
+                    
+                        audioPlayer[e.data.url].volume = e.data.volume
+
+                        audioPlayer[e.data.url].play().catch((e) => {})
+
+                        break;
+                    case "playVideoUrl":
+						startPreRoll(e.data.url, e.data.volume);
+                        break;
+                    case "stopVideo":
+						clearPreRoll();
+
+                        const container = document.getElementById("videoContainer");
+                        container.style.display = "none";
+                        container.style.pointerEvents = "none";
+
+                        const player = document.getElementById("videoPlayer");
+                        player.pause();
+                        player.currentTime = 0;
+                        break;
+                    case "stop":
+                        if (audioPlayer[e.data.arquivo]) audioPlayer[e.data.arquivo].pause()
+                        if (audioPlayer[e.data.url]) audioPlayer[e.data.url].pause()
+                        break;
+                }
+            })
+		</script>
+	</head>
+	<body>
+		<div id="preRollOverlay">
+			<div id="preRollContent">
+				<div id="preRollTitle">Uma transmissão vai começar em</div>
+				<div id="preRollCountdown"><span>5s</span></div>
+			</div>
+		</div>
+		<div id="videoContainer">
+			<video id="videoPlayer" autoplay></video>
+		</div>
+	</body>
+</html>

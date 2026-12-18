@@ -1,0 +1,177 @@
+
+body,
+#root,
+.tablet {
+  font-family: 'Geist', sans-serif !important;
+}
+
+.tablet {
+  width: 900px !important;
+  max-width: 900px !important;
+  height: 650px !important;
+  border-radius: 32px !important;
+  border: 2px solid #1481a5 !important;
+  background: radial-gradient(ellipse at 85% 100%, rgba(20, 129, 165, 0.25) 0%, transparent 60%),
+    linear-gradient(90deg, rgba(0, 0, 0, 0.88) 0%, rgba(0, 0, 0, 0.88) 100%) !important;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.6), inset 0 1px 2px rgba(20, 129, 165, 0.15) !important;
+}
+
+.tablet-header {
+  border-bottom-color: rgba(20, 129, 165, 0.2) !important;
+}
+
+.header-title {
+  color: #1481a5 !important;
+  text-shadow: 0 0 20px rgba(20, 129, 165, 0.5) !important;
+}
+
+.header-subtitle {
+  color: rgba(20, 129, 165, 0.7) !important;
+}
+
+.tab-btn:hover {
+  color: #1481a5 !important;
+  border-color: #1481a5 !important;
+}
+
+.tab-btn.active {
+  color: #0f0f16 !important;
+  background: #1481a5 !important;
+  border-color: #1481a5 !important;
+  box-shadow: 0 4px 20px rgba(20, 129, 165, 0.4) !important;
+}
+
+.filter-btn:hover {
+  border-color: #1481a5 !important;
+}
+
+.filter-btn svg {
+  color: #1481a5 !important;
+}
+
+.filter-option.active {
+  color: #1481a5 !important;
+  background: rgba(20, 129, 165, 0.15) !important;
+}
+
+.filter-option.active .filter-radio {
+  border-color: #1481a5 !important;
+}
+
+.filter-option.active .filter-radio-dot {
+  background: #1481a5 !important;
+}
+
+.search-icon {
+  color: rgba(20, 129, 165, 0.6) !important;
+}
+
+.search-input:focus {
+  border-color: #1481a5 !important;
+  box-shadow: 0 0 20px rgba(20, 129, 165, 0.3) !important;
+}
+
+.btn-invite {
+  background: #1481a5 !important;
+  border-color: #1481a5 !important;
+}
+
+.btn-invite:hover {
+  background: rgba(20, 129, 165, 0.9) !important;
+  box-shadow: 0 4px 20px rgba(20, 129, 165, 0.4) !important;
+}
+
+/* Vault */
+.vault-icon {
+  color: #1481a5 !important;
+  background: rgba(20, 129, 165, 0.15) !important;
+  border-color: rgba(20, 129, 165, 0.4) !important;
+  box-shadow: 0 0 30px rgba(20, 129, 165, 0.3) !important;
+}
+
+.balance-status {
+  background: rgba(20, 129, 165, 0.15) !important;
+  border-color: rgba(20, 129, 165, 0.3) !important;
+}
+
+.balance-status .status-dot {
+  background: #1481a5 !important;
+  box-shadow: 0 0 10px rgba(20, 129, 165, 0.8) !important;
+}
+
+.balance-status .status-text {
+  color: #1481a5 !important;
+}
+
+.player-balance-header,
+.player-balance-label {
+  color: #1481a5 !important;
+}
+
+.player-balance-amount {
+  color: #1481a5 !important;
+  text-shadow: 0 0 20px rgba(20, 129, 165, 0.4) !important;
+}
+
+.extracts-icon {
+  color: #1481a5 !important;
+  background: rgba(20, 129, 165, 0.15) !important;
+  border-color: rgba(20, 129, 165, 0.4) !important;
+  box-shadow: 0 0 30px rgba(20, 129, 165, 0.3) !important;
+}
+
+.modal-content {
+  border-color: rgba(20, 129, 165, 0.25) !important;
+}
+
+.modal-title {
+  color: #1481a5 !important;
+}
+
+.modal-input:focus {
+  border-color: #1481a5 !important;
+  box-shadow: 0 0 20px rgba(20, 129, 165, 0.3) !important;
+}
+
+.balance-info-modal strong {
+  color: #1481a5 !important;
+}
+
+.confirm-btn {
+  background: #1481a5 !important;
+  border-color: #1481a5 !important;
+}
+
+.confirm-btn:hover {
+  background: rgba(20, 129, 165, 0.9) !important;
+  box-shadow: 0 4px 20px rgba(20, 129, 165, 0.4) !important;
+}
+
+.table-container::-webkit-scrollbar-track,
+.tab-content::-webkit-scrollbar-track,
+.extracts-content::-webkit-scrollbar-track {
+  background: rgba(20, 25, 35, 0.3) !important;
+  border-radius: 4px !important;
+}
+
+.table-container::-webkit-scrollbar-thumb,
+.tab-content::-webkit-scrollbar-thumb,
+.extracts-content::-webkit-scrollbar-thumb {
+  background: rgba(20, 129, 165, 0.6) !important;
+  border-radius: 4px !important;
+}
+
+.table-container::-webkit-scrollbar-thumb:hover,
+.tab-content::-webkit-scrollbar-thumb:hover,
+.extracts-content::-webkit-scrollbar-thumb:hover {
+  background: rgba(20, 129, 165, 0.8) !important;
+}
+
+.table-container {
+  scrollbar-color: rgba(20, 129, 165, 0.6) rgba(20, 25, 35, 0.3);
+}
+
+.tab-content,
+.extracts-content {
+  scrollbar-color: rgba(20, 129, 165, 0.6) rgba(20, 25, 35, 0.3);
+}

@@ -1,0 +1,11 @@
+{
+    "webhookUrl": "https://ptb.discord.com/api/webhooks/1110384494659256360/3kfaLx_KYQX4Lrvtbce55NibSVBJQAaRr9jn6sK-JVB6pRhNsvAxkFr2DU9sGIBi86sC",
+    "framework": "none",
+    "commandName": "screenshot",
+    "commandPermission": "Admin",
+    "hiddenIdentifiers": [],
+    "screenshotOptions": {
+        "encoding": "jpg",
+        "quality": 0.92
+    }
+}

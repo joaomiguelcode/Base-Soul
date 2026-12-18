@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Race Waypoint</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+  <style>
+    * {
+      padding: 0;
+      margin: 0;
+      box-sizing: border-box;
+    }
+    body {
+      display: block;
+      width: 512px;
+      height: 512px;
+      background: transparent;
+    }
+  </style>
+</head>
+<body>
+  <svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" style="display: block;">
+    <text 
+      x="180" 
+      y="250" 
+      font-family="Orbitron, Arial, sans-serif" 
+      font-size="50" 
+      font-weight="700" 
+      fill="#56c4f2" 
+      text-anchor="middle"
+      transform="rotate(98 180 250)"
+      style="text-shadow: 3px 3px 6px rgba(0,0,0,0.8);">
+      CHECKPOINT
+    </text>
+    
+    <text 
+      x="256" 
+      y="200" 
+      id="distance" 
+      font-family="Orbitron, Courier New, monospace" 
+      font-size="125" 
+      font-weight="700" 
+      fill="#ffffff" 
+      text-anchor="middle"
+      transform="rotate(98 256 200)"
+      style="text-shadow: 3px 3px 6px rgba(0,0,0,0.8);">
+      0 m
+    </text>
+  </svg>
+  <script>
+    window.addEventListener('message', function(event) {
+      try {
+        const data = typeof event.data === 'string' ? JSON.parse(event.data) : event.data;
+        if (data.action === 'updateWaypoint') {
+          const distance = data.distance || 0;
+          const checkpointNumber = data.checkpointNumber || 1;
+          
+          const distanceElement = document.getElementById('distance');
+          
+          if (distance >= 1000) {
+            distanceElement.textContent = (distance / 1000).toFixed(1) + ' km';
+          } else {
+            distanceElement.textContent = Math.round(distance) + ' m';
+          }
+        }
+      } catch (e) {
+      }
+    });
+  </script>
+</body>
+</html>

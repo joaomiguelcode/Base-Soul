@@ -1,0 +1,70 @@
+@import '@fontsource/geist';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    font-family: 'Geist', sans-serif;
+  }
+  html,
+  body {
+    font-family: 'Geist', sans-serif;
+  }
+  button,
+  input {
+    font-family: 'Geist', sans-serif;
+  }
+  *:focus,
+  *:focus-visible {
+    outline: none !important;
+  }
+  body {
+    background: transparent !important;
+    -webkit-user-select: none;
+    user-select: none;
+    overflow: hidden;
+  }
+}
+
+@layer utilities {
+  .font-geist {
+    font-family: 'Geist', sans-serif;
+  }
+  .panel-glass {
+    background: linear-gradient(165deg, rgba(18, 22, 30, 0.97) 0%, rgba(12, 15, 22, 0.98) 100%);
+    box-shadow: 0 0 0 1px rgba(20, 129, 165, 0.2), 0 25px 50px -12px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.03);
+  }
+  .panel-input {
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  }
+  .panel-input:focus {
+    border-color: rgba(20, 129, 165, 0.6);
+    box-shadow: 0 0 0 2px rgba(20, 129, 165, 0.15);
+  }
+  .panel-btn {
+    transition: transform 0.1s ease, box-shadow 0.15s ease, opacity 0.15s ease;
+  }
+  .panel-btn:hover {
+    box-shadow: 0 4px 12px rgba(20, 129, 165, 0.35);
+  }
+  .panel-btn:active {
+    transform: scale(0.98);
+  }
+  .custom-scrollbar {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(20, 129, 165, 0.6) rgba(20, 25, 35, 0.3);
+  }
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 6px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: rgba(20, 25, 35, 0.3);
+    border-radius: 4px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background: rgba(20, 129, 165, 0.6);
+    border-radius: 4px;
+  }
+}

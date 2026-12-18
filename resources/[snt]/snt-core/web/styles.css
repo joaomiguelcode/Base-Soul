@@ -1,0 +1,21 @@
+body {
+    position: absolute;
+    top: 0;
+    left: 0;
+    margin: 0;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+}
+
+#connectionVerifier {
+    position: absolute;
+    bottom: 1.5%;
+    left: 1%;
+}
+
+#connectionVerifier div {
+    animation: connectionFade 2s both infinite;
+}
+
+@keyframes connectionFade { 0% { opacity: 1; } 50%  { opacity: 0; } 100% { opacity: 1; } }

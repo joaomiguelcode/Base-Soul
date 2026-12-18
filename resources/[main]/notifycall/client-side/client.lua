@@ -1,0 +1,119 @@
+-----------------------------------------------------------------------------------------------------------------------------------------
+-- VARIABLES
+-----------------------------------------------------------------------------------------------------------------------------------------
+local showBlips = {}
+local timeBlips = {}
+local numberBlips = 0
+-----------------------------------------------------------------------------------------------------------------------------------------
+-- THREADFOCUS
+-----------------------------------------------------------------------------------------------------------------------------------------
+CreateThread(function()
+	SetNuiFocus(false,false)
+end)
+-----------------------------------------------------------------------------------------------------------------------------------------
+-- NOTIFY
+-----------------------------------------------------------------------------------------------------------------------------------------
+RegisterCommand("enterNotifys",function(source,args,rawCommand)
+	if not LocalPlayer["state"]["Commands"] and not LocalPlayer["state"]["Handcuff"] and MumbleIsConnected() then
+		SendNUIMessage({ action = "showAll" })
+	end
+end)
+-----------------------------------------------------------------------------------------------------------------------------------------
+-- NOTIFY
+-----------------------------------------------------------------------------------------------------------------------------------------
+RegisterKeyMapping("enterNotifys","Consultar as notificações.","keyboard","F2")
+-----------------------------------------------------------------------------------------------------------------------------------------
+-- NOTIFYPUSH
+-----------------------------------------------------------------------------------------------------------------------------------------
+RegisterNetEvent("NotifyPush")
+AddEventHandler("NotifyPush",function(data)
+	if tonumber(data["code"]) == 10 then
+		PlaySoundFrontend(-1,"Event_Message_Purple","GTAO_FM_Events_Soundset",false)
+	else
+		PlaySoundFrontend(-1,"Event_Message_Purple","GTAO_FM_Events_Soundset",false)
+	end
+	data["street"] = GetStreetNameFromHashKey(GetStreetNameAtCoord(data["x"],data["y"],data["z"]))
+
+	SendNUIMessage({ action = "notify", data = data })
+
+	numberBlips = numberBlips + 1
+
+	timeBlips[numberBlips] = 60
+	showBlips[numberBlips] = AddBlipForRadius(data["x"],data["y"],data["z"],100.0)
+	SetBlipColour(showBlips[numberBlips],data["blipColor"])
+	SetBlipAlpha(showBlips[numberBlips],150)
+
+	if tonumber(data["code"]) == 13 then
+		TriggerEvent("sounds:source","deathcop",0.7)
+	end
+end)
+-----------------------------------------------------------------------------------------------------------------------------------------
+-- UPDATENOTIFYPUSH
+-----------------------------------------------------------------------------------------------------------------------------------------
+RegisterNetEvent("UpdateNotifyPush")
+AddEventHandler("UpdateNotifyPush",function(data)
+    SendNUIMessage({ action = "updateNotify", data = data })
+end)
+-----------------------------------------------------------------------------------------------------------------------------------------
+-- NOTIFYPUSHSILENT
+-----------------------------------------------------------------------------------------------------------------------------------------
+RegisterNetEvent("NotifyPushSilent")
+AddEventHandler("NotifyPushSilent", function(data)
+	data["street"] = GetStreetNameFromHashKey(GetStreetNameAtCoord(data["x"], data["y"], data["z"]))
+	SendNUIMessage({ action = "notify", data = data })
+end)
+-----------------------------------------------------------------------------------------------------------------------------------------
+-- THREADBLIPS
+-----------------------------------------------------------------------------------------------------------------------------------------
+Citizen.CreateThread(function()
+	while true do
+		for k,v in pairs(timeBlips) do
+			if timeBlips[k] > 0 then
+				timeBlips[k] = timeBlips[k] - 30
+
+				if timeBlips[k] <= 0 then
+					RemoveBlip(showBlips[k])
+					showBlips[k] = nil
+					timeBlips[k] = nil
+				end
+			end
+		end
+
+		Citizen.Wait(30000)
+	end
+end)
+-----------------------------------------------------------------------------------------------------------------------------------------
+-- FOCUSON
+-----------------------------------------------------------------------------------------------------------------------------------------
+RegisterNUICallback("focusOn",function()
+	SetNuiFocus(true,true)
+end)
+-----------------------------------------------------------------------------------------------------------------------------------------
+-- FOCUSOFF
+-----------------------------------------------------------------------------------------------------------------------------------------
+RegisterNUICallback("focusOff",function()
+	SetNuiFocus(false,false)
+end)
+-----------------------------------------------------------------------------------------------------------------------------------------
+-- SETWAY
+-----------------------------------------------------------------------------------------------------------------------------------------
+RegisterNUICallback("setWay",function(data)
+	SetNewWaypoint(data["x"] + 0.0001,data["y"] + 0.0001)
+	SendNUIMessage({ action = "hideAll" })
+end)
+-----------------------------------------------------------------------------------------------------------------------------------------
+-- SETWAY
+-----------------------------------------------------------------------------------------------------------------------------------------
+RegisterNUICallback("phoneCall",function(data)
+	exports["smartphone"]:callPlayer(data["phone"])
+	SendNUIMessage({ action = "hideAll" })
+end)
+-----------------------------------------------------------------------------------------------------------------------------------------
+-- SMARTPHONE SERVICE CALL 
+-----------------------------------------------------------------------------------------------------------------------------------------
+RegisterNUICallback("serviceCallAccept",function(Data, Callback)
+	if Data["notifyId"] then
+		TriggerServerEvent("admin:SmartphoneServiceCallAccept", Data["notifyId"])
+	end
+	Callback({ ok = true })
+end)

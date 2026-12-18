@@ -1,0 +1,63 @@
+CREATE TABLE IF NOT EXISTS `menu_routes` (
+  `id` INT(11) NOT NULL AUTO_INCREMENT,
+  `name` VARCHAR(100) NOT NULL,
+  `coords` TEXT NOT NULL,
+  `perm` VARCHAR(100) DEFAULT '',
+  `level` INT(11) DEFAULT 1,
+  `collect_min` INT(11) DEFAULT 25,
+  `collect_max` INT(11) DEFAULT 30,
+  `delivery_item` TEXT DEFAULT '[]',
+  `sub_routes` TEXT DEFAULT '["geral","sandy","paleto","norte"]',
+  `webhook` TEXT DEFAULT '',
+  `is_drug_route` TINYINT(1) DEFAULT 0,
+  `drug_items` TEXT DEFAULT '[]',
+  `created_at` TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+  PRIMARY KEY (`id`),
+  UNIQUE KEY `unique_name` (`name`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+ALTER TABLE `menu_routes` ADD COLUMN IF NOT EXISTS `is_drug_route` TINYINT(1) DEFAULT 0;
+ALTER TABLE `menu_routes` ADD COLUMN IF NOT EXISTS `drug_items` TEXT DEFAULT '[]';
+
+
+INSERT IGNORE INTO `menu_routes` (`name`, `coords`, `perm`, `level`, `collect_min`, `collect_max`, `delivery_item`, `sub_routes`, `webhook`) VALUES
+('Arma01', '{"x":-1930.36,"y":799.28,"z":178.51}', 'Arma01', 1, 25, 30, '["pecaarma","carregador"]', '["geral","sandy","paleto","norte"]', ''),
+('Arma02', '{"x":1337.06,"y":-1445.28,"z":71.56}', 'Arma02', 1, 25, 30, '["pecaarma","carregador"]', '["geral","sandy","paleto","norte"]', ''),
+('Arma03', '{"x":-1789.21,"y":4.45,"z":85.66}', 'Arma03', 1, 25, 30, '["pecaarma","carregador"]', '["geral","sandy","paleto","norte"]', ''),
+('Arma04', '{"x":1928.18,"y":407.68,"z":169.49}', 'Arma04', 1, 25, 30, '["pecaarma","carregador"]', '["geral","sandy","paleto","norte"]', ''),
+('Arma05', '{"x":1315.38,"y":-375.46,"z":81.7}', 'Arma05', 1, 25, 30, '["pecaarma","carregador"]', '["geral","sandy","paleto","norte"]', ''),
+('Arma06', '{"x":790.91,"y":362.56,"z":139.74}', 'Arma06', 1, 25, 30, '["pecaarma","carregador"]', '["geral","sandy","paleto","norte"]', ''),
+('Contrabando01', '{"x":2473.86,"y":2507.02,"z":52.22}', 'Contrabando01', 1, 25, 30, '["plastic","ferramenta"]', '["geral","sandy","paleto","norte"]', ''),
+('Contrabando02', '{"x":309.33,"y":-2039.07,"z":20.98}', 'Contrabando02', 1, 25, 30, '["plastic","ferramenta"]', '["geral","sandy","paleto","norte"]', ''),
+('Contrabando03', '{"x":-1052.5,"y":-1490.09,"z":5.58}', 'Contrabando03', 1, 25, 30, '["plastic","ferramenta"]', '["geral","sandy","paleto","norte"]', ''),
+('Contrabando05', '{"x":-562.08,"y":289.48,"z":82.18}', 'Contrabando05', 1, 25, 30, '["plastic","ferramenta"]', '["geral","sandy","paleto","norte"]', ''),
+('Contrabando06', '{"x":-1367.56,"y":-625.51,"z":30.31}', 'Contrabando06', 1, 25, 30, '["plastic","ferramenta"]', '["geral","sandy","paleto","norte"]', ''),
+('Contrabando07', '{"x":-3136.0,"y":1749.83,"z":39.34}', 'Contrabando07', 1, 25, 30, '["plastic","ferramenta"]', '["geral","sandy","paleto","norte"]', ''),
+('Contrabando08', '{"x":-315.94,"y":-2784.65,"z":10.18}', 'Contrabando08', 1, 25, 30, '["plastic","ferramenta"]', '["geral","sandy","paleto","norte"]', ''),
+('Contrabando09', '{"x":-94.93,"y":829.6,"z":227.88}', 'Contrabando09', 1, 25, 30, '["plastic","ferramenta"]', '["geral","sandy","paleto","norte"]', ''),
+('Contrabando10', '{"x":-1896.1,"y":2080.04,"z":140.93}', 'Contrabando10', 1, 25, 30, '["plastic","ferramenta"]', '["geral","sandy","paleto","norte"]', ''),
+('Desmanche01', '{"x":748.16,"y":-1055.72,"z":6.86}', 'Desmanche01', 1, 25, 30, '["arame","aluminum"]', '["geral","sandy","paleto","norte"]', ''),
+('Desmanche02', '{"x":755.03,"y":-1295.44,"z":29.52}', 'Desmanche02', 1, 25, 30, '["arame","aluminum"]', '["geral","sandy","paleto","norte"]', ''),
+('Desmanche03', '{"x":148.09,"y":-3019.48,"z":7.11}', 'Desmanche03', 1, 25, 30, '["arame","aluminum"]', '["geral","sandy","paleto","norte"]', ''),
+('Desmanche04', '{"x":479.31,"y":-1326.69,"z":29.2}', 'Desmanche04', 1, 25, 30, '["arame","aluminum"]', '["geral","sandy","paleto","norte"]', ''),
+('Desmanche05', '{"x":-345.58,"y":-122.88,"z":39.01}', 'Desmanche05', 1, 25, 30, '["arame","aluminum"]', '["geral","sandy","paleto","norte"]', ''),
+('Desmanche06', '{"x":124.92,"y":3702.76,"z":40.12}', 'Desmanche06', 1, 25, 30, '["arame","aluminum"]', '["geral","sandy","paleto","norte"]', ''),
+('Lavagem01', '{"x":3406.67,"y":4917.46,"z":35.99}', 'Lavagem01', 1, 25, 30, '["alvejante","papelm"]', '["geral","sandy","paleto","norte"]', ''),
+('Lavagem02', '{"x":1535.16,"y":-809.8,"z":108.01}', 'Lavagem02', 1, 25, 30, '["alvejante","papelm"]', '["geral","sandy","paleto","norte"]', ''),
+('Lavagem03', '{"x":1400.37,"y":1112.76,"z":114.39}', 'Lavagem03', 1, 25, 30, '["alvejante","papelm"]', '["geral","sandy","paleto","norte"]', ''),
+('Lavagem04', '{"x":532.08,"y":-2773.27,"z":6.03}', 'Lavagem04', 1, 25, 30, '["alvejante","papelm"]', '["geral","sandy","paleto","norte"]', ''),
+('Lavagem05', '{"x":-804.69,"y":177.57,"z":72.82}', 'Lavagem05', 1, 25, 30, '["alvejante","papelm"]', '["geral","sandy","paleto","norte"]', ''),
+('Lavagem06', '{"x":-183.2,"y":3191.6,"z":59.48}', 'Lavagem06', 1, 25, 30, '["alvejante","papelm"]', '["geral","sandy","paleto","norte"]', ''),
+('Muni02', '{"x":123.13,"y":1374.15,"z":273.96}', 'Muni02', 1, 25, 30, '["polvora","projetilm"]', '["geral","sandy","paleto","norte"]', ''),
+('Muni03', '{"x":-1697.52,"y":974.38,"z":177.58}', 'Muni03', 1, 25, 30, '["polvora","projetilm"]', '["geral","sandy","paleto","norte"]', ''),
+('Muni05', '{"x":-260.39,"y":1498.34,"z":338.29}', 'Muni05', 1, 25, 30, '["polvora","projetilm"]', '["geral","sandy","paleto","norte"]', ''),
+('Morphine', '{"x":179.81,"y":1714.57,"z":227.39}', 'Morphine', 1, 25, 30, '"metadona"', '["geral","sandy","paleto","norte"]', ''),
+('Hpi03', '{"x":784.45,"y":3425.64,"z":62.68}', 'Hpi03', 1, 25, 30, '"metadona"', '["geral","sandy","paleto","norte"]', ''),
+('Clubinho', '{"x":1043.19,"y":4309.85,"z":41.96}', 'Clubinho', 1, 25, 30, '["palito","acucar","recyclable"]', '["geral","sandy","paleto","norte"]', ''),
+('LeanRoute', '{"x":-2981.72,"y":869.21,"z":-7.45}', 'Morphine', 1, 25, 30, '"lean"', '["geral","sandy","paleto","norte"]', ''),
+('LeanMorphine02Route', '{"x":-704.7,"y":2703.2,"z":54.34}', 'Morphine02', 1, 25, 30, '"lean"', '["geral","sandy","paleto","norte"]', ''),
+('MemberSouth', '{"x":45.24,"y":-1748.29,"z":29.55}', '', 1, 25, 30, '[]', '["geral","sandy","paleto","norte"]', ''),
+('MemberNorth', '{"x":1721.04,"y":3320.31,"z":41.21}', '', 1, 25, 30, '[]', '["geral","sandy","paleto","norte"]', ''),
+('kimeraRoute', '{"x":-1566.98,"y":-460.33,"z":36.24}', '', 1, 25, 30, '"kimera"', '["geral","sandy","paleto","norte"]', ''),
+('DrogasRoute', '{"x":-572.72,"y":227.89,"z":74.88}', '', 1, 2, 4, '["ice","rebite","k9","metanol","ritalina"]', '["geral","sandy","paleto","norte"]', '');
+

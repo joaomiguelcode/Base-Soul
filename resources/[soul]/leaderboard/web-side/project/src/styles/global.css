@@ -1,0 +1,217 @@
+@import '@fontsource/geist';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .font-geist {
+    font-family: 'Geist', sans-serif;
+  }
+}
+
+@layer base {
+  :root {
+    --background: 0 0% 3.9%;
+    --foreground: 0 0% 98%;
+    --card: 0 0% 3.9%;
+    --card-foreground: 0 0% 98%;
+    --popover: 0 0% 3.9%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 197 78% 36%;
+    --primary-foreground: 0 0% 98%;
+    --secondary: 0 0% 14.9%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 0 0% 14.9%;
+    --muted-foreground: 0 0% 63.9%;
+    --accent: 0 0% 14.9%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 14.9%;
+    --input: 0 0% 14.9%;
+    --ring: 0 0% 83.1%;
+    --radius: 0.5rem;
+  }
+
+  * {
+    font-family: 'Geist', sans-serif;
+    box-sizing: border-box;
+  }
+
+  html, body {
+    font-family: 'Geist', sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Geist', sans-serif;
+  }
+
+  button, input, textarea, select {
+    font-family: 'Geist', sans-serif;
+  }
+
+  * {
+    @apply border-border;
+    outline: none !important;
+    box-shadow: none !important;
+  }
+
+  *:focus,
+  *:focus-visible,
+  *:hover {
+    outline: none !important;
+    box-shadow: none !important;
+  }
+
+  body {
+    background: transparent !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+  }
+
+  #root {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+  }
+}
+
+@layer utilities {
+  .custom-scrollbar {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(20, 129, 165, 0.6) rgba(20, 25, 35, 0.3);
+  }
+
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: rgba(20, 25, 35, 0.3);
+    border-radius: 4px;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background: rgba(20, 129, 165, 0.6);
+    border-radius: 4px;
+    border: 1px solid rgba(20, 129, 165, 0.3);
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: rgba(20, 129, 165, 0.8);
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-corner {
+    background: rgba(20, 25, 35, 0.3);
+  }
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(20, 129, 165, 0.35) rgba(20, 25, 35, 0.3);
+}
+
+*::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+*::-webkit-scrollbar-track {
+  background: rgba(20, 25, 35, 0.3);
+  border-radius: 6px;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: rgba(20, 129, 165, 0.35);
+  border-radius: 6px;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background: rgba(20, 129, 165, 0.5);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.95)}
+  to { opacity: 1; transform: scale(1) }
+}
+
+@keyframes scaleIn {
+  from { opacity: 0; scale: 0.7 }
+  to { opacity: 1; scale: 1 }
+}
+
+@keyframes show {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.slide-panel {
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.slide-panel-enter-from {
+  transform: translateX(-130%);
+}
+.slide-panel-enter-to {
+  transform: translateX(0);
+}
+.slide-panel-leave {
+  transform: translateX(-150%);
+}
+
+.view-transition-enter {
+  animation: viewTransitionIn 0.25s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+@keyframes viewTransitionIn {
+  from {
+    opacity: 0;
+    transform: scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.2s ease forwards;
+}
+
+.animate-slide-up {
+  animation: slideUp 0.2s ease forwards;
+}
+
+/* Accordion CSS puro via grid-template-rows */
+.collapsible {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.2s ease;
+}
+.collapsible.open {
+  grid-template-rows: 1fr;
+}
+.collapsible-inner {
+  overflow: hidden;
+}

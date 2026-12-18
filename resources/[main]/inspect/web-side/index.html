@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Soul Inspect</title>
+    <link href="style.css" rel="stylesheet" type="text/css"/>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.13.0/jquery-ui.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="inventory">
+        <div class="innerInventory">
+            <div id="weight">
+                <div class="left">
+                    <div class="name">
+                        <div class="title">Mochila</div>
+                        <h6 style="font-size: 0.75rem; font-weight: 600; margin-top: 0.35rem; color: rgba(255,255,255,0.6);" id="peso">
+                            <span style="color: #ffffff;">6,45</span> <span style="color: #56c4f2;">/ 80kg</span>
+                        </h6>
+                    </div>
+                    <div class="weight">
+                        <div class="weightStats">
+                            <div class="weightBar" id="weightBarLeft"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="middle"></div>
+                <div class="right">
+                    <div class="name">
+                        <div class="title">Revistado</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sections">
+                <div class="invLeft"></div>
+                <div class="invMiddle">
+                    <span style="font-size:.65rem;margin-bottom:.5rem">QUANTIDADE</span>
+                    <input class="amount" placeholder="QTD" type="number" onKeyPress="if(this.value.length==9) return false;" maxlength="9" />
+                </div>
+                <div class="invRight"></div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

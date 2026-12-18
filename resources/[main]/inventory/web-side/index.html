@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<meta charset="UTF-8">
+	<title>Soul inventory</title>
+	<link href="style.css" rel="stylesheet" type="text/css" />
+	<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+	<script src="https://code.jquery.com/ui/1.13.0/jquery-ui.min.js"></script>
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&amp;display=swap">
+</head>
+
+<body>
+	<div class="inventory">
+		<div class="innerInventory">
+			<div id="weight">
+				<div class="left">
+					<div class="name">
+						<div class="title">Mochila</div>
+						<h6 style="font-size: 0.75rem; font-weight: 400; margin-top: 0.35rem; color: rgba(255,255,255,0.45);" id="peso"><span style="color: #ffffff;">6,45</span> <span style="color: #1481a5;">/ 80kg</span></h6>
+					</div>
+					<div class="weight">
+						<div class="weightStats">
+							<div class="weightBar" id="weightBarLeft"></div>
+						</div>
+					</div>
+				</div>
+				<div class="middle"></div>
+				<div class="right">
+				</div>
+			</div>
+
+			<div class="sections">
+				<div class="invLeft">
+					<div class="item populated" title="" style="background-image: url('nui://vrp/config/inventory/${v["index"]}.png'); background-position: center; background-repeat: no-repeat;" data-amount="${v["amount"]}" data-item-key="${v["key"]}" data-slot="${slot}" data-peso="${v["peso"]}" data-description="${v["desc"]}">
+						<div class="top">
+							<div class="itemWeight">15.5</div>
+							<div class="itemAmount">2x</div>
+						</div>
+
+						<div class="cDurability">
+							<div class="durability" style="height: ${actualPercent == 1 ? "100":actualPercent}%; background: ${actualPercent==1 ? "#fc5858" :colorPicker(actualPercent)};"></div>
+						</div>
+						<div class="nameItem">Kit de reparos</div>
+					</div>
+					<div class="item empty" data-slot="${slot}"></div>
+					<div class="item empty" data-slot="${slot}"></div>
+					<div class="item empty" data-slot="${slot}"></div>
+					<div class="item empty" data-slot="${slot}"></div>
+					<div class="item empty" data-slot="${slot}"></div>
+					<div class="item empty" data-slot="${slot}"></div>
+					<div class="item empty" data-slot="${slot}"></div>
+					<div class="item empty" data-slot="${slot}"></div>
+					<div class="item empty" data-slot="${slot}"></div>
+					<div class="item empty" data-slot="${slot}"></div>
+					<div class="item empty" data-slot="${slot}"></div>
+					<div class="item empty" data-slot="${slot}"></div>
+					<div class="item empty" data-slot="${slot}"></div>
+					<div class="item empty" data-slot="${slot}"></div>
+					<div class="item empty" data-slot="${slot}"></div>
+					<div class="item empty" data-slot="${slot}"></div>
+					<div class="item empty" data-slot="${slot}"></div>
+					<div class="item empty" data-slot="${slot}"></div>
+					<div class="item empty" data-slot="${slot}"></div>
+
+				</div>
+				<div class="invMiddle">
+					<input class="amount" placeholder="QTD" type="number"
+						onKeyPress="if(this.value.length==9) return false;" maxlength="9" />
+					<div class="use">
+						<span>USAR</span>
+					</div>
+					<div class="send">
+						<span>ENVIAR</span>
+					</div>
+					<div class="trash">
+						<span>LIXO</span>
+					</div>
+					<div class="middleNavButtons">
+						<button class="topButton" data-action="leaderboard">
+							<div class="buttonIcon">
+								<img src="images/leaderboard.png" alt="Leaderboard">
+							</div>
+							<div class="buttonTitle">Leaderboard</div>
+						</button>
+						<button class="topButton" data-action="collections">
+							<div class="buttonIcon">
+								<img src="images/collections.png" alt="Pelúcias">
+							</div>
+							<div class="buttonTitle">Pelúcias</div>
+						</button>
+						<button class="topButton" data-action="skins">
+							<div class="buttonIcon">
+								<img src="images/skins.png" alt="Skins">
+							</div>
+							<div class="buttonTitle">Skins</div>
+						</button>
+						<button class="topButton" data-action="donations">
+							<div class="buttonIcon">
+								<img src="images/donations.png" alt="Doação">
+							</div>
+							<div class="buttonTitle">Doação</div>
+						</button>
+					</div>
+				</div>
+				<div class="invRight">
+				</div>
+			</div>
+		</div>
+	</div>
+	<script src="script.js"></script>
+</body>
+
+</html>
